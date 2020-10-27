@@ -39,7 +39,7 @@ Las Issues de cada módulo tendrán siempre la siguiente estrcutura `XX-YYY zzz`
 
 Por ejemplo: "CE-001 Issue de prueba" es la issue nº 1 del módulo de censo.
 
-Para la coordinación de peticiones de cambio entre los distintos equipos, se creará una columna llamada "Pediente de aceptación" para estas. El equipo que necesite el cambio creará la issue en el proyecto del equipo que gestione dicho módulo, el cual tendrá que aceptar o denegar ese cambio. En caso de denegarlo, tendrá que justificar el por qué en un comentario en la issue.
+Para la coordinación de peticiones de cambio entre los distintos equipos, se creará una columna llamada "Pediente de aceptación" para estas. El equipo que necesite el cambio creará la issue en el proyecto del equipo que gestione dicho módulo, el cual tendrá que aceptar o denegar ese cambio. En caso de denegarlo, tendrá que justificar el porqué en un comentario en la issue.
 
 ### Política de ramas
 Para una organización útil y efectiva se utilizará la metodología de GitFlow para la gestión de las distintas ramas del proyecto.
