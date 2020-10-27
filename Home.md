@@ -2,23 +2,23 @@
 
 Este es el repositorio del proyecto decide-full-hueznar compuesto por los siguientes modulos:
 
-* [Cabina](https://)
+* [Cabina](https://github.com/EGC-Hueznar/decide/wiki/Censo)
 
 Interfaz para votar. Este subsistema se encarga de mostrar la interfaz de voto de una votación en concreto, perimtiendo al votante votar de la forma más sencilla posible.
 
-* [Censo](https://)
+* [Censo](https://github.com/EGC-Hueznar/decide/wiki/Censo)
 
 Una parte impmortante de una votación es el censo, que es el grupo de personas que pueden votar en una votación. Gestoniar el censo es una tarea importante a la hora de definir una votación y de controlar quién ha votado y quién no.
 
 El censo está relacionado con la autenticación, pero no es lo mismo, el censo es la autorización para votar en una votación en concreto, es decir, puede estar autorizado a entrar en el sistema a través de la autenticación, pero puede que no tengas autorización para votar en una determinada votación.
 
-* [Visualización](https://)
+* [Visualización](https://github.com/EGC-Hueznar/decide/wiki/Visualizaci%C3%B3n)
 
 Este subsistema es el encargado de coger los datos obtenidos tras el post procesado y pintarlos de una manera gráfica y entendible, generando gráficas y tablas.
 
 También se encargará de generar los diferentes informes necesarios de estos resultados, ya sea en formato web, pdf, texto planto, etc.
 
-* [Votaciones](https://)
+* [Votaciones](https://github.com/EGC-Hueznar/decide/wiki/Votaciones)
 
 Una votación puede definir una o varias preguntas, con diferente número de opciones y diferentes configuraciones. Puede ser voto simple, ordenación de una lista de opciones, elección múltiple, etc.
 
