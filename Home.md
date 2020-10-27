@@ -26,6 +26,8 @@ Una votación puede definir una o varias preguntas, con diferente número de opc
 
 ### Política de issues
 
+Cada equipo tendrá un proyecto asignado en el repositorio para gestionar sus issues con el nombre del módulo.
+
 Las Issues de cada módulo tendrán siempre la siguiente estrcutura `XX-YYY zzz`, donde:
 * XX es el código del módulo al que se adscribe la rama creada
     * CA para Cabina
@@ -36,6 +38,8 @@ Las Issues de cada módulo tendrán siempre la siguiente estrcutura `XX-YYY zzz`
 * zzz será una breve descripción de la funcionalidad a implementar.
 
 Por ejemplo: "CE-001 Issue de prueba" es la issue nº 1 del módulo de censo.
+
+Para la coordinación de peticiones de cambio entre los distintos equipos, se creará una columna llamada "Pediente de aceptación" para estas. El equipo que necesite el cambio creará la issue en el proyecto del equipo que gestione dicho módulo, el cual tendrá que aceptar o denegar ese cambio. En caso de denegarlo, tendrá que justificar el por qué en un comentario en la issue.
 
 ### Política de ramas
 Para una organización útil y efectiva se utilizará la metodología de GitFlow para la gestión de las distintas ramas del proyecto.
