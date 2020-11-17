@@ -1,4 +1,4 @@
-## Decide-Ganimedes-Visualización ##
+## Decide-Huéznar-Votaciones ##
 * Grupo 2
 * ID de opera: el número asignado al proyecto (el de la URL)
 * Curso escolar: 2020/2021
