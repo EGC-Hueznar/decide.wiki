@@ -27,9 +27,9 @@
 * Total de tiempo empleado en reuniones presenciales: TTRP (0h)
 * Total de tiempo empleado en reuniones virtuales: TTRP (3h)
 
-## Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes ##
+### Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes ###
 
-### Acta 2020-01 ###
+#### Acta 2020-01 ####
 * Asistentes:
   * Arroyo Aponte, Francisco Antonio
   * Blanco Pérez, Alejandro
@@ -42,7 +42,7 @@
   * ..
   * Acuerdo 2019-01-NN: redacción del acuerdo
 
-### Acta 2020-02 ###
+#### Acta 2020-02 ####
 * Asistentes:
   * Arroyo Aponte, Francisco Antonio
   * Blanco Pérez, Alejandro
