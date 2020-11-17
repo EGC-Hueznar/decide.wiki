@@ -1,11 +1,11 @@
-## Decide-Huéznar-Votaciones ##
+# Decide-Huéznar-Votaciones #
 * Grupo 2
 * ID de opera: el número asignado al proyecto (el de la URL)
 * Curso escolar: 2020/2021
 * Asignatura: Evolución y Gestión de la Configuración
 * Milestone en el que se entrega la documentación: M3/M4
 
-### Miembros del equipo: escala de 1 al 10 con el esfuerzo hecho en el proyecto (10 mayor implicación, 1 menor implicación) ###
+### Miembros del equipo: ###
 * [Arroyo Aponte, Francisco Antonio](https://github.com/fraarrapo)
 * [Blanco Pérez, Alejandro](https://github.com/A-Blanco)
 * [Catalán Camacho, Ana](https://github.com/anacatcam)
@@ -16,3 +16,40 @@
 ### Enlaces de interés: ###
 * [Repositorio de código]()
 * [Sistema desplegado]()
+
+## Diario del Equipo ##
+
+### Resumen de total de reuniones empleadas en el equipo ###
+
+* Total de reuniones: TR (2)
+* Total de reuniones presenciales: TRP (0)
+* Total de reuniones virtuales: TRV (2)
+* Total de tiempo empleado en reuniones presenciales: TTRP (0h)
+* Total de tiempo empleado en reuniones virtuales: TTRP (3h)
+
+## Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes ##
+
+### Acta 2020-01 ###
+* Asistentes:
+  * Arroyo Aponte, Francisco Antonio
+  * Blanco Pérez, Alejandro
+  * Catalán Camacho, Ana
+  * Cruz Martínez, Carlos
+  * Gómez Pérez, Álvaro
+  * Romero González-Regueral, Francisco Javier
+* Acuerdos tomados: (Acuerdos Acta Fundacional)
+  * Acuerdo 2019-01-01: redacción del acuerdo
+  * ..
+  * Acuerdo 2019-01-NN: redacción del acuerdo
+
+### Acta 2020-02 ###
+* Asistentes:
+  * Arroyo Aponte, Francisco Antonio
+  * Blanco Pérez, Alejandro
+  * Catalán Camacho, Ana
+  * Cruz Martínez, Carlos
+  * Gómez Pérez, Álvaro
+  * Romero González-Regueral, Francisco Javier
+* Acuerdos tomados:
+  * Acuerdo 2019-02-01: Identificación de las tareas relativas a la documentación del proyecto
+  * Acuerdo 2019-02-02: Asignación de las tareas relativas a la documentación del proyecto
