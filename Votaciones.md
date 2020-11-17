@@ -38,9 +38,10 @@
   * Gómez Pérez, Álvaro
   * Romero González-Regueral, Francisco Javier
 * Acuerdos tomados: (Acuerdos Acta Fundacional)
-  * Acuerdo 2019-01-01: redacción del acuerdo
-  * ..
-  * Acuerdo 2019-01-NN: redacción del acuerdo
+  * Acuerdo 2020-01-01: Constitución de la Sociedad **Decide-Huéznar-Votaciones**
+  * Acuerdo 2020-01-02: Aprobación de los Estatutos de la Sociedad
+  * Acuerdo 2020-01-03: Designación de la Junta Directiva de la entidad
+  * Acuerdo 2020-01-04: Consentimiento a la Administración encargada de la comprobación de los datos de identidad de los firmantes
 
 #### Acta 2020-02 ####
 * Asistentes:
@@ -51,5 +52,5 @@
   * Gómez Pérez, Álvaro
   * Romero González-Regueral, Francisco Javier
 * Acuerdos tomados:
-  * Acuerdo 2019-02-01: Identificación de las tareas relativas a la documentación del proyecto
-  * Acuerdo 2019-02-02: Asignación de las tareas relativas a la documentación del proyecto
+  * Acuerdo 2020-02-01: Identificación de las tareas relativas a la documentación del proyecto
+  * Acuerdo 2020-02-02: Asignación de las tareas relativas a la documentación del proyecto
