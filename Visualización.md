@@ -6,7 +6,7 @@
 * Milestone en el que se entrega la documentación: M3/M4
 
 ## Índice ##
-* [Enlaces de Interés}(https://github.com/EGC-Hueznar/decide/wiki/Visualizaci%C3%B3n#enlaces-de-inter%C3%A9s)
+* [Enlaces de Interés](https://github.com/EGC-Hueznar/decide/wiki/Visualizaci%C3%B3n#enlaces-de-inter%C3%A9s)
 * [Miembros del equipo](https://github.com/EGC-Hueznar/decide/wiki/Visualizaci%C3%B3n#miembros-del-equipo)
 * [Resumen de total de reuniones empleadas en el equipo](https://github.com/EGC-Hueznar/decide/wiki/Visualizaci%C3%B3n#resumen-de-total-de-reuniones-empleadas-en-el-equipo)
 * [Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes](https://github.com/EGC-Hueznar/decide/wiki/Visualizaci%C3%B3n#actas-de-acuerdos-de-las-reuniones-en-las-que-se-tomaron-decisiones-importantes)
