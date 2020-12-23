@@ -2,7 +2,7 @@
 
 Este es el repositorio del proyecto decide-full-hueznar compuesto por los siguientes modulos:
 
-* [Cabina](https://github.com/EGC-Hueznar/decide/wiki/Censo)
+* [Cabina](https://github.com/EGC-Hueznar/decide/wiki/Cabina)
 
 Interfaz para votar. Este subsistema se encarga de mostrar la interfaz de voto de una votación en concreto, perimtiendo al votante votar de la forma más sencilla posible.
 
