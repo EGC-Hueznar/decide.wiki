@@ -44,11 +44,11 @@
 
 ## Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes ##
 
-### Acta 2020-01 ###
+## Acta 2020-01 ##
 
 * Asistentes: A, B, C
 * Acuerdos tomados: 
- * Acuerdo 2019-01-01: redacción del acuerdo
+*  Acuerdo 2019-01-01: redacción del acuerdo
 
 
 ## Resumen ejecutivo ##
