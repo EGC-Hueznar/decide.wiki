@@ -24,7 +24,7 @@
 * [Conclusiones y trabajo futuro](https://github.com/EGC-Hueznar/decide/wiki/Cabina#conclusiones-y-trabajo-futuro)
 
 ## Enlaces de interés ##
-* [Repositorio de código]()
+* [Repositorio de código](https://github.com/EGC-Hueznar/decide)
 * [Sistema desplegado]()
 
 ## Miembros del equipo ##
