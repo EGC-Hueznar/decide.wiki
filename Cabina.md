@@ -45,10 +45,21 @@
 ## Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes ##
 
 ### Acta 2020-01 ### 
-* Asistentes: A, B, C
+* Asistentes: José, Álvaro, Nicolás, Francisco Javier, Pablo e Iván
 * Acuerdos tomados:
-    * Acuerdo 2019-01-01: redacción del acuerdo
+    * Acuerdo 2020-01-01: Creación y aprobación del acta fundacional
 
+### Acta 2020-02 ### 
+* Asistentes: José, Álvaro, Nicolás, Francisco Javier, Pablo e Iván
+* Acuerdos tomados:
+    * Acuerdo 2020-02-01: Acuerdo del módulo a desarrollar, cabina
+    * Acuerdo 2020-02-02: Realizar el incremento de una interfaz con React
+    * Acuerdo 2020-02-03: Realizar el incremento de una realizar una interfaz para un cliente móvil
+
+### Acta 2020-03 ### 
+* Asistentes: José, Álvaro, Nicolás, Francisco Javier, Pablo e Iván
+* Acuerdos tomados:
+    * Acuerdo 2020-03-01: Realización del cliente móvil haciendo uso de React native.
 
 ## Resumen ejecutivo ##
 
