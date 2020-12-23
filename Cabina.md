@@ -11,7 +11,7 @@
 * [Resumen de total de reuniones empleadas en el equipo](https://github.com/EGC-Hueznar/decide/wiki/Cabina#resumen-de-total-de-reuniones-empleadas-en-el-equipo)
 * [Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes](https://github.com/EGC-Hueznar/decide/wiki/Cabina#actas-de-acuerdos-de-las-reuniones-en-las-que-se-tomaron-decisiones-importantes)
 * [Resumen ejecutivo](https://github.com/EGC-Hueznar/decide/wiki/Cabina#resumen-ejecutivo)
-* [Indicadores del proyecto](https://github.com/EGC-Hueznar/decide/wiki/VCabina#indicadores-del-proyecto)
+* [Indicadores del proyecto](https://github.com/EGC-Hueznar/decide/wiki/Cabina#indicadores-del-proyecto)
 * [Integración con otros equipos](https://github.com/EGC-Hueznar/decide/wiki/Cabina#integraci%C3%B3n-con-otros-equipos)
 * [Descripción del sistema](https://github.com/EGC-Hueznar/decide/wiki/Cabina#descripci%C3%B3n-del-sistema)
 * [Visión global del proceso de desarrollo](https://github.com/EGC-Hueznar/decide/wiki/Cabina#visi%C3%B3n-global-del-proceso-de-desarrollo)
