@@ -69,8 +69,8 @@
   * Gómez Pérez, Álvaro
   * Romero González-Regueral, Francisco Javier
 * Acuerdos tomados:
-  * Acuerdo 2020-02-01: Identificación de las tareas relativas a la documentación del proyecto
-  * Acuerdo 2020-02-02: Asignación de las tareas relativas a la documentación del proyecto
+  * Acuerdo 2020-02-01: Identificación de las tareas relativas a la documentación del proyecto correspondiente al M1
+  * Acuerdo 2020-02-02: Asignación de las tareas relativas a la documentación del proyecto correspondiente al M1
 
 #### Acta 2020-03 ####
 * Asistentes:
@@ -92,8 +92,8 @@
   * Gómez Pérez, Álvaro
   * Romero González-Regueral, Francisco Javier
 * Acuerdos tomados:
-  * Acuerdo 2020-04-01: Identificación de las tareas relativas a la implementación del proyecto
-  * Acuerdo 2020-04-02: Asignación de las tareas relativas a la implementación del proyecto
+  * Acuerdo 2020-04-01: Identificación de las tareas relativas a la implementación del proyecto correspondiente al M2
+  * Acuerdo 2020-04-02: Asignación de las tareas relativas a la implementación del proyecto correspondiente al M2
 
 #### Acta 2020-05 ####
 * Asistentes:
@@ -138,8 +138,7 @@
   * Gómez Pérez, Álvaro
   * Romero González-Regueral, Francisco Javier
 * Acuerdos tomados:
-  * Acuerdo 2020-08-01: 
-  * Acuerdo 2020-08-02: 
+  * Acuerdo 2020-08-01: Exposición y aprobación del estado global actual del proyecto
 
 #### Acta 2020-09 ####
 * Asistentes:
@@ -150,8 +149,7 @@
   * Gómez Pérez, Álvaro
   * Romero González-Regueral, Francisco Javier
 * Acuerdos tomados:
-  * Acuerdo 2020-09-01: 
-  * Acuerdo 2020-09-02: 
+  _Sesión de trabajo_ 
 
 ## Resumen ejecutivo ##
 ## Indicadores del proyecto ##
