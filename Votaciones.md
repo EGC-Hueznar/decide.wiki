@@ -152,6 +152,17 @@
   * _Sesión de trabajo_ 
 
 ## Resumen ejecutivo ##
+En este apartado presentaremos lo hecho en el trabajo y datos importantes sobre el trabajo de cada uno de los miembros del equipo. En este trabajo se ha realizado la parte de Votaciones del sistema “Decide”. Para ello, el equipo se encargó de planificar el trabajo con vistas a hacerlo más llevadero. Primero, se propusieron posibles incrementos y se discutió su implementación, teniendo en cuenta si la naturaleza de estos incrementos chocaba o no con el objetivo del sistema decide.
+
+Los incrementos propuestos en un principio fueron 3. El primero era votación binaria. Esto es una votación simple con solo dos posibles respuestas, sí o no. La siguiente era una votación con “nota” o rango de respuesta. En estas votaciones, habría una o varias preguntas cuyas respuestas serían un número entero entre el 0 y el 10 (ambos inclusive). Por último, votaciones de preferencias. En estas votaciones, también habría una o varias preguntas, en las que se le presentan al encuestado varias opciones, y este las tiene que ordenar según su preferencia. Con estos incrementos, sabíamos que estábamos aportando al sistema tipos de votaciones que serían útiles ya que plantea diferentes campos. No obstante, durante el desarrollo del diagrama de entidades, se planteó otro posible incremento. Tras ser discutido por el grupo, finalmente se aceptó. Este cuarto incremento son votaciones, en las que hay una o varias preguntas de opción múltiple. Esto son, preguntas donde el encuestado responderá las opciones que considere dependiendo de la pregunta, es decir, puede no escoger ninguna, escoger todas, o escoger solo algunas.
+
+Con esto planteado, se acaba con el diagrama de entidades, que tiene la siguiente forma:
+![image](https://user-images.githubusercontent.com/56021961/103154284-c45c9380-4796-11eb-83d6-970182160a22.png)
+
+Tras esto, se comenzó con el desarrollo del código. Este se dividió para que todos tuviesen un trabajo equitativo, teniendo en cuenta que hay incrementos que requerirían más integrantes que otros. Tras la repartición, el desarrollo del mismo transcurrió sin ningún problema. En el equipo, debido al buen ambiente que hay entre los integrantes, siempre hay alguien dispuesto a ayudar si otro lo necesita, haciendo que ningún integrante retrase el progreso del trabajo para los demás. 
+
+El código se hizo siguiendo una organización, con comentarios para que las cosas estuviesen más claras, y por supuesto los tests. Una vez desarrollado todo el código con el framework propuesto (Django), quedaría la integración con el resto de equipos y posteriormente el despliegue. Al tener “votaciones”, nuestro equipo sería del que dependerían los demás para sus apartados.
+
 ## Indicadores del proyecto ##
 ## Integración con otros equipos ##
 ## Descripción del sistema ##
