@@ -9,18 +9,18 @@
 * [Miembros del equipo] (https://github.com/EGC-Hueznar/decide/wiki/Votaciones#miembros-del-equipo)
 * [Enlances de interés] (https://github.com/EGC-Hueznar/decide/wiki/Votaciones#enlaces-de-inter%C3%A9s)
 * [Diario del equipo] (https://github.com/EGC-Hueznar/decide/wiki/Votaciones#diario-del-equipo)
-* Resumen ejecutivo 
-* Indicadores del proyecto 
-* Integración con otros equipos 
-* Descripción del sistema 
-* Visión global del proceso de desarrollo 
-* Entorno de desarrollo 
-* Gestión de incidencias 
-* Gestión del código fuente 
-* Gestión de la construcción e integración continua 
-* Gestión de liberaciones, despliegue y entregas 
-* Ejercicio de propuesta de cambio 
-* Conclusiones y trabajo futuro 
+* Resumen ejecutivo (https://github.com/EGC-Hueznar/decide/wiki/Votaciones#resumen-ejecutivo)
+* Indicadores del proyecto (https://github.com/EGC-Hueznar/decide/wiki/Votaciones#indicadores-del-proyecto)
+* Integración con otros equipos (https://github.com/EGC-Hueznar/decide/wiki/Votaciones#integraci%C3%B3n-con-otros-equipos)
+* Descripción del sistema (https://github.com/EGC-Hueznar/decide/wiki/Votaciones#descripci%C3%B3n-del-sistema)
+* Visión global del proceso de desarrollo (https://github.com/EGC-Hueznar/decide/wiki/Votaciones#visi%C3%B3n-global-del-proceso-de-desarrollo)
+* Entorno de desarrollo (https://github.com/EGC-Hueznar/decide/wiki/Votaciones#entorno-de-desarrollo)
+* Gestión de incidencias (https://github.com/EGC-Hueznar/decide/wiki/Votaciones#gesti%C3%B3n-de-incidencias)
+* Gestión del código fuente (https://github.com/EGC-Hueznar/decide/wiki/Votaciones#gesti%C3%B3n-del-c%C3%B3digo-fuente)
+* Gestión de la construcción e integración continua (https://github.com/EGC-Hueznar/decide/wiki/Votaciones#gesti%C3%B3n-de-la-construcci%C3%B3n-e-integraci%C3%B3n-continua)
+* Gestión de liberaciones, despliegue y entregas (https://github.com/EGC-Hueznar/decide/wiki/Votaciones#gesti%C3%B3n-de-liberaciones-despliegue-y-entregas)
+* Ejercicio de propuesta de cambio (https://github.com/EGC-Hueznar/decide/wiki/Votaciones#ejercicio-de-propuesta-de-cambio)
+* Conclusiones y trabajo futuro (https://github.com/EGC-Hueznar/decide/wiki/Votaciones#conclusiones-y-trabajo-futuro)
 
 ### Miembros del equipo: ###
 * [Arroyo Aponte, Francisco Antonio](https://github.com/fraarrapo)
