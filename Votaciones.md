@@ -149,7 +149,7 @@
   * Gómez Pérez, Álvaro
   * Romero González-Regueral, Francisco Javier
 * Acuerdos tomados:
-  _Sesión de trabajo_ 
+  * _Sesión de trabajo_ 
 
 ## Resumen ejecutivo ##
 ## Indicadores del proyecto ##
