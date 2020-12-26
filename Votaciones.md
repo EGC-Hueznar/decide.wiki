@@ -5,6 +5,23 @@
 * Asignatura: Evolución y Gestión de la Configuración
 * Milestone en el que se entrega la documentación: M3/M4
 
+## Indice ##
+* [Miembros del equipo] (https://github.com/EGC-Hueznar/decide/wiki/Votaciones#miembros-del-equipo)
+* [Enlances de interés] (https://github.com/EGC-Hueznar/decide/wiki/Votaciones#enlaces-de-inter%C3%A9s)
+* [Diario del equipo] (https://github.com/EGC-Hueznar/decide/wiki/Votaciones#diario-del-equipo)
+* Resumen ejecutivo 
+* Indicadores del proyecto 
+* Integración con otros equipos 
+* Descripción del sistema 
+* Visión global del proceso de desarrollo 
+* Entorno de desarrollo 
+* Gestión de incidencias 
+* Gestión del código fuente 
+* Gestión de la construcción e integración continua 
+* Gestión de liberaciones, despliegue y entregas 
+* Ejercicio de propuesta de cambio 
+* Conclusiones y trabajo futuro 
+
 ### Miembros del equipo: ###
 * [Arroyo Aponte, Francisco Antonio](https://github.com/fraarrapo)
 * [Blanco Pérez, Alejandro](https://github.com/A-Blanco)
@@ -54,3 +71,16 @@
 * Acuerdos tomados:
   * Acuerdo 2020-02-01: Identificación de las tareas relativas a la documentación del proyecto
   * Acuerdo 2020-02-02: Asignación de las tareas relativas a la documentación del proyecto
+
+## Resumen ejecutivo ##
+## Indicadores del proyecto ##
+## Integración con otros equipos ##
+## Descripción del sistema ##
+## Visión global del proceso de desarrollo ##
+## Entorno de desarrollo ##
+## Gestión de incidencias ##
+## Gestión del código fuente ##
+## Gestión de la construcción e integración continua ##
+## Gestión de liberaciones, despliegue y entregas ##
+## Ejercicio de propuesta de cambio ##
+## Conclusiones y trabajo futuro ##
