@@ -72,6 +72,87 @@
   * Acuerdo 2020-02-01: Identificación de las tareas relativas a la documentación del proyecto
   * Acuerdo 2020-02-02: Asignación de las tareas relativas a la documentación del proyecto
 
+#### Acta 2020-03 ####
+* Asistentes:
+  * Arroyo Aponte, Francisco Antonio
+  * Blanco Pérez, Alejandro
+  * Catalán Camacho, Ana
+  * Cruz Martínez, Carlos
+  * Gómez Pérez, Álvaro
+  * Romero González-Regueral, Francisco Javier
+* Acuerdos tomados:
+  * Acuerdo 2020-03-01: Decisión sobre los tipos de votaciones a implementar
+
+#### Acta 2020-04 ####
+* Asistentes:
+  * Arroyo Aponte, Francisco Antonio
+  * Blanco Pérez, Alejandro
+  * Catalán Camacho, Ana
+  * Cruz Martínez, Carlos
+  * Gómez Pérez, Álvaro
+  * Romero González-Regueral, Francisco Javier
+* Acuerdos tomados:
+  * Acuerdo 2020-04-01: Identificación de las tareas relativas a la implementación del proyecto
+  * Acuerdo 2020-04-02: Asignación de las tareas relativas a la implementación del proyecto
+
+#### Acta 2020-05 ####
+* Asistentes:
+  * Arroyo Aponte, Francisco Antonio
+  * Blanco Pérez, Alejandro
+  * Catalán Camacho, Ana
+  * Cruz Martínez, Carlos
+  * Gómez Pérez, Álvaro
+  * Romero González-Regueral, Francisco Javier
+* Acuerdos tomados:
+  * Acuerdo 2020-05-01: Identificación de las tareas relativas a la documentación del proyecto correspondiente al M2
+  * Acuerdo 2020-05-02: Asignación de las tareas relativas a la documentación del proyecto correspondiente al M2
+
+#### Acta 2020-06 ####
+* Asistentes:
+  * Arroyo Aponte, Francisco Antonio
+  * Blanco Pérez, Alejandro
+  * Catalán Camacho, Ana
+  * Cruz Martínez, Carlos
+  * Gómez Pérez, Álvaro
+  * Romero González-Regueral, Francisco Javier
+* Acuerdos tomados:
+  * Acuerdo 2020-06-01: Aprobación del avance de las tareas de implementación realizadas
+
+#### Acta 2020-07 ####
+* Asistentes:
+  * Arroyo Aponte, Francisco Antonio
+  * Blanco Pérez, Alejandro
+  * Catalán Camacho, Ana
+  * Cruz Martínez, Carlos
+  * Gómez Pérez, Álvaro
+  * Romero González-Regueral, Francisco Javier
+* Acuerdos tomados:
+  * Acuerdo 2020-07-01: Aprobación del avance de las tareas de documentación realizadas
+
+#### Acta 2020-08 ####
+* Asistentes:
+  * Arroyo Aponte, Francisco Antonio
+  * Blanco Pérez, Alejandro
+  * Catalán Camacho, Ana
+  * Cruz Martínez, Carlos
+  * Gómez Pérez, Álvaro
+  * Romero González-Regueral, Francisco Javier
+* Acuerdos tomados:
+  * Acuerdo 2020-08-01: 
+  * Acuerdo 2020-08-02: 
+
+#### Acta 2020-09 ####
+* Asistentes:
+  * Arroyo Aponte, Francisco Antonio
+  * Blanco Pérez, Alejandro
+  * Catalán Camacho, Ana
+  * Cruz Martínez, Carlos
+  * Gómez Pérez, Álvaro
+  * Romero González-Regueral, Francisco Javier
+* Acuerdos tomados:
+  * Acuerdo 2020-09-01: 
+  * Acuerdo 2020-09-02: 
+
 ## Resumen ejecutivo ##
 ## Indicadores del proyecto ##
 ## Integración con otros equipos ##
