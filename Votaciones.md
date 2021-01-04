@@ -158,10 +158,10 @@
   * Morales Llucia, David
   * de los Santos Carrión, Pablo
 * Acuerdos tomados:
-  * Acuerdo 2020-08-01: Configuración de la herramienta Travis CI
-  * Acuerdo 2020-08-02: Configuración de la herramienta Codacy
-  * Acuerdo 2020-08-03: Plan de la configuración para el despliegue en Heroku
-  * Acuerdo 2020-08-04: Planificación para la integración de los módulos
+  * Acuerdo 2021-01-01: Configuración de la herramienta Travis CI
+  * Acuerdo 2021-01-02: Configuración de la herramienta Codacy
+  * Acuerdo 2021-01-03: Plan de la configuración para el despliegue en Heroku
+  * Acuerdo 2021-01-04: Planificación para la integración de los módulos
 
 ## Resumen ejecutivo ##
 En este apartado presentaremos lo hecho en el trabajo y datos importantes sobre el trabajo de cada uno de los miembros del equipo. En este trabajo se ha realizado la parte de Votaciones del sistema “Decide”. Para ello, el equipo se encargó de planificar el trabajo con vistas a hacerlo más llevadero. Primero, se propusieron posibles incrementos y se discutió su implementación, teniendo en cuenta si la naturaleza de estos incrementos chocaba o no con el objetivo del sistema decide.
