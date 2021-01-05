@@ -1,4 +1,5 @@
 <div style="text-align:justify">
+
 # Decide-Huéznar-Votaciones #
 * Grupo 2
 * ID de opera: el número asignado al proyecto (el de la URL)
