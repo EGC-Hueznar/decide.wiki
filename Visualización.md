@@ -47,7 +47,14 @@
 ## Resumen ejecutivo ##
 
 ## Indicadores del proyecto ##
-
+| Miembros del equipo | Horas Asignadas | Commits | LoC | Tests | Issues | Funcionalidad |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
+|  Morales Llucia, David | 50 | - | - | - | - | - | 
+| Pérez Carrillo, Manuel  | 50 | - | - | - | - | - | 
+| Rodríguez Adame, José  | 50 | - | - | - | - | - | 
+| Macias Portillo, Jose Antonio  | 50 | - | - | - | - | - | 
+| San José García, Daniel | 70 | - | - | - | - | - | 
+| Cadenas Sánchez, María Jesús | 50 | - | - | - | - | - | 
 ## Integración con otros equipos ##
 
 ## Descripción del sistema ##
