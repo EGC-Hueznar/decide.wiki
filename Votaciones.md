@@ -1,4 +1,4 @@
-<div style="text-align: justify;">
+<div class=text-justify>
 
 # Decide-Huéznar-Votaciones #
 * Grupo 2
