@@ -52,9 +52,16 @@
 |  Morales Llucia, David | 50 | - | - | - | - | - | 
 | Pérez Carrillo, Manuel  | 50 | - | - | - | - | - | 
 | Rodríguez Adame, José  | 50 | - | - | - | - | - | 
-| Macias Portillo, Jose Antonio  | 50 | - | - | - | - | - | 
+| Macias Portillo, Jose Antonio  | 60 | - | - | - | - | - | 
 | San José García, Daniel | 70 | - | - | - | - | - | 
 | Cadenas Sánchez, María Jesús | 50 | - | - | - | - | - | 
+
+Los indicadores mínimos que deben cumplirse según la normativa del proyecto según las horas asignadas son:
+| Horas Asignadas | Commits | LoC | Tests | Issues |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+|  50 | 10 | 200 | 5 | 5 |
+| 60 | 12 | 240 | 6 | 6 |
+| 70 | 14 | 280 | 7 | 7 | 
 ## Integración con otros equipos ##
 
 ## Descripción del sistema ##
