@@ -61,6 +61,11 @@
 * Acuerdos tomados:
     * Acuerdo 2020-03-01: Realización del cliente móvil haciendo uso de React native.
 
+### Acta 2021-01 ### 
+* Asistentes: José, Álvaro, Nicolás, Francisco Javier, Pablo e Iván
+* Acuerdos tomados:
+    * Acuerdo 2021-01-01: Acuerdo de la petición de un nuevo punto de la API de censo para recoger las votaciones de un usuario.
+
 ## Resumen ejecutivo ##
 
 ## Indicadores del proyecto ##
