@@ -168,20 +168,232 @@ En este apartado presentaremos lo hecho en el trabajo y datos importantes sobre 
 
 Los incrementos propuestos en un principio fueron 3. El primero era votación binaria. Esto es una votación simple con solo dos posibles respuestas, sí o no. La siguiente era una votación con “nota” o rango de respuesta. En estas votaciones, habría una o varias preguntas cuyas respuestas serían un número entero entre el 0 y el 10 (ambos inclusive). Por último, votaciones de preferencias. En estas votaciones, también habría una o varias preguntas, en las que se le presentan al encuestado varias opciones, y este las tiene que ordenar según su preferencia. Con estos incrementos, sabíamos que estábamos aportando al sistema tipos de votaciones que serían útiles ya que plantea diferentes campos. No obstante, durante el desarrollo del diagrama de entidades, se planteó otro posible incremento. Tras ser discutido por el grupo, finalmente se aceptó. Este cuarto incremento son votaciones, en las que hay una o varias preguntas de opción múltiple. Esto son, preguntas donde el encuestado responderá las opciones que considere dependiendo de la pregunta, es decir, puede no escoger ninguna, escoger todas, o escoger solo algunas.
 
-Con esto planteado, se acaba con el diagrama de entidades, que tiene la siguiente forma:
-![image](https://user-images.githubusercontent.com/56021961/103154284-c45c9380-4796-11eb-83d6-970182160a22.png)
+Con esto planteado, se acaba con el diagrama de entidades, que tiene la siguiente forma
 
-Tras esto, se comenzó con el desarrollo del código. Este se dividió para que todos tuviesen un trabajo equitativo, teniendo en cuenta que hay incrementos que requerirían más integrantes que otros. Tras la repartición, el desarrollo del mismo transcurrió sin ningún problema. En el equipo, debido al buen ambiente que hay entre los integrantes, siempre hay alguien dispuesto a ayudar si otro lo necesita, haciendo que ningún integrante retrase el progreso del trabajo para los demás. 
+![Imagen](https://user-images.githubusercontent.com/56021993/103634766-d59c6180-4f47-11eb-9bb7-b345c9328f0a.png)
+
+Tras esto, se comenzó con el desarrollo del código. Este se dividió para que todos tuviesen un trabajo equitativo, teniendo en cuenta que hay incrementos que requerirían más integrantes que otros. Tras la repartición, el desarrollo del mismo transcurrió sin ningún problema. En el equipo, debido al buen ambiente que hay entre los integrantes, siempre hay alguien dispuesto a ayudar si otro lo necesita, haciendo que ningún integrante retrase el progreso del trabajo para los demás.
 
 El código se hizo siguiendo una organización, con comentarios para que las cosas estuviesen más claras, y por supuesto los tests. Una vez desarrollado todo el código con el framework propuesto (Django), quedaría la integración con el resto de equipos y posteriormente el despliegue. Al tener “votaciones”, nuestro equipo sería del que dependerían los demás para sus apartados.
 
 ## Indicadores del proyecto ##
 ## Integración con otros equipos ##
+Con el comienzo del proyecto, el equipo discutió con cuántos equipos más se haría el trabajo. Tras sopesar los pros y los contras de cada opción, se decidió que se haría este trabajo con 3 equipos más (4 en total contando con nosotros)
+* [Decide-Full-Huéznar-Visualización](https://github.com/EGC-Hueznar/decide/tree/vi/develop): este equipo se encarga de la visualización de los resultados de las votaciones, mostrándolos de manera gráfica y más entendibles.
+* [Decide-Full-Huéznar-Censo](https://github.com/EGC-Hueznar/decide/tree/ce/develop): este equipo se encarga de gestionar las personas que podrán emitir su voto en las diferentes votaciones (no confundir con autenticación)
+* [Decide-Full-Huéznar-Cabina](https://github.com/EGC-Hueznar/decide/tree/ca/develop): este equipo se encarga de desarrollar la interfaz de cada votación.
+
 ## Descripción del sistema ##
+En este apartado se describe el subsistema desarrollado desde un punto de vista funcional y arquitectónico. Nuestro subsistema, decide-full-huéznar-votaciones establece las bases de las que partirán los otros subsistemas ya que nuestra principal misión es implementar el modelado de las votaciones que serán utilizadas, modificadas y mostradas por el resto de subsistemas.
+
+A continuación se muestran y desarrollan los diferentes modelos que se han implementado como consecuencia de los cuatro incrementos que se han propuesto en el proyecto. Cada uno de los cuatro incrementos implementa un tipo de votación diferente que se muestra a continuación:
+* Votaciones binarias: en este tipo de votaciones solo se dispone de una pregunta cuyas respuestas son valores binarios, Sí (valor true) o No (valor false)
+* Votaciones normales: en este tipo de votaciones se incluyen varias preguntas cuyas respuestas son valores numéricos enteros que van desde el 0 al 10, ambos inclusive. Una puntuación de cero representa una respuesta de “no de acuerdo” y una puntuación de diez representa una respuesta de “muy de acuerdo”, siendo los valores intermedios respuestas que recaen en la interpretación del usuario final.
+* Votaciones de preferencia: en este tipo de votaciones se incluyen varias preguntas, teniendo cada una de estas varias opciones que se deben ordenar de mayor a menor preferencia. Las respuestas a estas preguntas representan una preferencia dentro de una misma temática o subtemática dentro de la votación en sí. 
+* Votaciones múltiples: en este tipo de votaciones se incluyen varias preguntas, teniendo cada una de estas varias opciones, al menos dos. Por cada una de estas opciones el usuario final puede elegir entre seleccionarla o no, según si está de acuerdo con la opción en función de la pregunta que corresponda.
+
+#### Votaciones Binarias ####
+Para implementar este tipo de votación se han desarrollado dos modelos: VotacionBinaria y RespuestaBinaria. La implementación de dichos modelos se muestra a continuación:
+
+~~~
+class VotacionBinaria(models.Model):
+    id = models.AutoField(primary_key=True)
+    titulo = models.CharField(max_length=60)
+    descripcion = models.TextField()
+
+class RespuestaBinaria(models.Model):
+    id = models.AutoField(primary_key=True)
+    votacionBinaria = models.ForeignKey(VotacionBinaria,on_delete = models.CASCADE)
+    respuesta = models.BooleanField(choices =[(1,('Sí')),(0,('No'))])
+~~~
+
+En el caso de la votación binaria se almacenan los campos: id, título y descripción.
+
+En el caso de la respuesta binaria se almacenan los campos: id, respuesta y votación binaria asociada.
+
+Adicionalmente a estos modelos, se han implementado métodos auxiliares que ayudan con las operaciones que se realizan con los modelos, con el objetivo de facilitar en la medida de lo posible el trabajo de los otros subsistemas.
+
+Estos métodos auxiliares permiten:
+* Contar el número de respuestas a “Sí” de una votación binaria.
+* Contar el número de respuestas a “No” de una votación binaria.
+* Añadir una nueva respuesta a una votación binaria.
+
+#### Votaciones Normales ####
+Para implementar este tipo de votación se han desarrollado tres modelos: Votación, Pregunta y Respuesta. La implementación de dichos modelos se muestra a continuación:
+
+~~~
+class Votacion(models.Model):
+    id = models.AutoField(primary_key=True)
+    titulo = models.CharField(max_length=60)
+    descripcion = models.TextField()
+
+class Pregunta(models.Model):
+    id = models.AutoField(primary_key=True)
+    votacion = models.ForeignKey(Votacion,on_delete = models.CASCADE)
+    textoPregunta = models.CharField(max_length=50)
+
+class Respuesta(models.Model):
+    id = models.AutoField(primary_key=True)
+    pregunta = models.ForeignKey(Pregunta,on_delete = models.CASCADE)
+    respuesta = models.IntegerField(validators=[MaxValueValidator(10), MinValueValidator(0)])
+~~~
+
+En el caso de la votación se almacenan los campos: id, título y descripción.
+
+En el caso de la pregunta se almacenan los campos: id, texto de la pregunta y votación asociada.
+
+En el caso de la respuesta se almacenan los campos: id, respuesta y pregunta asociada.
+
+Adicionalmente a estos modelos, se han implementado métodos auxiliares que ayudan con las operaciones que se realizan con los modelos, con el objetivo de facilitar en la medida de lo posible el trabajo de los otros subsistemas.
+
+Estos métodos auxiliares permiten:
+* Contar el número de preguntas que tiene una votación
+* Añadir una nueva pregunta a una votación
+* Contar el número de respuestas que tiene una pregunta
+* Calcular la media de las respuestas de una pregunta
+* Calcular la pregunta con más calificación y la de menor calificación
+* Añadir una nueva respuesta a una pregunta
+
+#### Votaciones Preferencia ####
+Para implementar este tipo de votación se han desarrollado tres modelos: VotaciónPreferencia, PreguntaPreferencia, OpcionRespueta y RespuestaPreferencia. La implementación de dichos modelos se muestra a continuación:
+
+~~~
+class VotacionPreferencia(models.Model):
+    id = models.AutoField(primary_key=True)
+    titulo = models.CharField(max_length=60)
+    descripcion = models.TextField()
+
+class PreguntaPreferencia(models.Model):
+    id = models.AutoField(primary_key=True)
+    votacionPreferencia = models.ForeignKey(VotacionPreferencia,on_delete = models.CASCADE)
+    textoPregunta = models.CharField(max_length=50)
+
+class OpcionRespuesta(models.Model):
+    id = models.AutoField(primary_key=True)
+    preguntaPreferencia = models.ForeignKey(PreguntaPreferencia,on_delete = models.CASCADE)
+    nombre_opcion = models.CharField(max_length=100)
+
+class RespuestaPreferencia(models.Model):
+    id = models.AutoField(primary_key=True)
+    opcionRespuesta = models.ForeignKey(OpcionRespuesta,on_delete = models.CASCADE)
+    orden_preferencia = models.PositiveIntegerField(blank=True, null=True)
+~~~
+
+En el caso de la votación de preferencia se almacenan los campos: id, título y descripción.
+
+En el caso de la pregunta de preferencia se almacenan los campos: id, texto de la pregunta y votación de preferencia asociada.
+
+En el caso de la opción de la respuesta se almacenan los campos: id, nombre de la opción y pregunta de preferencia asociada.
+
+En el caso de la respuesta de preferencia se almacenan los campos: id, orden de preferencia y la opción de la respuesta asociada.
+
+Adicionalmente a estos modelos, se han implementado métodos auxiliares que ayudan con las operaciones que se realizan con los modelos, con el objetivo de facilitar en la medida de lo posible el trabajo de los otros subsistemas.
+
+Estos métodos auxiliares permiten:
+* Contar el número de preguntas de preferencia que tiene una votación de preferencia
+* Añadir una nueva pregunta de preferencia a una votación de preferencia
+* Contar el número de opciones que tiene una pregunta de preferencia
+* Añadir una nueva opción a una pregunta de preferencia
+* Añadir una nueva respuesta a una opción
+* Calcular la media de preferencia de una opción
+* Crear un listado con las veces que se ha puesto en cada posición de preferencia una opción en concreto
+
+#### Votaciones Múltiples ####
+Para implementar este tipo de votación se han desarrollado tres modelos: VotaciónMultiple, PreguntaMultiple, RespuestaMultiple. La implementación de dichos modelos se muestra a continuación:
+
+~~~
+class VotacionMultiple(models.Model):
+    id = models.AutoField(primary_key=True)
+    titulo = models.CharField(max_length=60)
+    descripcion = models.TextField()
+ 
+class PreguntaMultiple(models.Model):
+    id = models.AutoField(primary_key=True)
+    votacionMultiple = models.ForeignKey(VotacionMultiple,on_delete = models.CASCADE)
+    textoPregunta = models.CharField(max_length=50)
+ 
+class OpcionMultiple(models.Model):
+    id = models.AutoField(primary_key=True)
+    preguntaMultiple = models.ForeignKey(PreguntaMultiple,on_delete = models.CASCADE)
+    nombre_opcion = models.CharField(max_length=100)
+    n_votado = models.PositiveIntegerField(blank=True, null=True,default=0)
+~~~
+
+En el caso de la votación múltiple se almacenan los campos: id, título y descripción.
+
+En el caso de la pregunta múltiple se almacenan los campos: id, texto de la pregunta y votación múltiple asociada.
+
+En el caso de la opción múltiple se almacenan los campos: id, nombre de la opción, número de veces que se ha votado la opción y pregunta múltiple asociada.
+
+Adicionalmente a estos modelos, se han implementado métodos auxiliares que ayudan con las operaciones que se realizan con los modelos, con el objetivo de facilitar en la medida de lo posible el trabajo de los otros subsistemas.
+
+Estos métodos auxiliares permiten:
+* Contar el número de preguntas múltiples que tiene una votación múltiple
+* Añadir una nueva pregunta múltiple a la votación
+* Contar el número de opciones de una pregunta múltiple
+* Añadir una nueva opción a una pregunta múltiple
+* Contar el número de opciones que tiene una pregunta múltiple
+* Votar a un conjunto de opciones asociadas a una pregunta
+* Votar a una opción en concreto de una pregunta
+
+Como se puede observar en los apartados anteriores se han implementado diversos modelos y métodos auxiliares que tienen una complejidad que se tiene que tener en cuenta. Por lo tanto, para asegurarnos de que este código implementado realiza las funciones esperadas se han implementado una serie de clases de “test”.
+
+En estos test se realizan pruebas sobre las operaciones de creación, lectura, actualización y borrado de todos los modelos previamente descritos. Adicionalmente se han implementado pruebas para cada uno de los métodos auxiliares utilizados. La comprobación del funcionamiento de estos últimos es especialmente importante ya que, probablemente, serán utilizados por el resto de subsistemas y el porcentaje de ocurrencia de fallos se debe minimizar con el objetivo de no provocar fallos que afecten al sistema en su completitud. 
+
+La estructura que se ha seguido en estos “test” es la habitual. Se comienza con un método de “setUp” que “prepara” el terreno para la prueba. Se sigue con la realización y comprobaciones del propio “test” y se termina con el método de “tearDown” que revierte al estado previo a la prueba.
+
+Finalmente se ha implementado el registro de todos estos modelos, y algunos de los métodos, en la sección de administrador de Django. Este es el apartado que será más utilizado por los integrantes de los otros subsistemas, y por tanto el que más afecte al trabajo de los miembros de estos, ya que es donde podrán observar y comprobar que sus subsistemas están realizando correctamente sus funciones de una forma más gráfica.
+
+Con el fin de mostrar como se ha implementado esta funcionalidad se muestra a continuación	como se ha realizado este registro para el modelo de votación binaria:
+
+~~~
+class VotacionBinariaAdmin(admin.ModelAdmin):
+      list_display=('id','titulo','descripcion','Numero_De_Trues','Numero_De_Falses')
+      inlines =[RespuestaBinariaInline] 
+      admin.site.register(VotacionBinaria,VotacionBinariaAdmin)
+~~~
+
+Con la propiedad “list_display” se indican los atributos del modelo que se mostrarán en el listado de votaciones binarias creadas.
+
+Con la propiedad “inlines” se indica que a la hora de crear una votación, se puedan añadir respuestas asociadas a la votación directamtente.
+
+Finalmente se registra el modelo asociado a la clase de administrador creada.
+
 ## Visión global del proceso de desarrollo ##
 ## Entorno de desarrollo ##
 ## Gestión de incidencias ##
 ## Gestión del código fuente ##
+Para comenzar con la gestión del código, los coordinadores de cada grupo (previamente designados) se reunieron para comentar los aspectos generales de la gestión, llegando a una serie de pautas, las cuales todos y cada uno de los subequipos deben seguir a la hora de realizar cualquier cambio o incremento en el código desde sus respectivos repositorios. Ya que debido a la situación actual no se puede hacer de forma presencial, esta reunión se haría telemáticamente mediante Discord. En nuestro caso, el coordinador sería Carlos Cruz Martínez, que una vez finalizada la reunión con el resto de los coordinadores de los distintos subsistemas, fue el encargado de transmitirnos las pautas marcadas, mediante una reunión al resto de miembros del equipo de desarrollo. Por lo tanto, se comentarán dos apartados de la gestión de código.
+
+El primer apartado será la gestión de código en general. La gestión de github, la estrategia de ramas… Se decidió que se usaría gitflow. Primero, se decidirá un encargado de clonar el repositorio base para nuestra organización. A partir de ese repositorio, de la que nacerían 4 ramas develop, una para cada uno de los equipos (votaciones, visualización, cabinas, censo). De cada una de estas ramas, se crearían las ramas “feature” dependiendo de cada funcionalidad que se fuese a implementar o cualquier otro cambio que se crea oportuno.
+
+Tras decidir esto, se creó la rama máster, forkeando del repositorio original de EGC. En esta rama master no se realizarán cambios, ya que será la versión final, hasta que se desarrolle todos los subsistemas que componen nuestra organización decide/Hueznar. A partir de máster se crearon las 4 ramas siguiendo las directrices decididas. Para diferenciar qué rama pertenece a cada subgrupo, se acordaría en la reunión la política de nombres.Las ramas seguirán el esquema XX/develop, donde XX serían las iniciales de cada uno de los subsistemas:
+* CA para Cabina
+* CE para Censo
+* VI para visualización
+* VO para votaciones
+
+Quedando en nuestro caso vo/develop, se crearían a partir de aquí las diferentes ramas para las distintas tareas que se realizarán en nuestro subsistema. Estas ramas también tendrían que seguir unas directrices que se acordaron en la reunión de coordinadores. Se llamarán feature/XX-YYY, siendo XX lo mismo que antes (iniciales de cada subsistema) e YYY el número de issue de ese módulo. En nuestro caso, comenzamos a partir de feature/vo-015, ya que las primeras 14 issues son parte de la documentación a realizar. 
+
+El segundo apartado es la Gestión del código fuente del equipo.
+
+Dentro de cada subsistema, el equipo tendría que decidir de que manera y en que momento se hacen los commits, quien se encarga de mergear los incrementos en la rama develop, cuál sería la política de comentarios, etc. En nuestro caso, explicaremos todo el proceso. 
+
+Primero de todo, se parte de la rama vo/develop. Para cada issue de código, habrá que crear una rama (de la forma explicada anteriormente). Aunque las issues las tengamos creadas con anterioridad por la organización y repartición del trabajo, las ramas se crean en el momento en el que se necesitan. Nosotros crearemos una rama para cada issue (en lugar de por funcionalidad) para tener organizado y diferenciado el repositorio. Una vez creada la rama, el encargado o los encargados de cada parte comenzará con el desarrollo del código. Este código tendrá que ser ordenado,claro y lo más “correcto” posible, para evitar agrandar la deuda técnica en un futuro además de lograr que su visualización sea lo más limpia posible.
+
+Además, el código irá acompañado por comentarios, que diferenciarán cada parte de este para que (en caso de errores) sea más fácil la identificación de cada parte, o por si alguien externo o cualquier miembro de otro subsistema quiere ver el código, le sea más fácil entenderlo. Una vez terminado de desarrollar el código, se procederá al commit. En este commit, se intentará (en la medida de lo posible) seguir unas reglas para hacer buenos commits. Cada commit se dividirá en varios apartados, donde se marcará un título y un cuerpo. En el título, marcaremos qué tipo de commit es (si es para arreglar un error, para refactorizar, para subir código). En el cuerpo, se explicará brevemente qué es lo que se ha subido, sin entrar en mucho detalle y en menos de 50 caracteres. Antes de hacer cada commit, se asegurará que ningún otro miembro del equipo esté trabajando con esa rama, asi se evitan conflictos al subir código y  nos aseguramos de que el trabajo se ha hecho a partir de la última versión de la rama. Esto, aunque se pudiese arreglar si hay algún conflicto, se hace para prevenir que haya algún fallo, haciendo más fácil la gestión de código. En cada repositorio local, se hará desde la consola tanto los pull, como el cambio a la nueva rama, y luego los adds, commits y push. Cada miembro del equipo debe asegurarse de que ha hecho todos los pasos anteriores antes de subir mediante push sus cambios.
+
+Una vez hecho todo esto, el responsable de este cambio o incremento se encargará de comunicar a Carlos Cruz Martínez la finalización de su tarea mediante cualquier medio de comunicación descrito. Luego, Carlos Cruz Martínez se encargará desde github de mergear la rama feature con la rama develop, arreglando conflictos si surgiesen e informando al equipo cuando esté hecho. Estos merge suelen realizarse sin ningún problema debido a la organización y el cuidado constante que se tiene en la gestión del código.
+ 
+No obstante, aún teniendo en cuenta la organización que tenemos para el código, la constante comunicación entre los miembros del equipo mediante diferentes canales hace que siempre se esté informado del trabajo de otros, haciendo que sea muy difícil que surja algún conflicto por choque entre varios commits, o cambios a las mismas ramas, ya que en caso de tener dependencias con otro miembro del equipo, se le comunicaría para tener cuanto antes esta parte.
+
+Un ejemplo de cómo se deben hacer los commits es el siguiente:
+[Enlace de GitHub](https://github.com/EGC-Hueznar/decide/commit/dea55021e9fd152d14d8736ac60438337dcefcfb)
+
+![Commit](https://user-images.githubusercontent.com/56021993/103637168-5a3caf00-4f4b-11eb-8976-16f7adc285cc.png)
+
+El enlace lleva directamente a un commit hecho por el integrante del grupo Carlos Cruz Martínez, mostrado después en la captura. En él, se pueden ver las dos partes diferenciadas del commit. En el título “Código VO/019”, se diferencia si es código nuevo o arreglo, en este caso arreglo, y la rama, en este caso VO/019. Más abajo, se explica de forma sencilla y clara lo incluido o arreglado en el código subido. En este commit, se implementaban tests del método de votaciones binarias, necesarios para probar el correcto funcionamiento de estas. Estos mensajes de commit ayudan a clarificar en qué punto se encuentra el proyecto.
+
 ## Gestión de la construcción e integración continua ##
 ## Gestión de liberaciones, despliegue y entregas ##
 ## Ejercicio de propuesta de cambio ##
