@@ -1,5 +1,3 @@
-<div style="text-align: justify;">
-
 # Decide-Huéznar-Votaciones #
 * Grupo 2
 * ID de opera: el número asignado al proyecto (el de la URL)
@@ -426,5 +424,3 @@ El enlace lleva directamente a un commit hecho por el integrante del grupo Carlo
 ## Gestión de liberaciones, despliegue y entregas ##
 ## Ejercicio de propuesta de cambio ##
 ## Conclusiones y trabajo futuro ##
-
-</div>
