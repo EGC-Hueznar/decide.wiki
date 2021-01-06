@@ -72,6 +72,8 @@
 
 ## Integración con otros equipos ##
 
+* **[decide-full-hueznar-censo](https://github.com/orgs/EGC-Hueznar/teams/censo)** : petición de un nuevo punto de la API tal y como se refleja en el Acuerdo 2021-01-01 del Acta 2021-01 realizada telematicamente. El motivo de este cambio es para mejorar la accesibilidad de la pagina. Queríamos una respuesta de la API donde dado el id de un votante nos devuelva las id de las votaciones donde participa en el censo. Con estos datos filtramos las votaciones para mostrar solo las activas en el momento en el que se vote.
+
 ## Descripción del sistema ##
 
 ## Visión global del proceso de desarrollo ##
