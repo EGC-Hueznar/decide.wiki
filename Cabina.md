@@ -85,6 +85,7 @@
 
 ## Gestión del código fuente ##
 A continuación, se describirán los detalles relacionados con la gestión del código del proyecto.
+
 Por cada issue se generará una rama como se especifica en el documento de decide-full-Huéznar. Además, cada incremento funcional o paquete de pruebas pertenecerá a una rama que tendrá sentido por sí sola en cuanto a funcionalidad. De este modo la organización del repositorio queda clara al estar relacionadas las diferentes ramas con las issues que se han de implementar, evitándose confusiones a la hora de realizar dichos incrementos. Algunas ramas podrán ser modificadas por varios integrantes del grupo de trabajo en el caso de que sea necesario. Este hecho también debe verse reflejado en la asignación de las respectivas tareas.
 
 Como se aprecia en el tablero del equipo, se han creado una cantidad importante de ramas debido a que el equipo de trabajo ha intentado que, en todo momento, las tareas sean lo más cortas y concretas en la medida de lo posible. Esto provoca que la mayoría de las ramas tengan muy pocos commits y un solo integrante. De este modo evitamos conflictos y resulta más fácil y rápido poder implementar un incremento funcional o paquete de pruebas.
@@ -103,10 +104,10 @@ Por último, se tratará el caso de los commits como el de [Adición de pruebas 
 Una vez la funcionalidad, prueba o arreglo por el que se haya creado la issue y la rama se haya terminado se hará un pull requesst de dicha rama hacia la rama ca/develop. Si Travis está correctamente implementado, deberá pasar las pruebas antes de realizar el merge. Cabe recalcar esto último, debido a que el travis.yml no ha sido completamente configurado hasta pocos días antes del Milestone 2. Además, si existiese conflicto con alguna parte del código que ya estuviese subido a la rama ca/develop, el demandante del pull request deberá solicitar la ayuda del autor del código que ofrece el conflicto en cuestión. Por ejemplo, si a Pablo al intentar hacer pull request le surge un conflicto en parte del código subido por Iván anteriormente, Iván debería ayudar a Pablo para la solución del error, si este así lo solicita.
  Si hubiese algún tipo de error de mayor importancia deberán realizar una hotfix en la que se subsanen los desperfectos.
 
-Para generar los mensajes de los commits, se ha seguido la política de commits que se detalla a continuación:
--      El título del mensaje será el de la rama a la que pertenece 
--      Seguidamente se añadirá una pequeña descripción de la funcionalidad implementada. 
+Para generar los mensajes de los commits, se ha seguido la política de commits que se detalla a continuación. El título del mensaje será el de la rama a la que pertenece y seguidamente se añadirá una pequeña descripción de la funcionalidad implementada. 
 
+`feature/CA-021 <nombre de la rama>
+ Prueba si los métodos no son llamados en componentDidMount <descripción de la funcionalidad implementada>`
 
 Como ejemplo, ponemos el commit [feature/CA-021 Prueba si los métodos no son llamados en componentDidMount](https://github.com/EGC-Hueznar/decide/commit/4f6e9bf18d91bd710caafd36a3f224fdd756be65). Para ello debemos aclarar la política de ramas que aparece en la página de portada del equipo decide-full-Hueznar, donde se usa el nombre de la issue que corresponde a la funcionalidad precedido de la palabra “feauture/” o “hotfix/” según corresponda. Siguiendo el ejemplo vemos que se trata de una “feature” perteneciente a la issue número 21 de cabina y nos da información sobre su contenido. En este caso una prueba sobre el método componentDidMount perteneciente al componente App.js que comprueba que otros métodos no son llamados cuando no corresponde.
 
