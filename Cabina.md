@@ -106,9 +106,8 @@ Una vez la funcionalidad, prueba o arreglo por el que se haya creado la issue y 
 
 Para generar los mensajes de los commits, se ha seguido la política de commits que se detalla a continuación. El título del mensaje será el de la rama a la que pertenece y seguidamente se añadirá una pequeña descripción de la funcionalidad implementada. 
 
-`feature/CA-021 <nombre de la rama> 
-
- Prueba si los métodos no son llamados en componentDidMount <descripción de la funcionalidad implementada>`
+`feature/CA-021 (nombre de la rama)
+ Prueba si los métodos no son llamados en componentDidMount (descripción de la funcionalidad implementada)`
 
 Como ejemplo, ponemos el commit [feature/CA-021 Prueba si los métodos no son llamados en componentDidMount](https://github.com/EGC-Hueznar/decide/commit/4f6e9bf18d91bd710caafd36a3f224fdd756be65). Para ello debemos aclarar la política de ramas que aparece en la página de portada del equipo decide-full-Hueznar, donde se usa el nombre de la issue que corresponde a la funcionalidad precedido de la palabra “feauture/” o “hotfix/” según corresponda. Siguiendo el ejemplo vemos que se trata de una “feature” perteneciente a la issue número 21 de cabina y nos da información sobre su contenido. En este caso una prueba sobre el método componentDidMount perteneciente al componente App.js que comprueba que otros métodos no son llamados cuando no corresponde.
 
