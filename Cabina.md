@@ -76,14 +76,126 @@
 
 ## Descripción del sistema ##
 
-En este apartado explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico de nuestro módulo de cabina. Nuestro proyecto consta principalmente de 2 incrementos funcionales para la aplicación: **la realización de una interfaz moderna con React** y **la creación de un cliente móvil que permita realizar las votaciones que se han creado en la aplicación de Decide**. Para la realización del proyecto se ha utilizado el framework de React Native. Esta elección se llevó a cabo debido a la versatilidad de este framework para generar código válido tanto para móvil como para web.
+En este apartado explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico de nuestro módulo de cabina. Nuestro proyecto consta principalmente de 2 incrementos funcionales para la aplicación: **la realización de una interfaz moderna con React** y **la creación de un cliente móvil que permita realizar las votaciones que se han creado en la aplicación de Decide**. Para la realización del proyecto se ha utilizado el framework de React Native y la plataforma Expo que nos permitirá construir el código para cada plataforma (Android y web en este caso). Esta elección se llevó a cabo debido a la versatilidad de este framework para generar código válido tanto para móvil como para web.
 
 Así podemos separar el front-end de la aplicación del back-end creando un proyecto que se comunica con Decide a través de llamadas a los distintos puntos ofrecidos por la API. Este proyecto se ha creado dentro de un directorio **decide-react** dentro del módulo booth del proyecto de Django (Cabina). 
 
 A continuación se explicará la arquitectura de la implementación. Como hemos comentado anteriormente ésta se aloja en la carpeta con ruta `/decide/booth/decide-react`. En esta carpeta se encuentran los diferentes archivos necesarios para la definición de la aplicación en un entorno de Node.js:
 
-* **./src** : Es la carpeta principal del proyecto. En este directorio se definen los componentes de React, se crean los archivos de test de los componentes, se alojan los archivos de configuración de las pruebas y distintos archivos auxiliares.
-> * fe
+1. `./src` : Es la carpeta principal del proyecto. En este directorio se definen los componentes de React, se crean los archivos de test de los componentes, se alojan los archivos de configuración de las pruebas y distintos archivos auxiliares.
+* `/src/components/` : Están los componentes auxiliares de la aplicación que luego se utilizarán en el archivo principal App.js (para conocer en profundidad en qué consiste un componente en React adjuntamos [este link](https://es.reactjs.org/docs/react-component.html) con información adicional de la documentación de React). Un ejemplo de un componente puede ser Login.js que será el componente que lleva a cabo el inicio de sesión de la aplicación:
+
+<pre>
+export default class Login extends Component {
+
+    state = {
+        form: {
+            username: '',
+            password: ''
+        },
+        error: false
+
+    }
+
+    onSubmitLogin = () => {
+       ...
+    }    
+
+    getUser = () => {
+       ...
+    }
+  
+    handleChange = (name, value) => {        
+       ...
+    }
+
+    render() {
+        return (
+            <View>
+                ...
+            </View>
+        );
+    }
+}
+</pre>
+
+
+* `/src/crypto/` : Se encuentra los ficheros auxiliares utilizados para la encriptación de votaciones en la aplicación. Coinciden con las librerias utilizadas en el proyecto Decide original.
+
+* `/src/test/` : En este directorio se encuentran los ficheros de test de cada componente ( `<nombre del componente>.test.js` ). Los tests de componentes utilizamos el framework de testing  [Jest](https://jestjs.io/) y [Enzyme](https://enzymejs.github.io/enzyme/). Un ejemplo de la arquitectura que siguen estos ficheros: 
+
+
+<pre>
+describe('Testing AsyncStorage methods',() => {
+    
+    //Mockeamos las llamadas externas de AsyncStorage
+    jest.mock('@react-native-community/async-storage', () => ({
+        AsyncStorage: {
+            setItem: jest.fn(),
+            getItem: jest.fn(),
+            clear: jest.fn(),
+          }
+    }));
+
+    it('check if setItem in AsyncStorage is called through handleSetStorage', async () => {
+        ...
+    });
+
+    it('check if getItem in AsyncStorage is called through handleGetStorage', async () => {
+        ...
+    });
+})
+
+describe('mocking handleGetStorage', () => {
+    ...
+ }
+</pre>
+
+* `/src/App.js` : Es el **componente principal** de la aplicación. En este componente se define la estructura principal de la interfaz mediante renderización condicional muestra otros componentes según el estado actual de la aplicación. También actúa de componente padre de todos los demás ya que éste los contiene.
+
+* **Ficheros auxiliares**: en esta carpeta también encontramos ficheros auxiliares que contienen parámetros o funciones que se repiten con asiduidad en el código del proyecto. En esta categoria encontramos `config.json` que guarda las urls de las llamadas a la API (se deberá configurar según el entorno local o de despliegue) y `utils.js` donde se define la función postData que nos permite realizar un POST a la API con los parámetros necesarios.
+
+**config.json**:
+<pre>
+{
+    "BASE_URL": "",
+    "LOGIN_URL": "/authentication/login/",
+    "GETUSER_URL": "/authentication/getuser/",
+    "LOGOUT_URL": "/authentication/logout/",
+    "STORE_URL": "/store/",
+    "VOTING_URL": "/voting/",
+    "CENSUS_VOTINGS_URL": "/census/votings/",
+    "KEYBITS": 256
+}
+</pre>
+
+**utils.js**
+<pre>
+import axios from 'axios';
+
+export const postData = (url, data, token=undefined) => {
+    const headers = {
+        'content-type': 'application/json',
+    };
+    if (token) {
+        headers['Authorization'] = 'Token ' + token;
+    }
+    const options = {headers};
+    return axios.post(url, data, options)
+        .then(response => {
+            if (response.status === 200) { 
+                return response;
+            } else {
+                return Promise.reject(response.statusText);
+            }
+        });
+};
+</pre>
+
+* **Ficheros de configuración**: `jestSetupFile.js` y `setupTests.js` que contienen configuración de alguna dependencia necesaria para las pruebas de componentes.
+
+2. **Ficheros de configuración globales**: `app.json`, `AppEntry.js`, `babel.config.js`, `package.json` que se refieren a la configuración general de la aplicación de Expo, el fichero que define a App como componente raiz, la configuración del framework Babel y las dependencias que instalará Node.js, respectivamente.
+
 ## Visión global del proceso de desarrollo ##
 
 ## Entorno de desarrollo ##
