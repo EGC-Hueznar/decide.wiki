@@ -5,12 +5,12 @@
 * Asignatura: Evolución y Gestión de la Configuración
 * Milestone en el que se entrega la documentación: M3/M4
 
-## Indice ##
+## Índice ##
 * [Miembros del equipo](https://github.com/EGC-Hueznar/decide/wiki/Censo#miembros-del-equipo)
 * [Enlances de interés](https://github.com/EGC-Hueznar/decide/wiki/Censo#enlaces-de-inter%C3%A9s)
 * [Diario del equipo](https://github.com/EGC-Hueznar/decide/wiki/Censo#diario-del-equipo)
-* [Resumen de total de reuniones empleadas en el equipo]()
-* [Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes]()
+* [Resumen de total de reuniones empleadas en el equipo](https://github.com/EGC-Hueznar/decide/wiki/Censo#resumen-de-total-de-reuniones-empleadas-en-el-equipo)
+* [Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes](https://github.com/EGC-Hueznar/decide/wiki/Censo#actas-de-acuerdos-de-las-reuniones-en-las-que-se-tomaron-decisiones-importantes)
 * [Resumen ejecutivo](https://github.com/EGC-Hueznar/decide/wiki/Censo#resumen-ejecutivo)
 * [Indicadores del proyecto](https://github.com/EGC-Hueznar/decide/wiki/Censo#indicadores-del-proyecto)
 * [Integración con otros equipos](https://github.com/EGC-Hueznar/decide/wiki/Censo#integraci%C3%B3n-con-otros-equipos)
@@ -40,9 +40,9 @@
 
 ## Resumen de total de reuniones empleadas en el equipo ##
 * Total de reuniones: TR
-* Total de reuniones presenciales: TRP
+* Total de reuniones presenciales: 0
 * Total de reuniones virtuales: TRV
-* Total de tiempo empleado en reuniones presenciales: TTRP
+* Total de tiempo empleado en reuniones presenciales: 0h
 * Total de tiempo empleado en reuniones virtuales: TTRP
 
 ## Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes ##
