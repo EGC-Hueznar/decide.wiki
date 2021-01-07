@@ -37,11 +37,11 @@
 ## Diario del Equipo ##
 
 ### Resumen de total de reuniones empleadas en el equipo ###
-* Total de reuniones: 8
+* Total de reuniones: 9
 * Total de reuniones presenciales: 0
-* Total de reuniones virtuales: 6h
+* Total de reuniones virtuales: 6,5h
 * Total de tiempo empleado en reuniones presenciales: 0h
-* Total de tiempo empleado en reuniones virtuales: 6h
+* Total de tiempo empleado en reuniones virtuales: 6,5h
 
 ### Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes ###
 
