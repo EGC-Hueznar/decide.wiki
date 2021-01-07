@@ -36,16 +36,16 @@
 
 ## Diario del Equipo ##
 
-## Resumen de total de reuniones empleadas en el equipo ##
+### Resumen de total de reuniones empleadas en el equipo ###
 * Total de reuniones: 8
 * Total de reuniones presenciales: 0
 * Total de reuniones virtuales: 6h
 * Total de tiempo empleado en reuniones presenciales: 0h
 * Total de tiempo empleado en reuniones virtuales: 6h
 
-## Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes ##
+### Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes ###
 
-### Acta 2020-01 ###
+#### Acta 2020-01 ####
 * Asistentes:
   * Cañizares Juan, Manuel
   * Gómez Aguilera, Francisco
@@ -57,7 +57,7 @@
   * Acuerdo 2020-01-01: Número de grupo con el que integrarnos y cuáles son estos
   * Acuerdo 2020-01-02: Elección del coordinador del equipo
 
-### Acta 2020-02 ###
+#### Acta 2020-02 ####
 * Asistentes:
   * Cañizares Juan, Manuel
   * Cruz Martínez, Carlos
@@ -70,7 +70,7 @@
   * Acuerdo 2020-02-04: Política de ramas
   * Acuerdo 2020-02-05: Política de peticiones a otros equipos
 
-### Acta 2020-03 ###
+#### Acta 2020-03 ####
 * Asistentes:
   * Cañizares Juan, Manuel
   * Gómez Aguilera, Francisco
@@ -83,7 +83,7 @@
   * Acuerdo 2020-03-02: Reparto inicial del trabajo
   * Acuerdo 2020-03-03: Seguimiento de las políticas utilizadas por todos los equipos integrados
 
-### Acta 2020-04 ###
+#### Acta 2020-04 ####
 * Asistentes:
   * Cañizares Juan, Manuel
   * Gómez Aguilera, Francisco
@@ -97,7 +97,7 @@
   * Acuerdo 2020-04-03: Gestión de las incidencias
   * Acuerdo 2020-04-04: Gestión del código fuente
 
-### Acta 2020-01 ###
+#### Acta 2020-01 ####
 * Asistentes:
   * Cañizares Juan, Manuel
   * Cruz Martínez, Carlos
@@ -109,7 +109,7 @@
   * Acuerdo 2021-01-03: Plan de la configuración para el despliegue en Heroku
   * Acuerdo 2021-01-04: Planificación para la integración de los módulos
 
-### Acta 2020-02 ###
+#### Acta 2020-02 ####
 * Asistentes:
   * Cañizares Juan, Manuel
   * Gómez Aguilera, Francisco
@@ -121,7 +121,7 @@
   * Acuerdo 2021-02-01: Gestión de los commits
   * Acuerdo 2021-02-02: Seguimiento de la gestión de la integración acordada entre todos los equipos
 
-### Acta 2020-03 ###
+#### Acta 2020-03 ####
 * Asistentes:
   * Cañizares Juan, Manuel
   * Gómez Aguilera, Francisco
