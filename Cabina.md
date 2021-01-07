@@ -69,6 +69,15 @@
 ## Resumen ejecutivo ##
 
 ## Indicadores del proyecto ##
+| Miembros del equipo | Horas | Commits | LoC | Tests | Issues | Incremento |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
+| [De los Santos Carrión, Pablo](https://github.com/pasanca7) | - | - | - | - | - | - | 
+| [Gamaza Díaz, José](https://github.com/josgamdia1) | - | - | - | - | - | - | 
+| [Martos Suero, Álvaro Ezequiel](https://github.com/alvez29) | - | - | - | - | - | - | 
+| [Pazos Sardella, Nicolás](https://github.com/nicpazsar) | - | - | - | - | - | - | 
+| [Rosa Rodríguez, Francisco Javier](https://github.com/frarosrod2) | - | - | - | - | - | - | 
+| [Santos Domínguez, Iván](https://github.com/ivasandom) | - | - | - | - | - | - | 
+| **TOTAL** | - | - | - | - | - | - |
 
 ## Integración con otros equipos ##
 
