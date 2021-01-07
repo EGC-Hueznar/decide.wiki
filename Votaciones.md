@@ -388,6 +388,102 @@ A continuación, se muestra un ejemplo de cómo se actúa internamente en el cas
 
 ## Entorno de desarrollo ##
 ## Gestión de incidencias ##
+En cuanto al gestión de incidencias que se ha seguido durante el desarrollo de nuestra parte del proyecto la modificación y adición de funcionalidades al subsistema de votaciones, se ha dividido en dos partes; las incidencias internas, que son incidencias relacionadas con el propio trabajo del equipo de Votaciones. Y las incidencias externas, que son incidencias relacionadas con los equipos de desarrollo con lo que cooperamos.
+
+En primer lugar explicaremos el procedimiento de creación, gestión y resolución de incidencias internas.
+
+Dentro de las incidencias internas que se contemplan en nuestra parte del proyecto incluimos: situaciones inesperadas que puedan afectar a algunos de los miembros como fallo de los equipos, del software a utilizar, etc; pérdida del trabajo realizado por alguna de estas situaciones, problemas de código a los que no se le encuentre una solución en un periodo de tiempo justificable y se necesite ayuda de otro miembro para agilizar o desbloquear su desarrollo y en general otros asuntos que puedan dificultar el correcto progreso del proyecto.
+
+En  el caso de que alguno de los integrantes de nuestro equipo se encuentre con alguna de las situaciones previamente comentadas deberá seguir la guía que se comenta a continuación para la creación, gestión y resolución de la incidencia interna.
+
+1. Comunicar al coordinador de nuestro equipo, Carlos Cruz Martínez, mediante algunos de los canales escritos de comunicación que tenemos disponibles, que se va a abrir una incidencia. Al coordinador se le tiene que explicar brevemente la incidencia mediante este canal siguiendo la siguiente plantilla.
+Este paso previo se realiza con el objetivo de que el coordinador tenga una idea general de los problemas que puede generar esa incidencia, como afecta al resto del desarrollo del proyecto y facilitar la comunicación de la misma al resto de miembros aceptados.
+En el supuesto de que el coordinador fuese el que generase esta incidencia, ya que esta persona también forma parte del equipo de desarrollo, este paso previo no sería necesario realizarlo.
+
+![plantilla incidencia interna](https://user-images.githubusercontent.com/56021993/103893508-b4757580-50ed-11eb-9ffa-722a6abdfd06.png)
+
+2. A continuación el coordinador convocará una reunión con todos los miembros del equipo en la que se explicará, gestionará y se intentará dar solución a la incidencia. El tiempo que se tardará en realizar dicha reunión dependerá de la importancia que tiene dicha incidencia, esta importancia será propuesta por el generador de la incidencia y ratificada por el coordinador. La elección de la hora en la que se celebrará la reunión se ajustará al horario de los miembros del equipo para evitar colisiones con otras ocupaciones que pudieran tener.
+
+3. Una vez comenzada esta reunión, el coordinador presentará al resto de miembros la plantilla que rellenó previamente con el objetivo de obtener una idea general sobre el problema.
+El individuo que abre la incidencia puede aportar pruebas gráficas y/o explicaciones sobre la incidencia para entender mejor el problema a solucionar.
+
+4. Tras el consenso de todos los integrantes sobre la solución que se va a tomar para abordar la incidencia, el coordinador deberá rellenar la siguiente plantilla para dejar constancia de la reunión y de las decisiones tomadas:
+
+![plantilla reunion incidencia interna](https://user-images.githubusercontent.com/56021993/103893676-f999a780-50ed-11eb-8246-0fadf6d9fdba.png)
+
+5. Justo después de la finalización de la reunión, el coordinador creará una nueva ‘issue’ en nuestro tablero de tareas en la columna de “Incidencias internas/Bloqueado”. Dicha ‘issue’ debe contener en la descripción los datos obtenidos en la reunión, en concreto: la descripción, las partes afectadas, el tiempo estimado de resolución y la solución propuesta. Adicionalmente debe estar asignada a los miembros encargados de resolverla.
+
+6. Los encargados de resolver la incidencia, en el caso de que esté relacionada con la parte de código, crearán una nueva rama donde se aplicará la solución propuesta siguiendo la estrategia de ramas establecida en el proyecto.
+
+7. Una vez se haya aplicado la solución y esté disponible en el repositorio de código, deben generar un pequeño informe en el que se encuentren los siguientes datos.
+Este informe será entregado por un canal de comunicación escrito al coordinador para que contraste los resultados obtenidos con los datos de la incidencia que se obtuvieron al comienzo del progreso y aprobar finalmente que la incidencia ha sido resuelta.
+
+![plantilla resolución de incidencia interna](https://user-images.githubusercontent.com/56021993/103893782-23eb6500-50ee-11eb-9129-5137b474de75.png)
+
+8. Finalmente el coordinador pasará la ‘issue’ creada para esta incidencia en el tablero de tareas a la columna  de “Done” para que todos los miembros puedan saber que la incidencia se ha resuelto correctamente.
+
+A continuación se detalla el mismo procedimiento pero para el caso de las incidencias externas.
+
+El procedimiento a seguir es el siguiente:
+
+- En primer lugar el coordinador del equipo de desarrollo que notifica la incidencia debe comunicar a nuestro coordinador, Carlos Cruz Martínez, de ello mediante alguno de los canales de comunicaciones que tenemos disponibles.
+
+- A continuación debe poner en la columna “Pendiente de aceptación” del tablero que tenemos disponible para cada uno de los subsistemas, en nuestro caso el de Votaciones (https://github.com/EGC-Hueznar/decide/projects/4) ,una ‘issue’ en la que se detalle con claridad el contexto y el problema que ha provocado la incidencia.
+
+- El formato de esta ‘issue’ será dictado por el criterio que tenga el grupo de trabajo que impone la incidencia, siendo este lo suficientemente explicativo para evitar malentendidos entre los grupos.
+
+- Una vez recibida la incidencia, nuestro equipo de trabajo realizará una breve reunión en la que se estudiará la incidencia y se los aspectos que aparecen en la siguiente plantilla, rellenando está tras la finalización de la reunión.
+
+![plantilla reunión de incidencias externas](https://user-images.githubusercontent.com/56021993/103893886-509f7c80-50ee-11eb-9aa4-87ed5f2446f8.png)
+
+- Siguiendo el proceso, los encargados de resolver la incidencia crearán la rama correspondiente en el repositorio, siguiendo la política de ramas establecida.
+
+- Una vez se haya resuelto la incidencia y la solución desarrollada esté integrada en el repositorio, se debe realizar un pequeño informe en el que se indique como se ha resuelto la incidencia y los ficheros modificados para llevar a cabo la resolución. Siguiendo la siguiente plantilla:
+
+![plantilla resolucion incidencia externa](https://user-images.githubusercontent.com/56021993/103893962-7167d200-50ee-11eb-8501-dd76e5a55b4a.png)
+
+- Finalmente el coordinador de nuestro equipo comunicará al individuo que generó la incidencia que esta ha sido resuelta y le proporcionará el informe previamente generado con el objetivo de dejar constancia de que todo el proceso ha sido realizado correctamente. Adicionalmente nuestro coordinador pasará la ‘issue’ creada al principio del proceso de la columna “Pendiente de aceptación” a “Done”
+
+En el caso de que nuestro equipo necesite realizar una incidencia a cualquiera de los otros equipos, el procedimiento es el que se expone a continuación:
+
+- Primeramente nos tendremos que encontrar en una situación que necesite la solicitud de una incidencia a otros grupos, como puede ser la necesidad de la realización de parte del proyecto para completar la nuestra.
+- En esa situación o cualquier otra similar, las personas de nuestro equipo que quieren reportar esa incidencia junto a nuestro coordinador,  Carlos Cruz Martínez, se reúnen mediante los canales de comunicación que tenemos disponibles para acordar los detalles de la incidencia y exponerlos al coordinador del equipo.
+- Una vez acordado todos los detalles de la incidencia, el coordinador de nuestro equipo, se encarga de escribir en el tablero “Pendiente de aceptación” del equipo al que se le va a realizar dicha incidencia.
+- Cuando hemos realizado todo el proceso anteriormente descrito, sólo nos queda esperar una respuesta del coordinador del equipo relacionado con la incidencia comunicando la realización de la incidencia o bien un plazo en el que la incidencia será realizada.
+- En el caso de que el equipo al cual se le ha realizado la incidencia necesite más información relacionada con la propia incidencia el coordinador del equipo implicado se comunicará con nuestro coordinador para exponerle sus dudas y si fuera necesario, acordar una reunión con los integrantes de nuestro equipo que solicitaron la incidencia. Dicha reunión tendrá constancia con su respectiva acta.
+
+Finalmente se muestra un ejemplo de incidencia externa que fue gestionada por nuestro grupo de trabajo y los pasos que se siguieron desde el comienzo hasta el final del proceso:
+
+1. En primer lugar el coordinador del subsistema de Visualización se puso en contacto a través de la plataforma de Discord:
+
+![peticion](https://user-images.githubusercontent.com/56021993/103894243-ed621a00-50ee-11eb-8ffe-5b60b7b9f473.png)
+
+2. Como se describe en el mensaje, uno de los integrantes del grupo de Visualización creó la correspondiente “issue” en nuestro tablero de Github indicando los cambios que tenía que realizar nuestro equipo:
+
+![issue](https://user-images.githubusercontent.com/56021993/103894280-fa7f0900-50ee-11eb-81a2-fb71917c80ad.png)
+
+3. Una vez que Carlos Cruz tiene una idea clara de la propuesta de la incidencia externa a tratar, se ha realizado una reunión en la cual Carlos expone las ideas extraídas de la incidencia. Con esto, los miembros que se encargarán de resolver dicha incidencia, pueda finalizar correctamente lo antes posible. Dicha reunión consta de los siguientes datos:
+
+![plantilla reunion incidencia externa](https://user-images.githubusercontent.com/56021993/103894298-04a10780-50ef-11eb-8772-cc0256c4014e.png)
+
+4. Tras esta reunión, la “issue” que dio comienzo a este progreso se movió al estado “In Progress” en el tablero de “issues” de GitHub, para que todos los interesados supiesen que ya se estaba procediendo a su resolución.
+
+![issue in progress](https://user-images.githubusercontent.com/56021993/103894329-14205080-50ef-11eb-8d97-2a3056ef5564.png)
+
+5. A continuación, Francisco Javier, quien fue asignado como responsable de la resolución de la incidencia, creó la rama correspondiente siguiendo la política de ramas definida por nuestra organización.
+
+![branch](https://user-images.githubusercontent.com/56021993/103894389-24d0c680-50ef-11eb-959f-0f5cbb3e4d46.png)
+
+6. Una vez se resolvió la incidencia que se ha solicitado por el otro subgrupo, Francisco Javier realizó un pequeño informe donde se expone los detalles de la solución dada para resolver dicha incidencia. Este informe se le comunicó a Carlos Cruz para que tuviera conocimiento al respecto y sus detalles son:
+
+![informe resolucion incidencia](https://user-images.githubusercontent.com/56021993/103894416-31edb580-50ef-11eb-8e38-aea03ff4f09e.png)
+
+7. Cuando Carlos Cruz recibió el informe por parte de Francisco Javier, comprobó los cambios indicados y le comunicó al creador de la incidencia los cambios detallados por Francisco Javier en el informe de la solución de la incidencia. 
+Tras recibir la conformidad con los cambios realizados por el coordinador del subsistema que creó la incidencia, Carlos Cruz procedió a pasar la “issue” asociada a la incidencia al estado de “Done” en el tablero de “issues” de GitHub.
+Una vez realizado este último paso se da por finalizado el proceso que generó la creación de la incidencia y se queda a la espera de recibir futuras incidencias a partir de las cuales se repetiría este proceso descrito.
+
+![issue done](https://user-images.githubusercontent.com/56021993/103894524-58135580-50ef-11eb-808b-990e96fe3d0b.png)
+
 ## Gestión del código fuente ##
 Para comenzar con la gestión del código, los coordinadores de cada grupo (previamente designados) se reunieron para comentar los aspectos generales de la gestión, llegando a una serie de pautas, las cuales todos y cada uno de los subequipos deben seguir a la hora de realizar cualquier cambio o incremento en el código desde sus respectivos repositorios. Ya que debido a la situación actual no se puede hacer de forma presencial, esta reunión se haría telemáticamente mediante Discord. En nuestro caso, el coordinador sería Carlos Cruz Martínez, que una vez finalizada la reunión con el resto de los coordinadores de los distintos subsistemas, fue el encargado de transmitirnos las pautas marcadas, mediante una reunión al resto de miembros del equipo de desarrollo. Por lo tanto, se comentarán dos apartados de la gestión de código.
 
