@@ -214,6 +214,85 @@ export const postData = (url, data, token=undefined) => {
 
 ## Entorno de desarrollo ##
 
+Para el desarrollo del proyecto hemos utilizado Windows Linux Subsystem (WSL) en su versión 2, con la distribución Ubuntu. Hemos elegido esta opción ya que, a diferencia de las particiones, WSL permite formatear el contenido de la máquina con un solo click. Además, algunas aplicaciones no están disponibles en Ubuntu lo que nos obliga a cambiar de sistema operativo de manera frecuente. Existe otra opción alternativa a WSL que sería utilizar VirtualBox para correr una máquina virtual, pero a diferencia Windows Linux Subsystem, este requiere más memoria y CPU. Tenemos que tener en cuenta que muchos de los equipos que se disponen no tienen gran potencia de cálculo. Aún así, varios compañeros del grupo han decidido trabajar sobre Ubuntu, ya que tenían más facilidades para ello gracias a sus ordenadores.
+
+Para la edición de código utilizamos el IDE open-source de Microsoft, Visual Studio Code. Al abrir la terminal de Windows Linux Subsystem, podemos abrir el proyecto con el comando <code>code .</code>. Para ello debemos tener instalado Visual Studio Code en Windows y que esté añadido al path para que nos lo detecte. Automáticamente se detectará que se encuentra en una imagen de WSL y se instalarán las extensiones necesarias para su correcto funcionamiento. Por otro lado, se han instalado otras extensiones para facilitar el desarrollo de código:
+
+***- Python:*** es una extension de Visual Studio Code con un gran soporte para el lenguaje Python (para versiones de python 3). Algunas características que incluye son IntelliSense, linting, debugging, navegación por el código, formateo de Código, soporte para el notebook Jupyter, refactorización, búsqueda de variables, búsqueda de tests y snippets entre otros.
+
+***- Simple React Snippets:*** es una extensión que incluye una colección de snippets y comandos que permiten agilizar el desarrollo de código. Si bien no incluye todo los comandos y características de react, contiene un gran número de snippets útiles. Por ejemplo, para crear un componente react basta con escribir rcc y seguidamente pulsar “tab” para crear un componente completo.
+
+***- React Native Tools:*** es una extensión que añade una serie de características para hacer debugging a nuestra aplicación de react native.
+
+***- Prettier – Code formatter:*** es una extensión que permite formatear el código ayudando a tener un estilo consistente. Para ello realiza un parsing de nuestro código y lo reescribe siguiente una serie de reglas como por ejemplo la longitud máxima de línea. 
+Para correr el proyecto tendremos que realizar los siguientes pasos:
+
+### BACKEND: 
+
+Primero de todo actualizaremos los paquetes con apt-get update y apt-get upgrade. Una vez se hayan actualizado procederemos a instalar git para poder hacer clone al repositorio. También necesitaremos tener instalado Python en nuestra máquina. La distribución que utilizamos (Ubuntu) ya cuenta con python 3. Una vez tengamos instalado python en nuestra máquina procederemos a crear el entorno virtual donde instalaremos las dependencias de python. Para ello utilizaremos el comando <code>python3 -m venv nombre-entorno</code>. A continuación, haremos un clone del proyecto con el comando <code>git clone https://github.com/EGC-Hueznar/decide.git</code>. Una vez que la carpeta del proyecto nos iremos al directorio que contiene el archivo requirements.txt e instalaremos las dependencias  con el comando <code>pip install -r requirements.txt</code> estando en el entorno virtual.
+Para activar el entorno virtual basta correr el siguiente comando 
+<pre>. <ruta-entorno>/bin/actívate</pre>
+y para desactivarlo
+<pre>deactivate</pre>
+Tras esto debemos crear la base de datos de PostgreSQL con los datos que hayamos establecido en el local_settings.py.
+<pre>
+sudo su - postgres
+psql -c "create user decide with password 'decide'"
+psql -c "create database decide owner decide"
+</pre>
+
+Posteriormente, realizaremos las migraciones de la base de datos, creando las tablas necesarias para el correcto funcionamiento del proyecto. El comando utilizado es el siguiente:
+<pre>
+python manage.py migrate
+</pre>
+Es importante que antes de este comando nos aseguremos que estamos en el directorio en el que se encuentra el archivo “manage.py”.
+Finalmente iniciaremos el servidor con el comando
+<pre>python manage.py runserver</pre>
+Este comando iniciará el servidor en localhost con el puerto por defecto 8000. Si necesitamos cambiar la ip o el puerto para, por ejemplo, acceder desde otro dispositivo de la red local (0.0.0.0:8000) utilizaríamos el comando:
+<pre>python manage.py runserver ip:puerto</pre>
+Ya tenemos instala la aplicación y corriendo correctamente. Si queremos crear una votación, necesitaremos una cuenta de administrador. Para crearla, basta con correr el siguiente comando y rellenar los datos que nos pidan:
+<pre>
+python manage.py createsuperuser
+</pre>
+
+### FRONTEND: 
+Para la aplicación de react tenemos que instalar node en nuestro sistema. Para ello bastaría con correr el el comando
+<pre>
+sudo apt install nodejs
+</pre>
+y comprobar que se ha instalado la versión correcta con
+<pre>node -v</pre>
+
+También necesitamos instalar expo para react native con el comando
+<pre>npm install -g expo-cli exp</pre>
+
+
+Una vez realizados estos pasos estamos listos para instalar las dependencias de nuestro proyecto. En la carpeta decide/decide/booth/decide-react corremos el comando
+
+<pre>npm install</pre>
+
+Esto instalará las dependencias definidas en el package.json creando una carpeta node_modules.
+Finalmente, para correr nuestro proyecto utilizamos el comando
+
+<pre>expo start</pre>
+
+Tras ejecutarlo se abrirá una página conteniendo un QR. Utilizando la aplicación móvil de expo leeremos el QR para ejecutar la aplicación en nuestro móvil. Cualquier cambio que se realice en el código se verá reflejado en tiempo real en nuestro dispositivo.
+
+Si queremos correr la aplicación en la página web de decide tendremos que correr el comando
+
+<pre>expo build:web</pre>
+
+en lugar del comando anterior. Este comando genera un archivo index.html con el código JavaScript en la carpeta booth del proyecto. El servidor utilizará esta plantilla para renderizar la vista cuando accedamos a la URL de cabina.
+
+Por último, para ejecutar las pruebas hemos utilizado las siguientes librerías de node: 
+
+***- Jest:*** es un marco para realizar pruebas en JavaScript soportado por Facebook para aplicaciones web.
+
+***- Enzyme:*** es una herramienta para testing de javascript para react.
+
+Para ejecutarlas basta con correr el comando <code>jest</code> en la carpeta decide-react
+
+
 
 ## Gestión de incidencias ##
 
