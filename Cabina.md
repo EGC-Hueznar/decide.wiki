@@ -78,7 +78,12 @@
 
 En este apartado explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico de nuestro módulo de cabina. Nuestro proyecto consta principalmente de 2 incrementos funcionales para la aplicación: **la realización de una interfaz moderna con React** y **la creación de un cliente móvil que permita realizar las votaciones que se han creado en la aplicación de Decide**. Para la realización del proyecto se ha utilizado el framework de React Native y la plataforma Expo que nos permitirá construir el código para cada plataforma (Android y web en este caso). Esta elección se llevó a cabo debido a la versatilidad de este framework para generar código válido tanto para móvil como para web.
 
-Así podemos separar el front-end de la aplicación del back-end creando un proyecto que se comunica con Decide a través de llamadas a los distintos puntos ofrecidos por la API. Este proyecto se ha creado dentro de un directorio **decide-react** dentro del módulo booth del proyecto de Django (Cabina). 
+Así podemos separar el front-end de la aplicación del back-end creando un proyecto que se comunica con Decide a través de llamadas a los distintos puntos ofrecidos por la API. Este proyecto se ha creado dentro de un directorio **decide-react** dentro del módulo booth del proyecto de Django (Cabina).
+
+En cuanto a la integración de Django con React Native, lo hemos hecho de la siguiente forma:
+1. En el archivo 'settings.py' se ha cambiado la ruta del index.html para que utilice la generada por React Native cuando se construye la aplicación. En específico es la línea 'os.path.join(BASE_DIR, 'booth/decide-react/web-build/')'.
+2. Por consiguiente, también se ha establecido en los archivos 'views.py' y 'urls.py' la instrucción para usar el index.html generado por React Native.
+3. Para que estos cambios se apliquen a la hora de desplegar la aplicación, dentro de la carpeta `/decide/booth/decide-react` hay que ejecutar el comando 'npm install' para instalar las dependencias definidas en el archivo 'package.json'. Luego, se ejecutará el comando 'expo build:web' para generar la carpeta 'web-build' con el index.html.
 
 A continuación se explicará la arquitectura de la implementación. Como hemos comentado anteriormente ésta se aloja en la carpeta con ruta `/decide/booth/decide-react`. En esta carpeta se encuentran los diferentes archivos necesarios para la definición de la aplicación en un entorno de Node.js:
 
