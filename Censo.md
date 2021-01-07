@@ -69,7 +69,7 @@
 | [Meca Sánchez, Andrea](https://github.com/AndreaMeca) | - | - | - | - | - | - | 
 | [Pérez Sosa, Ezequiel](https://github.com/EzequielP98) | - | - | - | - | - | - | 
 | [Prieto Cordero, Lourdes](https://github.com/Lourdespc) | - | - | - | - | - | - | 
-**| TOTAL | - | - | - | - | - | - |**
+| **TOTAL** | - | - | - | - | - | - |
 
 ## Integración con otros equipos ##
 
