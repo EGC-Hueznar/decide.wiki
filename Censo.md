@@ -5,9 +5,19 @@
 * Asignatura: Evolución y Gestión de la Configuración
 * Milestone en el que se entrega la documentación: M3/M4
 
+### Miembros del equipo ###
+* [Cañizares Juan, Manuel](https://github.com/mancanjua)
+* [Gómez Aguilera, Francisco](https://github.com/fr4231gm)
+* [González Trujillo, Manuela](https://github.com/manuelagt)
+* [Meca Sánchez, Andrea](https://github.com/AndreaMeca)
+* [Pérez Sosa, Ezequiel](https://github.com/EzequielP98)
+* [Prieto Cordero, Lourdes](https://github.com/Lourdespc)
+
+### Enlaces de interés ###
+* [Repositorio de código](https://github.com/EGC-Hueznar/decide)
+* [Sistema desplegado]()
+
 ## Índice ##
-* [Miembros del equipo](https://github.com/EGC-Hueznar/decide/wiki/Censo#miembros-del-equipo)
-* [Enlances de interés](https://github.com/EGC-Hueznar/decide/wiki/Censo#enlaces-de-inter%C3%A9s)
 * [Diario del equipo](https://github.com/EGC-Hueznar/decide/wiki/Censo#diario-del-equipo)
 * [Resumen de total de reuniones empleadas en el equipo](https://github.com/EGC-Hueznar/decide/wiki/Censo#resumen-de-total-de-reuniones-empleadas-en-el-equipo)
 * [Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes](https://github.com/EGC-Hueznar/decide/wiki/Censo#actas-de-acuerdos-de-las-reuniones-en-las-que-se-tomaron-decisiones-importantes)
@@ -24,29 +34,70 @@
 * [Ejercicio de propuesta de cambio](https://github.com/EGC-Hueznar/decide/wiki/Censo#ejercicio-de-propuesta-de-cambio)
 * [Conclusiones y trabajo futuro](https://github.com/EGC-Hueznar/decide/wiki/Censo#conclusiones-y-trabajo-futuro)
 
-### Miembros del equipo ###
-* [Cañizares Juan, Manuel](https://github.com/mancanjua)
-* [Gómez Aguilera, Francisco](https://github.com/fr4231gm)
-* [González Trujillo, Manuela](https://github.com/manuelagt)
-* [Meca Sánchez, Andrea](https://github.com/AndreaMeca)
-* [Pérez Sosa, Ezequiel](https://github.com/EzequielP98)
-* [Prieto Cordero, Lourdes](https://github.com/Lourdespc)
-
-### Enlaces de interés ###
-* [Repositorio de código](https://github.com/EGC-Hueznar/decide)
-* [Sistema desplegado]()
-
 ## Diario del Equipo ##
 
 ## Resumen de total de reuniones empleadas en el equipo ##
-* Total de reuniones: TR
+* Total de reuniones: 8
 * Total de reuniones presenciales: 0
-* Total de reuniones virtuales: TRV
+* Total de reuniones virtuales: 6h
 * Total de tiempo empleado en reuniones presenciales: 0h
-* Total de tiempo empleado en reuniones virtuales: TTRP
+* Total de tiempo empleado en reuniones virtuales: 6h
 
 ## Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes ##
 
+### Acta 2020-01 ###
+* Asistentes:
+  * Cañizares Juan, Manuel
+  * Gómez Aguilera, Francisco
+  * González Trujillo, Manuela
+  * Meca Sánchez, Andrea
+  * Pérez Sosa, Ezequiel
+  * Prieto Cordero, Lourdes
+* Acuerdos tomados:
+  * Acuerdo 2020-01-01: Número de grupo con el que integrarnos y cuáles son estos
+  * Acuerdo 2020-01-02: Elección del coordinador del equipo
+
+### Acta 2020-02 ###
+* Asistentes:
+  * Cañizares Juan, Manuel
+  * Cruz Martínez, Carlos
+  * Morales Llucia, David
+  * de los Santos Carrión, Pablo
+* Acuerdos tomados:
+  * Acuerdo 2020-02-01: Organización del repositorio y de la organización en GitHub
+  * Acuerdo 2020-02-02: Política de commits
+  * Acuerdo 2020-02-03: Gestión de issues
+  * Acuerdo 2020-02-04: Política de ramas
+  * Acuerdo 2020-02-05: Política de peticiones a otros equipos
+
+### Acta 2020-03 ###
+* Asistentes:
+  * Cañizares Juan, Manuel
+  * Gómez Aguilera, Francisco
+  * González Trujillo, Manuela
+  * Meca Sánchez, Andrea
+  * Pérez Sosa, Ezequiel
+  * Prieto Cordero, Lourdes
+* Acuerdos tomados:
+  * Acuerdo 2020-03-01: Incrementos que se van a realizar
+  * Acuerdo 2020-03-02: Reparto inicial del trabajo
+  * Acuerdo 2020-03-03: Seguimiento de las políticas utilizadas por todos los equipos integrados
+
+### Acta 2020-04 ###
+* Asistentes:
+  * Cañizares Juan, Manuel
+  * Gómez Aguilera, Francisco
+  * González Trujillo, Manuela
+  * Meca Sánchez, Andrea
+  * Pérez Sosa, Ezequiel
+  * Prieto Cordero, Lourdes
+* Acuerdos tomados:
+  * Acuerdo 2020-04-01: Reparto de las tareas de los incrementos
+  * Acuerdo 2020-04-02: Entornos de desarrollo
+  * Acuerdo 2020-04-03: Gestión de las incidencias
+  * Acuerdo 2020-04-04: Gestión del código fuente
+
+### Acta 2020-01 ###
 * Asistentes:
   * Cañizares Juan, Manuel
   * Cruz Martínez, Carlos
@@ -57,6 +108,29 @@
   * Acuerdo 2021-01-02: Configuración de la herramienta Codacy
   * Acuerdo 2021-01-03: Plan de la configuración para el despliegue en Heroku
   * Acuerdo 2021-01-04: Planificación para la integración de los módulos
+
+### Acta 2020-02 ###
+* Asistentes:
+  * Cañizares Juan, Manuel
+  * Gómez Aguilera, Francisco
+  * González Trujillo, Manuela
+  * Meca Sánchez, Andrea
+  * Pérez Sosa, Ezequiel
+  * Prieto Cordero, Lourdes
+* Acuerdos tomados:
+  * Acuerdo 2021-02-01: Gestión de los commits
+  * Acuerdo 2021-02-02: Seguimiento de la gestión de la integración acordada entre todos los equipos
+
+### Acta 2020-03 ###
+* Asistentes:
+  * Cañizares Juan, Manuel
+  * Gómez Aguilera, Francisco
+  * González Trujillo, Manuela
+  * Meca Sánchez, Andrea
+  * Pérez Sosa, Ezequiel
+  * Prieto Cordero, Lourdes
+* Acuerdos tomados:
+  * _Seguimiento de los incrementos_
 
 ## Resumen ejecutivo ##
 
@@ -72,6 +146,20 @@
 | **TOTAL** | - | - | - | - | - | - |
 
 ## Integración con otros equipos ##
+
+Los equipos con los que se integrará nuestro módulo de censo son:
+* [Decide-Full-Huéznar-Visualización](https://github.com/EGC-Hueznar/decide/wiki/Visualización): este equipo se encarga de la visualización de los resultados de las votaciones, mostrándolos de manera gráfica y más entendibles.
+* [Decide-Full-Huéznar-Votaciones](https://github.com/EGC-Hueznar/decide/wiki/Votaciones): este equipo se encarga de gestionar las distintas votaciones que se puedan realizar en el sistema.
+* [Decide-Full-Huéznar-Cabina](https://github.com/EGC-Hueznar/decide/wiki/Cabina): este equipo se encarga de desarrollar la interfaz de cada votación.
+
+Con estos equipos se podrá interactuar para solicitar cambios pertinentes a sus módulo que sean requeridos para la realización de algún incremento de nuestro equipo o bien para aprobar o denegar cambios que estos solicitan a nuestro grupo para la realización de incrementos del respectivo grupo.
+
+Para la coordinación de peticiones de cambio entre los distintos equipos, se creará una columna llamada "Pediente de aceptación" para estas. El equipo que necesite el cambio creará la issue en el proyecto del equipo que gestione dicho módulo, el cual tendrá que aceptar o denegar ese cambio. En caso de denegarlo, tendrá que justificar el porqué en un comentario en la issue.
+
+En nuestro caso, nos han realizado una única petición de cambio:
+* El equipo [Decide-Full-Huéznar-Cabina](https://github.com/EGC-Hueznar/decide/wiki/Cabina) nos solicitó, siguiendo el procedimiento establecido, añadir una pequeña funcionalidad para su incremento la cual consiste en añadir un nuevo endpoint a la API del módulo de censo que devolviera las votaciones donde un determinado votante, según su id, estaba censado. Esta petición de cambio se aprobó.
+
+Por otra parte, en uno de nuestros incrementos, decidimos mejorar el front-end de nuestro módulo, pero al saber que el equipo [Decide-Full-Huéznar-Cabina](https://github.com/EGC-Hueznar/decide/wiki/Cabina) iba a integrar el framework React para el front-end de la aplicación en general, decidimos ponernos en contacto con ellos para utilizar su misma configuración, homogeneizando el aspecto final del sistema y evitando así problemas con la integración de nuestros módulos.
 
 ## Descripción del sistema ##
 
