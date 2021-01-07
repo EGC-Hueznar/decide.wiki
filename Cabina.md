@@ -76,6 +76,14 @@
 
 ## Descripción del sistema ##
 
+En este apartado explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico de nuestro módulo de cabina. Nuestro proyecto consta principalmente de 2 incrementos funcionales para la aplicación: **la realización de una interfaz moderna con React** y **la creación de un cliente móvil que permita realizar las votaciones que se han creado en la aplicación de Decide**. Para la realización del proyecto se ha utilizado el framework de React Native. Esta elección se llevó a cabo debido a la versatilidad de este framework para generar código válido tanto para móvil como para web.
+
+Así podemos separar el front-end de la aplicación del back-end creando un proyecto que se comunica con Decide a través de llamadas a los distintos puntos ofrecidos por la API. Este proyecto se ha creado dentro de un directorio **decide-react** dentro del módulo booth del proyecto de Django (Cabina). 
+
+A continuación se explicará la arquitectura de la implementación. Como hemos comentado anteriormente ésta se aloja en la carpeta con ruta `/decide/booth/decide-react`. En esta carpeta se encuentran los diferentes archivos necesarios para la definición de la aplicación en un entorno de Node.js:
+
+* **./src** : Es la carpeta principal del proyecto. En este directorio se definen los componentes de React, se crean los archivos de test de los componentes, se alojan los archivos de configuración de las pruebas y distintos archivos auxiliares.
+> * fe
 ## Visión global del proceso de desarrollo ##
 
 ## Entorno de desarrollo ##
