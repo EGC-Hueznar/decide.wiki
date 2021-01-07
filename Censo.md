@@ -132,6 +132,18 @@
 * Acuerdos tomados:
   * _Seguimiento de los incrementos_
 
+#### Acta 2020-04 ####
+* Asistentes:
+  * Cañizares Juan, Manuel
+  * Gómez Aguilera, Francisco
+  * González Trujillo, Manuela
+  * Meca Sánchez, Andrea
+  * Pérez Sosa, Ezequiel
+  * Prieto Cordero, Lourdes
+* Acuerdos tomados:
+  * Acuerdo 2021-02-01: Reparto de redacción de documentación
+  * Acuerdo 2021-02-02: Realizar reuniones periódicas hasta la entrega para seguimiento
+
 ## Resumen ejecutivo ##
 
 ## Indicadores del proyecto ##
