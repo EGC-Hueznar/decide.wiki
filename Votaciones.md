@@ -387,6 +387,133 @@ A continuación, se muestra un ejemplo de cómo se actúa internamente en el cas
 6. Por último, Carlo cruz comunicará mediante cualquier medio de comunicación anteriormente citado al coordinador del subsistema de visualización, que el cambio propuesto se ha realizado correctamente, y en el caso de que lo solicitara para tener una mejor idea, se le facilitará el informe generado por la realización del cambio anteriormente nombrada. 
 
 ## Entorno de desarrollo ##
+El entorno de desarrollo usado ha sido común para la totalidad del equipo, basado en el uso de WSL (Subsistema de Windows para Linux) para Linux mediante escritorio remoto. De esta forma, salvamos los distintos errores o problemática que encontramos en primera instancia, además de ofrecernos los requisitos necesarios con un rendimiento adecuado y fluido.
+
+Concretamente hemos usado la versión WSL 2.0, que puede instalarse desde el siguiente enlace: 
+[WSL 2.0](https://wslstorestorage.blob.core.windows.net/wslblob/wsl_update_x64.msi)
+
+Para el proceso de instalación se ha aplicado el manual que puede encontrarse en el siguiente enlace, tanto en formato escrito como en formato video: 
+[Manual de instalación](https://www.briteccomputers.co.uk/posts/ubuntu-on-windows-10-with-wsl2-and-gui-setup-via-remote-desktop-2/)
+
+Como editor de código hemos utilizado Visual Studio Code que nos otorgaba facilidad tanto para la gestión del código como para el manejo de las ramas, y Pycharm, por esto mismo y debido a que permite programar en Python además de que no necesita entrar dentro del subsistema de Ubuntu para funcionar, ya que desde el propio Windows se puede escoger el wsl como directorio de trabajo.
+
+Además, hemos contado con el entorno común mediante Django para toda la organización Huéznar. En este se ha integrado cada subsistema y sus funcionalidades. Por último, es necesario contar con un entorno virtual y con el lenguaje de programación Python, que será el principal a usar.
+
+Para esto, se han usado los siguientes comandos:
+
+Para la creación del entorno virtual usaremos el comando: 
+`python3 -m venv nombreentornovirtual`
+
+Posteriormente, y estando situados dentro del entorno virtual anteriormente creado, lo activamos mediante: 
+`source nombreentornovirtual/bin/activate`
+
+El siguiente proceso a ejecutar es traerse el proyecto que se encuentra en el repositorio remoto hacia nuestro equipo local. Para ello se siguen los siguientes pasos:
+
+- Creamos una carpeta donde se guardará el proyecto: `mkidr nombre_carpeta`
+- Dentro de esa carpeta inicializamos el repositorio de git: `git init`
+- Configuramos el repositorio remoto: `git remote add origin https://github.com/EGC-Hueznar/decide`
+- Ahora se procede a traer todas las ramas del remoto: `git pull origin`
+- Finalmente se elige la rama en la que se quiere trabajar con: `git checkout nombre_rama`
+
+A continuación, procederemos a instalar los requisitos necesarios para el funcionamiento de la aplicación, dentro del directorio correspondiente, con: 
+`pip install -r requirements.txt`
+
+Estos requisitos deben estar estructurados de la siguiente manera:
+~~~
+Django==2.0.12
+pycryptodome==3.6.6
+djangorestframework==3.9.1
+django-cors-headers==2.1.0
+request==2.20.0
+django-filter==1.1.0
+psycopg2-binary==2.8.6
+django-rest-swagger==2.2.0
+coverage==4.5.2
+django-nose==1.4.6
+jsonnet==0.12.1
+~~~
+
+En este fichero cada línea corresponde a un módulo por instalar y la versión de este. A continuación, se detalla a grandes rasgos cada módulo para facilitar el entendimiento:
+- Django: Un framework web de alto nivel que fomenta el desarrollo rápido y el diseño limpio y pragmático.
+- PyCryptodome: Un paquete autónomo de Python con estructuras criptográficas de bajo nivel.
+- Django REST framework: Un conjunto de herramientas para la creación de API web.
+- django-cors-headers: Una aplicación de Django para el manejo de encabezados en servidores necesarios para el intercambio de recursos entre orígenes (CORS).
+- django-filter: Una aplicación genérica y reutilizable para aliviar la escritura de algunos bits del código vista.
+- psycopg2-binary: Un adaptador de base de datos PostgreSQL para lenguaje Python.
+- django-rest-swagger: Documentación Swagger para Django REST.
+- coverage: Permite la aplicación de informes de cobertura de prueba en Django. 
+- django-nose: Permite el uso de nose en las pruebas de Django.
+- jsonnet: Permite utilizar JSON en el proyecto.
+
+Tras esta instalación, será necesario poseer una base de datos en local. Las credenciales de esta se encontraran en el fichero local_settings.py, y serán definidas de la siguiente manera:
+
+~~~
+sudo su - postgres
+psql -c “create user decide with password ‘decide’”
+psql -c “create database decide owner decide”
+psql -c “ALTER ROLE decide CREATEDB”
+psql -c “ALTER USER decide CREATEDB”
+exit
+~~~
+
+Una vez realizada esta acción, se deberá proceder a la creación del usuario para la aplicación ‘decide’ mediante el comando: 
+python3 ./manage.py createsuperuser
+
+A continuación, ejecutamos los dos siguiente comandos para realiza las migraciones necesarias para el funcionamiento: 
+python3 ./manage.py makemigrations y python3 ./manage.py migrate
+
+Por último, procederemos a la ejecución de la aplicación mediante el comando: 
+python3 ./manage.py runserver
+
+Más adelante, y para el uso de codacy y travis, habrá que hacer algunas configuraciones más. En estas dos páginas habrá que dar permisos para que puedan usar nuestro repositorio de github. Tras esto, habrá que configurar el fichero travis.yml para que funcione correctamente con nuestro proyecto, añadiendo algunas líneas extra. Habrá que crear una base de datos para los test (dropeandola antes para evitar posibles fallos), hacer las migraciones e instalar lo necesario:
+~~~
+before_script:
+  - psql -U postgres -c "DROP DATABASE IF EXISTS test_decide"
+  - psql -U postgres -c "create user decide password 'decide'"
+  - psql -U postgres -c "create database test_decide owner decide"
+  - psql -U postgres -c "ALTER USER decide CREATEDB"
+  - psql -U postgres -c "create database decide owner decide"
+  - cd decide
+  - python ./manage.py makemigrations
+  - python ./manage.py migrate
+install:
+  - pip install -r requirements.txt
+  - pip install codacy-coverage
+script:
+  - coverage run --branch --source=. ./manage.py test --keepdb --with-xunit
+  - coverage xml
+  - python-codacy-coverage -r coverage.xml
+~~~
+
+Para el despliegue en heroku, tendremos que usar otra vez la consola de comandos, primero lo instalamos usando 
+`curl https://cli-assets.heroku.com/install.sh | sh`
+
+Y luego iniciamos sesión con 
+`heroku login -i`
+
+A continuación, crearemos la aplicación y añadiremos un nuevo remoto 
+`heroku create "app name"`
+`heroku git:remote -a "app name"`
+
+Tras esto, haremos push a esta rama
+`git push heroku master`
+
+Ahora toca definir los parámetros por defecto en settings.py
+~~~
+BASEURL = 'https://TU URL'
+APIS = {}
+import django_heroku
+django_heroku.settings(locals())
+~~~
+
+Para terminar, realizaremos dos pequeñas adiciones en requirements.txt
+`django-heroku`
+`gunicorn`
+
+Y tras esto, solo quedará conectarse a heroku creando un superusuario
+`heroku run  -a YOUR APP NAME "sh -c 'cd decide && python manage.py createsuperuser'"`
+
+
 ## Gestión de incidencias ##
 En cuanto al gestión de incidencias que se ha seguido durante el desarrollo de nuestra parte del proyecto la modificación y adición de funcionalidades al subsistema de votaciones, se ha dividido en dos partes; las incidencias internas, que son incidencias relacionadas con el propio trabajo del equipo de Votaciones. Y las incidencias externas, que son incidencias relacionadas con los equipos de desarrollo con lo que cooperamos.
 
