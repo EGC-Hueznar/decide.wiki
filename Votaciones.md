@@ -457,13 +457,13 @@ exit
 ~~~
 
 Una vez realizada esta acción, se deberá proceder a la creación del usuario para la aplicación ‘decide’ mediante el comando: 
-python3 ./manage.py createsuperuser
+`python3 ./manage.py createsuperuser`
 
 A continuación, ejecutamos los dos siguiente comandos para realiza las migraciones necesarias para el funcionamiento: 
-python3 ./manage.py makemigrations y python3 ./manage.py migrate
+`python3 ./manage.py makemigrations y python3 ./manage.py migrate`
 
 Por último, procederemos a la ejecución de la aplicación mediante el comando: 
-python3 ./manage.py runserver
+`python3 ./manage.py runserver`
 
 Más adelante, y para el uso de codacy y travis, habrá que hacer algunas configuraciones más. En estas dos páginas habrá que dar permisos para que puedan usar nuestro repositorio de github. Tras esto, habrá que configurar el fichero travis.yml para que funcione correctamente con nuestro proyecto, añadiendo algunas líneas extra. Habrá que crear una base de datos para los test (dropeandola antes para evitar posibles fallos), hacer las migraciones e instalar lo necesario:
 ~~~
@@ -644,6 +644,70 @@ Un ejemplo de cómo se deben hacer los commits es el siguiente:
 El enlace lleva directamente a un commit hecho por el integrante del grupo Carlos Cruz Martínez, mostrado después en la captura. En él, se pueden ver las dos partes diferenciadas del commit. En el título “Código VO/019”, se diferencia si es código nuevo o arreglo, en este caso arreglo, y la rama, en este caso VO/019. Más abajo, se explica de forma sencilla y clara lo incluido o arreglado en el código subido. En este commit, se implementaban tests del método de votaciones binarias, necesarios para probar el correcto funcionamiento de estas. Estos mensajes de commit ayudan a clarificar en qué punto se encuentra el proyecto.
 
 ## Gestión de la construcción e integración continua ##
+En este apartado se describen como se han utilizado las herramientas que aparecen listadas a continuación en los procesos de construcción e integración continua:
+-GitHub
+-Travis 
+-Codacy 
+-Heroku
+
+**GitHub**
+En esta sección se desarrolla como se ha utilizado y controlado el repositorio de código fuente establecido en GitHub.
+
+En primer lugar se creó un proyecto base a partir de un “fork” que se hizo sobre el proyecto del proyecto que nos provee la organización de la asignatura. Una vez creado este proyecto, se crearon una serie de ramas que han sido utilizadas por cada una de los subsistemas. Esta decisión fue tomada por los coordinadores de los distintos grupos y está reflejada en la página principal de la wiki de este repositorio.
+
+Siguiendo la política de ramas, cada vez que se  implementa un apartado de un incremento en concreto, se crea una rama y tras realizar los cambios necesarios se sube de nuevo al repositorio remoto. Una vez en el remoto se notifica al coordinador de nuestro subsistema, Carlos Cruz Martínez, para que realice el correspondiente “merge” con la rama “develop” establecida para nuestro subsistema.
+Finalmente la persona que ha realizado la subida, realizará un “pull” de la rama “develop” mencionada antes, ya con los cambios aplicados tras realizar el “merge”, con el objetivo de comprobar que los cambios realizados no han afectado a otros aspectos de la aplicación o se han producido errores en el “merge”
+
+**Travis**
+En esta sección se desarrolla como se ha configurado y gestionado la herramienta de Travis. Adicionalmente se explica cómo se han analizado los resultados que nos ofrece la herramienta tras cada una de las “builds” que se han realizado.
+
+En un primer lugar se realizó una reunión entre los coordinadores de los equipos para establecer cómo se iba a integrar esta herramienta en el proyecto en común. Tras esta reunión se llegó a la decisión de que la configuración necesaria para esta herramienta se implementa en cada una de las ramas de desarrollo de los subsistemas.
+
+Una vez realizada esta configuración para que los consiguientes “push” que se realizasen al repositorio remoto “disparasen” una nueva build en la web de Travis, se comunicó a todos los integrantes de los cambios implementados y de los pasos a seguir tras realizar una subida de código al repositorio remoto.
+
+Estos pasos a seguir que se comentan anteriormente son los siguientes:
+- Cuando se hace una subida de código al repositorio remoto, se debe comprobar que la build que hace Travis es correcta.
+- En el caso de que en la build se produzca algún tipo de fallo, se debe corregir de inmediato sobre la misma rama.
+- Una vez corregido el “error” que provocó el error en la build, se debe hacer una nueva subida con un mensaje de “commit” que indique que se ha solucionado un error introducido en la subida anterior.
+- Este paso provocará una nueva “build”. En el caso de que ahora sea correcta, se procederá a incorporar la correspondiente rama a la rama de desarrollo. Si se vuelve a producir un error en la “build” se volverá a repetir estos pasos comentados.
+
+Con respecto a las builds que se ejecutan en Travis, están configuradas para que se creen las bases de datos necesarias para el correcto funcionamiento de la aplicación y para que se lancen todas las pruebas de código que están implementadas en la correspondiente rama que se sube al repositorio remoto.
+
+Finalmente, es necesario comentar que las builds que realiza Travis están configuradas para que también lancen un análisis de la calidad del código que será enviado a la herramienta de Codacy, cuya configuración y funcionamiento se comenta a continuación.
+
+**Codacy**
+En esta sección se desarrolla como se ha configurado y gestionado la herramienta de control de calidad de código fuente, Codacy. 
+
+Al igual que se hizo con la herramienta de Travis, tras el consenso de los coordinadores de los equipos, se configuró el repositorio remoto con esta herramienta para poder medir la calidad del código desarrollado y otros aspectos que se consideran importantes, en cada uno de las subidas que se realicen durante el desarrollo de la aplicación.
+
+Como se comentó en el apartado anterior, al realizar una build en Travis tras ejecutar una nueva subida, se produce un nuevo análisis del código fuente en la herramienta de Codacy 
+sobre la rama que se ha subido.
+
+Tras configurar la herramienta y comprobar que su funcionamiento era correcto, los coordinadores decidieron unos criterios mínimos que debe poseer una build, que se crea en la herramienta de Codacy, para que sea considerada válida y cumpla con unos criterios de calidad también establecidos por los coordinadores.
+
+Los cinco criterios en los que los miembros del equipo se fijarán al hacer una nueva subida serán:
+- Nota (Grade): este indicador ofrece una visión general sobre la calidad de la build realizada. La nota obtenida debe ser C o superior para que la subida se considere válida.
+- Porcentaje de código cubierto por las pruebas (Coverage): este factor nos indica la cantidad de código fuente cubierto por pruebas. Este factor debe ser superior al 60% para que la subida se considere válida.
+- Porcentaje de código duplicado (Duplication): cantidad de código que se encuentra duplicado en el proyecto. Este factor debe ser inferior al 10% para que la subida sea válida.
+- Porcentaje de ficheros complejos (Complex): cantidad de ficheros que se consideran complejos. Este indicador debe ser inferior al 10% para que la subida sea válida.
+- Porcentaje de problemas en el código (Issues): cantidad de problemas de distinta índole encontrados en el código fuente. Este indicador realiza una comparación en función de la cantidad de errores que existen en proyectos software de la industria. Aunque lo ideal es que este factor fuese inferior al 20%, se decide que debido a la complejidad, objetivo y duración del proyecto, para que una build se considere válida este porcentaje debe ser inferior al 50%
+
+De la misma forma que se realizaba en el caso de la herramienta de Travis, en el caso de que una subida no cumpliese con los requisitos mínimos de calidad se deberá corregir este aspecto sobre la misma rama. Para ello se tomará como base los datos aportados por Codacy en el análisis realizado, y se implementarán las refactorizaciones necesarias.
+
+**Heroku**
+En esta sección se desarrolla como se ha configurado el despliegue de la aplicación con la herramienta de Heroku.
+
+Al igual que con el resto de herramientas, se decidió por consenso de los coordinadores como se iba a configurar el despliegue de la aplicación mediante la herramienta de Heroku.
+
+En primer lugar se decidió que el despliegue solo se realizará una vez todos los subsistemas estuvieran integrados correctamente y se hubiesen probado con la suficiente profundidad.
+
+La configuración realizada en el proyecto para trabajar con la herramienta de Heroku se puede observar en el apartado “Entorno de desarrollo” y no se considera necesario volver a describirla en este apartado.
+
+Por lo tanto, una vez la aplicación se encuentre desplegada correctamente todos los integrantes de los grupos procederán a realizar pruebas “manuales” en la web con el objetivo de comprobar que todos los subsistemas están realizando correctamente su trabajo.
+
+En el supuesto, de que en el futuro se incluyesen nuevas funcionalidades a la aplicación web, se volvería a desplegar la aplicación con los nuevos cambios siguiendo los pasos descritos en el apartado “Entorno de desarrollo”. Las nuevas funcionalidades a incluir deben ser aprobadas por todo los subsistemas y se debe comprobar que su funcionamiento en conjunto es correcto previamente a hacer el nuevo despliegue.
+
+
 ## Gestión de liberaciones, despliegue y entregas ##
 ## Ejercicio de propuesta de cambio ##
 ## Conclusiones y trabajo futuro ##
