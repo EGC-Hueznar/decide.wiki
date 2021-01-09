@@ -180,7 +180,7 @@ El código se hizo siguiendo una organización, con comentarios para que las cos
 En la siguiente tabla, se muestran de forma ordenada datos de cada integrante sobre el trabajo realizado para el proyecto
 
 |         **Miembros del Equipo**        | **Horas** | **Commits** | **LoC** | **Test** | **Issues** | **Incremento** |
-| -------------------------------------- | --------- | ----------- | ------- | -------- | ---------- | -------------- |
+| -------------------------------------- | :-------: | :---------: | :-----: | :------: | :--------: | :------------: |
 |  Romero González-Regueral, Fco Javier  |  |  |  |  |  |  |
 |         Blanco Pérez, Alejandro        |  |  |  |  |  |  |
 |          Catalán Camacho, Ana          |  |  |  |  |  |  |
