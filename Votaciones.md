@@ -725,5 +725,68 @@ En el supuesto, de que en el futuro se incluyesen nuevas funcionalidades a la ap
 
 
 ## Gestión de liberaciones, despliegue y entregas ##
+#### Proceso de liberación ####
+Según los conceptos básicos de FLOSS, el software que estamos desarrollando se define como software libre, ya que los usuarios que participan en el desarrollo del código tienen libertades esenciales como por ejemplo la libertad de estudiar cómo funciona el programa, teniendo acceso a todo el código fuente de la aplicación, entendiendo como es todo el funcionamiento interno de cada funcionalidad de la aplicación sin restricciones, por lo que se puede modificar a nuestro gusto para añadir nuevas funciones o modificar algunas ya existentes, pudiendo aportar nuevas funcionalidades o simplemente cooperando para mejorar las que ya hay implementadas.
+
+En cuanto a la redistribución de copias del código fuente, también cumple con la condición necesaria para que el software sea libre, ya que todos los equipos de desarrollo que estamos trabajando en el proyecto tenemos una copia de la rama principal de la aplicación, esto es posible a través del fork de la rama master del repositorio y, a partir de ella, se obtenemos nuestra copia de la que sacaremos nuestras ramas auxiliares para ir añadiendo incrementos con los cambios propuestos por cada equipo.
+
+Al ser un proyecto público en GitHub, se cumple también con la libertad de distribuir copias a terceros, ya que cualquiera puede acceder al repositorio para guardar una copia y trabajar con él. Esto es algo que beneficia a toda la comunidad, ya que cualquiera puede aportar ideas, mejorando aspectos como rendimiento, calidad del código o aspectos visuales.
+
+La liberación del software se realizó una vez todos los equipos que componen Hueznar integraron sus cambios y se probaron todas las modificaciones de forma individual para posteriormente mergear el resultado de su módulo en la rama develop de sus proyectos. Una vez todo probado, se integraron en la rama principal todos los incrementos de cada módulo para poder liberar la versión final.
+La licencia del software, que es el contrato entre el propietario de derechos de explotación y el usuario final, será del tipo permisivo (GPL-Like). Esta licencia gobierna el uso, la redistribución, el acceso al código fuente y la monetización.
+
+#### Proceso de despliegue ####
+En cuanto al despliegue de la aplicación, se diferenciará en despliegue local y despliegue remoto o en la nube.
+
+En el despliegue local, cada miembro del equipo puede desplegar la aplicación en su propia máquina con su propia configuración, esto para ir integrando los cambios individuales de cada miembro del equipo es una ventaja, ya que es mucho más sencillo y rápido. Además evita una gran cantidad de conflictos entre miembros del mismo equipo que trabajan en este proyecto, ya que proporciona un ámbito individualizado para cada desarrollador.
+
+En el despliegue remoto o en la nube, se despliega en un servidor de internet, que tiene una configuración general para que cualquier persona que entre, sin tener que configurar nada en su máquina pueda ejecutar la aplicación sin problema. Este despliegue es más costoso de configurar por primera vez, ya que hay que adaptar la aplicación para que pueda ejecutarse en la plataforma seleccionada. Una vez configurado y desplegado, ya no hay que preocuparse por quién vaya a probar la aplicación, ya que tendrá una configuración que permite ejecutarla en cualquier máquina. Esto se hace al final cuando ya se han integrado los cambios en el proyecto, ya que un despliegue en la nube ralentizaría mucho el desarrollo frente a uno local en una situación de desarrollo.
+
+En cuanto al despliegue local, en un principio se organizó el equipo de manera que había bastante variedad, ya que se despliega en máquinas con Ubuntu instalado como sistema operativo nativo, otras con WSL (que es una aplicación para Windows que provee una interfaz que simula kernel de Linux, que permite ejecutar aplicaciones de espacio de usuario GNU como, por ejemplo, una instalación base de Ubuntu), y por último máquinas con Windows como sistema operativo nativo con una instalación de máquina virtual con sistema Ubuntu. En nuestras máquinas se ha desplegado para cumplir los requisitos e ir desarrollando los cambios propuestos.
+
+Para simplificar el trabajo en equipo y evitar problemas de configuración diferentes en cada máquina, que podía dar lugar más tarde a conflictos con el despliegue tanto de la aplicación como del entorno, decidimos finalmente optar por usar WSL.
+ 
+Para el despliegue remoto de la aplicación, se ha usado la plataforma Heroku, para ello, se ha tenido que configurar la aplicación para que se desplegará correctamente y que cualquier persona pueda ejecutarla sin tener problemas con su máquina. El proceso del despliegue se explica en el apartado de Gestión de la Construcción e Integración continua. Solo será una persona la encargada del despliegue con todos los módulos integrados. Para desplegar la aplicación en Heroku con todas las pruebas necesarias se han modificado los siguientes archivos:
+- Se ha creado un archivo “Procfile” en la carpeta del proyecto
+- Se ha modificado el archivo “settings.py”
+- Se ha modificado el archivo “requirements.txt”
+- Se ha creado el archivo “runtime.txt”
+
+#### Proceso de entregas ####
+La entrega final del proyecto no se realiza hasta que todos los módulos tienen sus cambios probados correctamente e integrados, esto no se realizó hasta el Milestone 3, con una fecha definida desde el comienzo del proyecto cuando se organizaron los equipos de desarrollo. Cada módulo entrega su versión final junto a su propia documentación a modo de definición del módulo que pertenezca.
+
+Previamente a la entrega, se han ido creando una sería de sub-entregas, que consiste en una revisión final de cada incremento implementado, haciendo pruebas de su funcionamiento por separado para comprobar que todo funciona de la manera esperada, separado en una rama a parte que no influya en la rama principal sobre las que se están desarrollando el resto de incrementos. Estas sub-entregas no tienen una fecha cerrada, ya que a medida que se termina cada incremento, puede haber desviaciones en la estimación del tiempo a cada incremento si algo falla en el código o existen peticiones de cambios inesperadas.
+
+#### Política de nombrado e identificación de los entregables ####
+Con el fin de organizar todos los entregables y sub entregables generados durante este proyecto, e identificarlos a la hora de necesitarlos en un futuro para siguientes entregas, todos los miembros del equipo de desarrollo llegaron a un consenso para tener una estructura o patrón a la hora de nombrar los entregables que se han generado.El patrón que se ha seguido para todos los entregables tiene el siguiente formato:
+- Entregable-Identificador-Versión-Fecha (Ej: Entregable-01-020520-1.0)
+- Dónde el Identificador es un número único que nos ayuda a distinguir cualquier entregable. Este número se va incrementando de un entregable a otro.
+- En cuanto a la versión, por defecto se inicia en 1.0. A medida que se van haciendo cambios en el entregable, se incrementa en 1 el segundo dígito. En caso de que sea un gran cambio, se incrementará el primer dígito. Con un gran cambio nos referimos a añadir algún incremento o una nueva sección, mientras que un cambio normal se refiere a una modificación de lo que había previamente.
+- El campo de la fecha se añade una vez se da por finalizada la primera versión del entregable, nunca se modifica  aunque haya nuevos incrementos, funcionalidades o cambios, ya que para esos casos tenemos el versionado.
+
+El patrón no ha sufrido cambio alguno durante todo el desarrollo del proyecto.
+
+
 ## Ejercicio de propuesta de cambio ##
 ## Conclusiones y trabajo futuro ##
+
+Tras terminar el trabajo, hemos sacado unas conclusiones basadas en cómo hemos realizado este proyecto:
+ 
+* Nos ha resultado fácil encontrar un horario en el cual reunirnos todos para avanzar en el trabajo.
+* Uno de los problemas que tuvimos al principio fue el desconocimiento de algunas pautas que necesitábamos para comenzar a trabajar. Esto hizo que empezamos a elaborar el proyecto más tarde de lo que nos hubiese gustado.
+* Un punto positivo fue el uso de GitHub, ya que ayudó a la organización de las tareas, optimizando el tiempo de trabajo.
+* La web de Clockify nos ayudó a llevar un control de las horas de trabajo, así como ver el tiempo que ha trabajado cada integrante del grupo.
+* La concentración es uno de los puntos que debemos trabajar, ya que algunas veces nos resultaba muy fácil distraernos.
+* Hemos aprendido a trabajar entre distintos grupos, compartiendo el trabajo realizado e intentando ayudarnos en caso de tener dificultades.
+ 
+Tras estas conclusiones, podemos enunciar algunas mejoras para el futuro, con el fin de mejorar el trabajo ya realizado o añadir funciones que no han podido ser desarrolladas en este.
+ 
+Como hemos comentado en una de las conclusiones, la concentración es uno de nuestros puntos débiles y algo en lo que deberíamos trabajar. Debido a la situación de pandemia global que estamos viviendo actualmente, no podemos reunirnos en persona, por tanto, el hecho de tener que trabajar telemáticamente hace que nos resulte más fácil poner nuestra atención en otros aspectos. 
+ 
+Otra mejora que consideramos importante es la integración de una configuración en windows para poder trabajar con más facilidad. El hecho de realizar una partición en el disco ralentiza el ordenador y por tanto, el trabajo. Funciona con una velocidad menor comparado con Windows, llevando al ordenador a no responder en algunas ocasiones, teniendo que forzar la salida y realizar el trabajo más de una vez. Creemos que con una configuración en Windows sería más sencillo y accesible el trabajo para todo el grupo.
+ 
+Un punto a mejorar sería la organización entre los grupos que trabajamos juntos. A pesar de estar siempre disponibles si el grupo compañero necesita ayuda o le surge alguna dificultad que nosotros podamos solucionar, creemos que sería positivo tener más comunicación entre nosotros. Saber en qué parte del proyecto está trabajando el otro grupo y llevar un ritmo de trabajo parejo.
+ 
+A pesar de tener muy bien organizado el trabajo, creemos que la constancia en este es algo que podemos perfeccionar. De esta forma, optimizaremos el tiempo de reuniones y elaboración de proyecto, evitando tener que laborar más horas de las previstas y disminuyendo así el agobio y estrés.
+ 
+Aunque tengamos todas estas propuestas para un futuro, el grupo de trabajo ha trabajado satisfactoriamente, mostrándose interesado e ilusionado por avanzar en el proyecto. La comunicación y ayuda dentro del grupo ha sido fundamental para conseguir el objetivo que teníamos marcado. Finalmente, nuestro objetivo futuro es mejorar en todo lo posible el proyecto para poder ofrecer el mejor trabajo.
