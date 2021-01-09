@@ -766,8 +766,81 @@ Con el fin de organizar todos los entregables y sub entregables generados durant
 
 El patrón no ha sufrido cambio alguno durante todo el desarrollo del proyecto.
 
-
 ## Ejercicio de propuesta de cambio ##
+
+El proceso de propuesta de cambio de un nuevo tipo de votación para nuestro proyecto comenzaría con una reunión en la que se establecería la funcionalidad de esta, como se integraría en el código de la aplicación, como se integraría con los módulos de los demás subequipos y como se implementará de forma eficiente. Una vez acordado entre todos los  miembros de la reunión, se procede a crear una issue en github, que seguirá un formato establecido por el grupo, que es VO-0XX, donde XX equivale al número de issues que llevamos hasta el momento, además de añadir una descripción breve para tener una visión desde el tablero de que hay que hacer en cada tarea y el miembro o miembros de equipo que tienen esta tarea asociada. Inicialmente la tarea se crea en la tabla To Do.
+
+![image](https://user-images.githubusercontent.com/56021993/104092711-0bae4e00-5286-11eb-9980-1b420b3754bf.png)
+
+Una vez creada la issue con todas las ideas claras, se le comunica a los miembros de los otros subequipos, para ver si dicha propuesta de cambio no les ocasionará ningún problema y se puede integrar en sus módulos. Después de que los subequipos den el visto bueno a la propuesta, pasaremos la issue a la tabla In Progress de nuestro tablero del proyecto Votaciones en github.
+
+![image](https://user-images.githubusercontent.com/56021993/104092716-1537b600-5286-11eb-8e55-a12738a86061.png)
+
+Tras esto se comienzan a crear las ramas de desarrollo de la propuesta de cambio, las pautas a seguir para crear las ramas son las mismas para todos los cambios, a partir de la rama vo/develop (creada a partir de master), en la que integraremos todo el código de las votaciones, sacamos ramas con el formato feature/vo-XX, donde XX equivale al número de la issue que se va a desarrollar. La creación de estas ramas se hace desde la web de GitHub, sin comandos en consola, ya que es un proceso sencillo y se crea antes de empezar con el código, por lo que cada miembro es el encargado de crear la rama que le corresponda.
+
+![image](https://user-images.githubusercontent.com/56021993/104092719-1c5ec400-5286-11eb-8630-8e3cf902c04d.png)
+
+Una vez creada la rama, se comenzaría a desarrollar el código, para ello, tendríamos que hacer un git pull origin en la consola de Visual Studio Code, que nos traería todos los cambios anteriores para evitar conflictos, además de traer las ramas feature creadas para desarrollar el código. Una vez hecho esto, nos pasamos a dicha rama mediante el comando git checkout “nombreRama”.
+
+![image](https://user-images.githubusercontent.com/56021993/104092727-25e82c00-5286-11eb-9546-e0c27dc4e204.png)
+![image](https://user-images.githubusercontent.com/56021993/104092730-2b457680-5286-11eb-91a0-4915e007b9ca.png)
+
+Ya estaríamos listos para escribir el código en nuestra rama. Tras finalizarlo y probar que funciona, se pasa a subir los cambios, siguiendo siempre unas pautas establecidas por el equipo anteriormente. El proceso comienza añadiendo solo los archivos que se han modificado desde la sección de git de Pycharm o Visual Studio Code, mediante el símbolo + tras seleccionar dichos archivos. Una vez añadidos los archivos, hacemos el mensaje del commit que sigue un formato ya acordado para una mejor comprensión a la hora de gestionar los commits.
+
+![image](https://user-images.githubusercontent.com/56021993/104092732-33051b00-5286-11eb-97f8-e1d03c36eeb9.png)
+
+Al hacer el commit, a través de la consola se haría el push con el comando git push origin “nombreDeLaRama”.
+
+![image](https://user-images.githubusercontent.com/56021993/104092738-38fafc00-5286-11eb-821f-355261955971.png)
+
+Una vez realizado el correspondiente push al repositorio remoto, el siguiente paso a realizar es comprobar en la herramienta de integración continua Travis, que la build que se realiza con cada “push” al repositorio remoto se ejecuta correctamente. En el caso de que la build no se ejecute correctamente tal y como se muestra en la siguiente imagen, se procedería a resolver los errores que se muestran en el registro creado tras la build en la misma rama en la que se han subido los correspondiente cambios.
+
+![image](https://user-images.githubusercontent.com/56021993/104092740-3e584680-5286-11eb-9612-67493a6811c9.png)
+
+Este paso se repetiría, generando las builds pertinentes, hasta que la build que genera la subida de la rama que se está utilizando se ejecute correctamente, como se muestra en la imagen siguiente:
+
+![image](https://user-images.githubusercontent.com/56021993/104092747-46b08180-5286-11eb-9d05-962aa791c1a2.png)
+
+Una vez el miembro se asegura de que la build en Travis es, el siguiente paso a seguir es comprobar la calidad del código fuente subido en la herramienta de Codacy. 
+
+El miembro del equipo de trabajo debe comprobar que los cinco indicadores que están definidos en el apartado de “Gestión de la construcción e integración continua” de este mismo documento, cumplen con los criterios definidos.
+
+![image](https://user-images.githubusercontent.com/56021993/104092750-4ca66280-5286-11eb-90c1-ca9b0f8186ce.png)
+
+En el caso de que los datos aportados por la herramienta no cumplan con los criterios definidos, se deben subsanar los nuevos problemas introducidos con el objetivo de mejorar los indicadores que no se cumplan. Estas refactorizaciones se realizarán sobre la misma rama sobra en la que se estaba trabajando. En el supuesto de que estos cambios no fuesen posibles o afectasen a otros subsistemas se debe proceder a la generación de una incidencia tal y como se describió en apartados anteriores.
+
+Una vez que estos dos procesos se han realizado correctamente, comprobar que la build que genera Travis es correcta y que la calidad del código mostrada en Codacy cumple con los indicadores establecidos, se comunicará al equipo que ya se ha terminado esa issue, por lo que podemos pasar la tarea del tablero a la tabla To Check , por lo que ya estaría lista para revisar por los demás miembros del equipo y darla por finalizada.
+
+![image](https://user-images.githubusercontent.com/56021993/104092752-54660700-5286-11eb-9935-0037e0234ab4.png)
+
+Para terminar, cuando ya se ha hecho el push,el siguiente paso es comunicarle a Carlos Cruz que se encargue de hacer una pull request en GitHub, que es el encargado de mergear los cambios de las ramas feature con la rama vo/develop, ya que es quien tiene los permisos de GitHub. 
+
+![image](https://user-images.githubusercontent.com/56021993/104092757-59c35180-5286-11eb-980a-140a10ec568c.png)
+
+Las ramas feature ya estarían incluidas en vo/develop, por lo que ya no hacen falta y se pueden borrar, pero en nuestro equipo decidimos no borrar estas ramas para que quede un registro de cómo se ha ido desarrollando el proyecto desde el principio, de manera que podemos ver que ha hecho cada uno y en qué momento, de esta manera podríamos identificar posibles problemas y localizarlos más fácilmente.
+
+Tras realizar este merge con la rama de vo/develop, se ejecutará otra build en la herramienta de Travis. El proceso a seguir es muy similar al explicado con anterioridad, con la única excepción de que si se produjese un fallo en dicha build, se procedería a solucionarlo mediante una rama de hotfix que se crearía a partir de la rama vo/develop. El proceso de gestión de esta rama es bastante similar al que se ha ido explicando en este apartado.
+
+Finalmente el único paso que quedaría sería el despliegue mediante la herramienta de Heroku.
+
+En primer lugar se reunirán los coordinadores de los subsistemas con el objetivo de determinar qué funcionalidades se van a incluir en la nueva versión que va a ser desplegada y asegurarse de que no existan conflictos entre ellas.
+
+A continuación se procedería a integrar las funcionalidades incluidas en esta nueva versión.
+
+Para ello se crearía una rama de tipo “release” donde cada subsistema, en función del orden constatado en la reunión anterior, iría integrando las funcionalidades que han desarrollado, comprobando que no se producen conflictos con los cambios que han aplicado los otros subsistemas. Para esto se haría uso de las herramientas de Travis y Codacy comentadas anteriormente con cada “push” que hiciesen los correspondientes miembros de los subsistemas.
+
+Una vez todos estos cambios estuviesen implementados y comprobado el correcto funcionamiento del sistema al completo, se integraría esta rama de release con la rama “master” para indicar que los últimos cambios estables se encuentran ya en la rama maestra.
+
+Como último paso quedaría hacer el despliegue en la plataforma de heroku siguiendo los pasos que se encuentran en el apartado “Entorno de Desarrollo” de este mismo documento.
+
+El encargado de realizar este proceso de despliegue será decidido también en la reunión comentada anteriormente y será el responsable de realizarlo para todos los subsistemas. Con esto último nos referimos a que solo se realiza un despliegue para todos los subsistemas en común y no uno por cada subsistema.
+
+[]
+
+Una vez realizado este despliegue cada subsistema tiene la obligación de comprobar “manualmente” que todas las funcionalidades que han implementado se ejecutan correctamente. En el supuesto de que se produjese un error, este se subsanaría siguiendo la política de ramas definida para ello. Tras corregir los errores que sucediesen, se procedería a comenzar este proceso desde el principio del despliegue hasta que todo el sistema funcionase al completo.
+ 
+Por lo tanto, cuando ya se han finalizado todos los procesos comentados en este apartado, se daría por finalizado el proceso de integración de una nueva funcionalidad y se quedaría a la espera de integrar nuevas funcionalidades, cuya implementación seguiría este mismo proceso que se acaba de describir.
+
 ## Conclusiones y trabajo futuro ##
 
 Tras terminar el trabajo, hemos sacado unas conclusiones basadas en cómo hemos realizado este proyecto:
