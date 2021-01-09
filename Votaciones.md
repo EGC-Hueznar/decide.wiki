@@ -835,7 +835,7 @@ Como último paso quedaría hacer el despliegue en la plataforma de heroku sigui
 
 El encargado de realizar este proceso de despliegue será decidido también en la reunión comentada anteriormente y será el responsable de realizarlo para todos los subsistemas. Con esto último nos referimos a que solo se realiza un despliegue para todos los subsistemas en común y no uno por cada subsistema.
 
-[]
+![image](https://user-images.githubusercontent.com/56021993/104092775-7bbcd400-5286-11eb-850a-c543fcfd628e.png)
 
 Una vez realizado este despliegue cada subsistema tiene la obligación de comprobar “manualmente” que todas las funcionalidades que han implementado se ejecutan correctamente. En el supuesto de que se produjese un error, este se subsanaría siguiendo la política de ramas definida para ello. Tras corregir los errores que sucediesen, se procedería a comenzar este proceso desde el principio del despliegue hasta que todo el sistema funcionase al completo.
  
