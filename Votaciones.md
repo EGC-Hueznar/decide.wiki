@@ -177,6 +177,25 @@ Tras esto, se comenzó con el desarrollo del código. Este se dividió para que 
 El código se hizo siguiendo una organización, con comentarios para que las cosas estuviesen más claras, y por supuesto los tests. Una vez desarrollado todo el código con el framework propuesto (Django), quedaría la integración con el resto de equipos y posteriormente el despliegue. Al tener “votaciones”, nuestro equipo sería del que dependerían los demás para sus apartados.
 
 ## Indicadores del proyecto ##
+En la siguiente tabla, se muestran de forma ordenada datos de cada integrante sobre el trabajo realizado para el proyecto
+
+|         **Miembros del Equipo**        | **Horas** | **Commits** | **LoC** | **Test** | **Issues** | **Incremento** |
+|  Romero González-Regueral, Fco Javier  |  |  |  |  |  |  |
+|         Blanco Pérez, Alejandro        |  |  |  |  |  |  |
+|          Catalán Camacho, Ana          |  |  |  |  |  |  |
+|       Arroyo Aponte, Fco Antonio       |  |  |  |  |  |  |
+|          Cruz Martínez, Carlos         |  |  |  |  |  |  |
+|           Gómez Pérez, Álvaro          |  |  |  |  |  |  |
+|                **Total**               |  |  |  |  |  |  |
+
+La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
+* Commits: solo contar los commits hechos por miembros del equipo, no lo commits previos
+* LoC (líneas de código): solo contar las líneas producidas por el equipo y no las que ya existían o las que se producen al incluir código de terceros
+* Test: solo contar los test realizados por el equipo nuevos
+* Issues: solo contar las issues gestionadas dentro del proyecto y que hayan sido gestionadas por el equipo
+* Incremento: principal incremento funcional del que se ha hecho cargo el miembro del proyecto
+
+
 ## Integración con otros equipos ##
 Con el comienzo del proyecto, el equipo discutió con cuántos equipos más se haría el trabajo. Tras sopesar los pros y los contras de cada opción, se decidió que se haría este trabajo con 3 equipos más (4 en total contando con nosotros)
 * [Decide-Full-Huéznar-Visualización](https://github.com/EGC-Hueznar/decide/tree/vi/develop): este equipo se encarga de la visualización de los resultados de las votaciones, mostrándolos de manera gráfica y más entendibles.
@@ -651,6 +670,7 @@ En este apartado se describen como se han utilizado las herramientas que aparece
 -Heroku
 
 **GitHub**
+
 En esta sección se desarrolla como se ha utilizado y controlado el repositorio de código fuente establecido en GitHub.
 
 En primer lugar se creó un proyecto base a partir de un “fork” que se hizo sobre el proyecto del proyecto que nos provee la organización de la asignatura. Una vez creado este proyecto, se crearon una serie de ramas que han sido utilizadas por cada una de los subsistemas. Esta decisión fue tomada por los coordinadores de los distintos grupos y está reflejada en la página principal de la wiki de este repositorio.
@@ -659,6 +679,7 @@ Siguiendo la política de ramas, cada vez que se  implementa un apartado de un i
 Finalmente la persona que ha realizado la subida, realizará un “pull” de la rama “develop” mencionada antes, ya con los cambios aplicados tras realizar el “merge”, con el objetivo de comprobar que los cambios realizados no han afectado a otros aspectos de la aplicación o se han producido errores en el “merge”
 
 **Travis**
+
 En esta sección se desarrolla como se ha configurado y gestionado la herramienta de Travis. Adicionalmente se explica cómo se han analizado los resultados que nos ofrece la herramienta tras cada una de las “builds” que se han realizado.
 
 En un primer lugar se realizó una reunión entre los coordinadores de los equipos para establecer cómo se iba a integrar esta herramienta en el proyecto en común. Tras esta reunión se llegó a la decisión de que la configuración necesaria para esta herramienta se implementa en cada una de las ramas de desarrollo de los subsistemas.
@@ -676,6 +697,7 @@ Con respecto a las builds que se ejecutan en Travis, están configuradas para qu
 Finalmente, es necesario comentar que las builds que realiza Travis están configuradas para que también lancen un análisis de la calidad del código que será enviado a la herramienta de Codacy, cuya configuración y funcionamiento se comenta a continuación.
 
 **Codacy**
+
 En esta sección se desarrolla como se ha configurado y gestionado la herramienta de control de calidad de código fuente, Codacy. 
 
 Al igual que se hizo con la herramienta de Travis, tras el consenso de los coordinadores de los equipos, se configuró el repositorio remoto con esta herramienta para poder medir la calidad del código desarrollado y otros aspectos que se consideran importantes, en cada uno de las subidas que se realicen durante el desarrollo de la aplicación.
@@ -695,6 +717,7 @@ Los cinco criterios en los que los miembros del equipo se fijarán al hacer una 
 De la misma forma que se realizaba en el caso de la herramienta de Travis, en el caso de que una subida no cumpliese con los requisitos mínimos de calidad se deberá corregir este aspecto sobre la misma rama. Para ello se tomará como base los datos aportados por Codacy en el análisis realizado, y se implementarán las refactorizaciones necesarias.
 
 **Heroku**
+
 En esta sección se desarrolla como se ha configurado el despliegue de la aplicación con la herramienta de Heroku.
 
 Al igual que con el resto de herramientas, se decidió por consenso de los coordinadores como se iba a configurar el despliegue de la aplicación mediante la herramienta de Heroku.
