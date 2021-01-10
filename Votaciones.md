@@ -209,7 +209,7 @@ Con el comienzo del proyecto, el equipo discutió con cuántos equipos más se h
 * [Decide-Full-Huéznar-Cabina](https://github.com/EGC-Hueznar/decide/tree/ca/develop): este equipo se encarga de desarrollar la interfaz de cada votación.
 
 ## Descripción del sistema ##
-En este apartado se describe el subsistema desarrollado desde un punto de vista funcional y arquitectónico. Nuestro subsistema, decide-full-huéznar-votaciones establece las bases de las que partirán los otros subsistemas ya que nuestra principal misión es implementar el modelado de las votaciones que serán utilizadas, modificadas y mostradas por el resto de subsistemas.
+En este apartado se describe el subsistema desarrollado desde un punto de vista funcional y arquitectónico. Nuestro subsistema, decide-full-huéznar-votaciones establece las bases de las que partirán los otros subsistemas ya que nuestra principal misión es implementar el modelado de las votaciones que serán utilizadas, modificadas y mostradas por el resto de subsistemas. Además se proponen dos incrementos más relacionados con el subsistema de post-procesado y con la funcionalidad de descarga de votaciones en formato de texto.
 
 A continuación se muestran y desarrollan los diferentes modelos que se han implementado como consecuencia de los cuatro incrementos que se han propuesto en el proyecto. Cada uno de los cuatro incrementos implementa un tipo de votación diferente que se muestra a continuación:
 * Votaciones binarias: en este tipo de votaciones solo se dispone de una pregunta cuyas respuestas son valores binarios, Sí (valor true) o No (valor false)
@@ -360,6 +360,42 @@ Estos métodos auxiliares permiten:
 * Contar el número de opciones que tiene una pregunta múltiple
 * Votar a un conjunto de opciones asociadas a una pregunta
 * Votar a una opción en concreto de una pregunta
+
+A continuación se explicarán los dos incrementos que no están enfocados al modelado de objetos.
+
+#### Colaboración con el subsistema de post-procesado ####
+Se han implementado funcionalidades que permiten mostrar en formato JSON los resultados de los distintos tipos de votaciones mencionados anteriormente. Los resultados mostrados son tratados (procesados) previamente haciendo uso de los métodos auxiliares implementados.
+De esta forma se ofrecen una serie de rutas en el subsistema de post-procesado a partir de las cuales se acceden a los objetos JSON, de esta forma el resto de subsistemas conectados con este puedan acceder a ellas y trabajar con los objetos JSON recibidos.
+A continuación se muestra un ejemplo de un método de post-procesado:
+~~~~
+    def doPostProc(self):
+        si = self.Numero_De_Trues()
+        no = self.Numero_De_Falses()
+        respuestasJson = {
+            'titulo': self.titulo,
+            'descripcion': self.descripcion,
+            'Inicio de la votacion': str(self.fecha_inicio),
+            'Cierre de la votacion': str(self.fecha_fin),
+            'Numero de respuetas a Sí': si,
+            'Numero de respuetas a No': no,
+        }
+        return respuestasJson
+~~~~
+
+#### Descarga de votaciones en formato texto ####
+El último incremento implementado se encarga de implementar las funcionalidades pertinentes para permitir la descarga de votaciones en un fichero de texto.
+Para poder realizar este trabajo se han implementado una serie de funciones que a partir de un tipo de votación, se extrae la información pertinente de la misma y se escribe en el fichero de texto que le será enviado al usuario para su descarga.
+Se han desarrollado rutas a partir de las cuales se pueden descargar todas las votaciones de un tipo en concreto o descargar la votación con el identificador que se le indica en la ruta.
+A continuación se muestra un ejemplo de una de las funciones que devuelven el fichero de texto correspondiente a una sola votación:
+
+~~~~
+def downloadVotacionBinaria(request,id):
+    res = votacionBinariaATxt(id)
+    response = HttpResponse(res, content_type='application/text charset=utf-8')
+    response['Content-Disposition'] = 'attachment; filename="Votacion Binaria.txt"'
+    return response
+~~~~
+
 
 Como se puede observar en los apartados anteriores se han implementado diversos modelos y métodos auxiliares que tienen una complejidad que se tiene que tener en cuenta. Por lo tanto, para asegurarnos de que este código implementado realiza las funciones esperadas se han implementado una serie de clases de “test”.
 
