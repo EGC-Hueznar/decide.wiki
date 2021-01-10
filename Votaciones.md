@@ -163,6 +163,18 @@
   * Acuerdo 2021-01-03: Plan de la configuración para el despliegue en Heroku
   * Acuerdo 2021-01-04: Planificación para la integración de los módulos
 
+#### Acta 2021-02 ####
+* Asistentes:
+  * Arroyo Aponte, Francisco Antonio
+  * Blanco Pérez, Alejandro
+  * Catalán Camacho, Ana
+  * Cruz Martínez, Carlos
+  * Gómez Pérez, Álvaro
+  * Romero González-Regueral, Francisco Javier
+  * Galindo Duarte, José Ángel
+* Acuerdos tomados:
+  * _Revisión de lo realizado, comentarios del tutor y resolución de dudas e incidencias_
+
 ## Resumen ejecutivo ##
 En este apartado presentaremos lo hecho en el trabajo y datos importantes sobre el trabajo de cada uno de los miembros del equipo. En este trabajo se ha realizado la parte de Votaciones del sistema “Decide”. Para ello, el equipo se encargó de planificar el trabajo con vistas a hacerlo más llevadero. Primero, se propusieron posibles incrementos y se discutió su implementación, teniendo en cuenta si la naturaleza de estos incrementos chocaba o no con el objetivo del sistema decide.
 
