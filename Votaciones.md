@@ -193,14 +193,15 @@ En la siguiente tabla, se muestran de forma ordenada datos de cada integrante so
 
 |         **Miembros del Equipo**        | **Horas** | **Commits** | **LoC** | **Test** | **Issues** | **Incremento** |
 | -------------------------------------- | :-------: | :---------: | :-----: | :------: | :--------: | :------------: |
-|  Romero González-Regueral, Fco Javier  |  |  | 270 | 6 | 11 | Implementación de descarga de todas las votaciones |
-|         Blanco Pérez, Alejandro        |  |  | 273 | 6 | 9 | Implementación de votaciones de preferencia |
-|          Catalán Camacho, Ana          |  |  | 265 | 7 | 9 | Implementación de votaciones de normales |
-|       Arroyo Aponte, Fco Antonio       |  |  | 266 | 6 | 10 | Post-procesado de votaciones |
-|          Cruz Martínez, Carlos         |  |  | 287 | 6 | 9 | Implementación de votaciones binarias |
-|           Gómez Pérez, Álvaro          |  |  | 275 | 7 | 9 | Implementación de votaciones múltiples |
-|                **Total**               |  |  | 1.636 | 38 | 48 | 6 incrementos |
+|  Romero González-Regueral, Fco Javier  |  | 7 | 270 | 6 | 11 | Implementación de descarga de todas las votaciones |
+|         Blanco Pérez, Alejandro        |  | 3 | 273 | 6 | 9 | Implementación de votaciones de preferencia |
+|          Catalán Camacho, Ana          |  | 4 | 265 | 7 | 9 | Implementación de votaciones de normales |
+|       Arroyo Aponte, Fco Antonio       |  | 7 | 266 | 6 | 10 | Post-procesado de votaciones |
+|          Cruz Martínez, Carlos         |  | 5 | 287 | 6 | 9 | Implementación de votaciones binarias |
+|           Gómez Pérez, Álvaro          |  | 6 | 275 | 7 | 9 | Implementación de votaciones múltiples |
+|                **Total**               |  | 32 | 1.636 | 38 | 48 | 6 incrementos |
 
+*El número de commit's es reducido debido a que todas las funcionalidades que se subían al repositorio remoto una vez estábamos seguros de que funcionaban correctamente, se habían integrado correctamente con los otros módulos y que la funcionalidad se había completado entera*
 ## Integración con otros equipos ##
 Con el comienzo del proyecto, el equipo discutió con cuántos equipos más se haría el trabajo. Tras sopesar los pros y los contras de cada opción, se decidió que se haría este trabajo con 3 equipos más (4 en total contando con nosotros)
 * [Decide-Full-Huéznar-Visualización](https://github.com/EGC-Hueznar/decide/tree/vi/develop): este equipo se encarga de la visualización de los resultados de las votaciones, mostrándolos de manera gráfica y más entendibles.
