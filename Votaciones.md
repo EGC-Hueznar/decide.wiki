@@ -193,12 +193,12 @@ En la siguiente tabla, se muestran de forma ordenada datos de cada integrante so
 
 |         **Miembros del Equipo**        | **Horas** | **Commits** | **LoC** | **Test** | **Issues** | **Incremento** |
 | -------------------------------------- | :-------: | :---------: | :-----: | :------: | :--------: | :------------: |
-|  Romero González-Regueral, Fco Javier  |  | 7 | 270 | 6 | 11 | Implementación de descarga de todas las votaciones |
-|         Blanco Pérez, Alejandro        |  | 3 | 273 | 6 | 9 | Implementación de votaciones de preferencia |
-|          Catalán Camacho, Ana          |  | 4 | 265 | 7 | 9 | Implementación de votaciones de normales |
-|       Arroyo Aponte, Fco Antonio       |  | 7 | 266 | 6 | 10 | Post-procesado de votaciones |
-|          Cruz Martínez, Carlos         |  | 5 | 287 | 6 | 9 | Implementación de votaciones binarias |
-|           Gómez Pérez, Álvaro          |  | 6 | 275 | 7 | 9 | Implementación de votaciones múltiples |
+|  Romero González-Regueral, Fco Javier  | 66:02 | 7 | 270 | 6 | 11 | Implementación de descarga de todas las votaciones |
+|         Blanco Pérez, Alejandro        | 65 | 3 | 273 | 6 | 9 | Implementación de votaciones de preferencia |
+|          Catalán Camacho, Ana          | 63:13 | 4 | 265 | 7 | 9 | Implementación de votaciones de normales |
+|       Arroyo Aponte, Fco Antonio       | 66:01 | 7 | 266 | 6 | 10 | Post-procesado de votaciones |
+|          Cruz Martínez, Carlos         | 71:30 | 5 | 287 | 6 | 9 | Implementación de votaciones binarias |
+|           Gómez Pérez, Álvaro          | 65 | 6 | 275 | 7 | 9 | Implementación de votaciones múltiples |
 |                **Total**               |  | 32 | 1.636 | 38 | 48 | 6 incrementos |
 
 *El número de commit's es reducido debido a que todas las funcionalidades que se subían al repositorio remoto una vez estábamos seguros de que funcionaban correctamente, se habían integrado correctamente con los otros módulos y que la funcionalidad se había completado entera*
