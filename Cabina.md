@@ -339,7 +339,7 @@ Como ejemplo, ponemos el commit [feature/CA-021 Prueba si los métodos no son ll
 
 ## Conclusiones y trabajo futuro ##
 **PROS:**
-* Utilización del método de programación por parejas.
+* Utilización del método de programación por parejas. Gracias a esto la productividad se ha visto aumentada considerablemente.
 * Correcta gestión del código fuente. Esto es, se ha seguido la estrategia de uso y sintaxis de ramas, issues y commits tal y como se estableció al principio del proyecto junto a los demás grupos.
 * Disponibilidad horaria. Al haber seguido durante este cuatrimestre una metodología de docencia online, ha habido una mayor disponibilidad por parte de los miembros del equipo, debido a que nos hemos ahorrado tiempo de desplazamiento a la facultad.
 
