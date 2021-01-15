@@ -85,7 +85,7 @@
 
 ## Descripción del sistema ##
 
-En este apartado explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico de nuestro módulo de cabina. Nuestro proyecto consta principalmente de 2 incrementos funcionales para la aplicación: **la realización de una interfaz moderna con React** y **la creación de un cliente móvil que permita realizar las votaciones que se han creado en la aplicación de Decide**. Para la realización del proyecto se ha utilizado el framework de React Native y la plataforma Expo que nos permitirá construir el código para cada plataforma (Android y web en este caso). Esta elección se llevó a cabo debido a la versatilidad de este framework para generar código válido tanto para móvil como para web.
+En este apartado explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico de nuestro módulo de cabina. Nuestro proyecto consta principalmente de 5 incrementos funcionales para la aplicación: **la realización de una interfaz moderna con React**, **la creación de un cliente móvil que permita realizar las votaciones que se han creado en la aplicación de Decide**, **la implementación de un modo oscuro para las vistas**, **la creación de un bot para discord que permita realizar las votaciones que se han creado en la aplicación de Decide** y . Para la realización del proyecto se ha utilizado el framework de React Native y la plataforma Expo que nos permitirá construir el código para cada plataforma (Android y web en este caso). Esta elección se llevó a cabo debido a la versatilidad de este framework para generar código válido tanto para móvil como para web.
 
 Así podemos separar el front-end de la aplicación del back-end creando un proyecto que se comunica con Decide a través de llamadas a los distintos puntos ofrecidos por la API. Este proyecto se ha creado dentro de un directorio **decide-react** dentro del módulo booth del proyecto de Django (Cabina).
 
@@ -338,3 +338,9 @@ Como ejemplo, ponemos el commit [feature/CA-021 Prueba si los métodos no son ll
 ## Ejercicio de propuesta de cambio ##
 
 ## Conclusiones y trabajo futuro ##
+**PROS:**
+* Utilización del método de programación por parejas.
+* Correcta gestión del código fuente. Esto es, se ha seguido la estrategia de uso y sintaxis de ramas, issues y commits tal y como se estableció al principio del proyecto junto a los demás grupos.
+* Disponibilidad horaria. Al haber seguido durante este cuatrimestre una metodología de docencia online, ha habido una mayor disponibilidad por parte de los miembros del equipo, al  
+
+**CONS:**
