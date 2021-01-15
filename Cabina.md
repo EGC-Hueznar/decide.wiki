@@ -345,4 +345,5 @@ Como ejemplo, ponemos el commit [feature/CA-021 Prueba si los métodos no son ll
 
 
 **CONS:**
-* Distribución de carga de trabajo. A pesar de que todos los miembros del grupo han cumplido con los requisitos mínimos de evaluación respecto al proyecto, ha habido miembros que le han dedicado más tiempo y esfuerzo por distintas razones (Complejidad de sus tareas, ofrecer ayuda a los demás miembros...)
+* Distribución de carga de trabajo. A pesar de que todos los miembros del grupo han cumplido con los requisitos mínimos de evaluación respecto al proyecto, ha habido miembros que le han dedicado más tiempo y esfuerzo por distintas razones (Complejidad de sus tareas, ofrecimiento de ayuda a los demás miembros...)
+* Puesta al día con los demás equipos. Desde el inicio del proyecto no se ha ido actualizando mediante reuniones entre módulos la funcionalidad que se ha ido añadiendo. Esto se hizo en la etapa final y, por lo tanto, surgieron problemas de integración que se tuvieron que solucionar y se pudieron haber evitado de haber estado al tanto del trabajo de los demás equipos en todo momento.
