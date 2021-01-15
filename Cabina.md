@@ -214,6 +214,9 @@ Nuestra decisión final de implementar React Native en el subsistema asignado se
 El proceso de puesta en marcha de la implementación del incremento fue largo, ya que el proyecto con el que hemos tenido que trabajar (decide) está escrito en Python y utiliza el framework Django. Tuvimos que llevar a cabo un proceso de aprendizaje de estas tecnologías ya que no presentábamos competencias previas en ellas y necesitábamos entender cómo funcionaba la aplicación antes de implementar ninguna funcionalidad. Además, también tuvimos que aprender React desde cero ya que ninguno de nosotros había trabajado con esta tecnología tampoco anteriormente.
 Tras la implementación de React, nos pusimos a trabajar en el otro incremento que estaba definido previamente, que era adaptar el código para generar una interfaz móvil mediante una aplicación. Para ello, existe un marco de desarrollo llamado React Native. Por lo tanto, el equipo tuvo que portar el código de React a React Native para poder tener la posibilidad de desplegar la aplicación también en dispositivos móviles y no solo en web.
 
+Otro incremento realizado en el proyecto consiste en la implementación de un modo oscuro para nuestro módulo. Tanto para la versión web como la aplicación móvil, se ha añadido en la barra un botón para cambiar de tema. De esta forma, al pulsar en dicho botón, el sistema comprueba qué tema se está aplicando en ese momento (claro u oscuro) y llama a la función 'setStyles' dentro de 'App.js' para cambiar el tema por el que no se está usando.
+La diferencia del modo oscuro al claro es que los fondos de la vista son de tonos más cercanos al negro, en cambio, el texto se cambia a color blanco, para mantener ese contraste existente en el modo claro, que utiliza el estilo al revés.
+
 ## Visión global del proceso de desarrollo ##
 
 ## Entorno de desarrollo ##
