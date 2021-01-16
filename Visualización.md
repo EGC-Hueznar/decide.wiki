@@ -81,7 +81,12 @@
 | San José García, Daniel | X |
 | Cadenas Sánchez, María Jesús | X |
 
-## Resumen ejecutivo ##
+* Orden del día:
+1. Seguimiento del trabajo realizado.
+2. Reparto de tareas de documentación.
+
+* Acuerdos alcanzados
+1. Se reparten las distintas secciones de la documentación a realizar, quedando de la forma que puede ver en el [Proyecto de Github de Visualización](https://github.com/EGC-Hueznar/decide/projects/3)
 
 Se han realizado 4 partes independientes, entre las que se encuentran, la creación de una vista para la selección de una votación según su tipo, así como la realización de gráficas para la visualización de los resultados gráficamente.
 También se ha llevado a cabo la creación de un bot en Twitter para compartir los resultados, e igualmente otro bot en Telegram para compartir tanto los resultados como el estado de la votación. 
