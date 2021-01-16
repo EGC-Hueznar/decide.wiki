@@ -46,6 +46,16 @@
 
 ## Resumen ejecutivo ##
 
+Se han realizado 4 partes independientes, entre las que se encuentran, la creación de una vista para la selección de una votación según su tipo, así como la realización de gráficas para la visualización de los resultados gráficamente.
+También se ha llevado a cabo la creación de un bot en Twitter para compartir los resultados, e igualmente otro bot en Telegram para compartir tanto los resultados como el estado de la votación. 
+
+Para la primera parte, el encargado, Daniel San José García, ha realizado una vista para mostrar los distintos tipos de votaciones desarrolladas y elegir entre cada una de ellas, usando la tecnología de Bootstrap.
+
+Por otra parte, nuestros compañeros Manuel Pérez Carillo y José Rodríguez Adame, han sido los encargados de realizar la visualización de los resultados de las votaciones mediante gráficas tanto de diagramas de barras como diagramas de sectores circulares.
+Además, el compañero David Morales Llucia ha realizado el bot en Telegram el cual permite compartir en que estado se encuentra una votación, así como los resultados obtenidos. Todo esto se produce a través de un botón que se muestra cuando visualizamos los resultados y con la API de Telegram. 
+
+Por último, la compañera María Jesús Cadenas ha realizado un bot de Twitter, que, cuando la votación se encuentra finalizada, permite compartir automáticamente los resultados de las votaciones. Esto se hace a través, igualmente que para el bot de Telegram, de un botón en la vista de los resultados de la votación y gracias a la API de Tweepy.
+
 ## Indicadores del proyecto ##
 | Miembros del equipo | Horas Asignadas | Commits | LoC | Tests | Issues | Funcionalidad |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
