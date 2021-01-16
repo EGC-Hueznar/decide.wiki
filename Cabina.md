@@ -212,10 +212,16 @@ export const postData = (url, data, token=undefined) => {
 
 Nuestra decisión final de implementar React Native en el subsistema asignado se ha visto condicionada por varios factores: Primero, decidimos migrar el código a React debido a que esta biblioteca proporciona una mejor gestión del código dividido en componentes, presenta un mayor mantenimiento y productividad y el renderizado de los componentes se efectúa de forma rápida gracias a la existencia de un modelo de objetos de documento virtual (VDOM), lugar donde se aplican primero todos los cambios y se calcula el número mínimo de operaciones necesarias para que estos se apliquen en el modelo de objetos de documento (DOM). Además, al utilizar esta librería nos aseguramos de una mayor seguridad, debido a que introduce el código fuente en una caja negra para que así nadie que esté utilizando la aplicación lo pueda ver.
 El proceso de puesta en marcha de la implementación del incremento fue largo, ya que el proyecto con el que hemos tenido que trabajar (decide) está escrito en Python y utiliza el framework Django. Tuvimos que llevar a cabo un proceso de aprendizaje de estas tecnologías ya que no presentábamos competencias previas en ellas y necesitábamos entender cómo funcionaba la aplicación antes de implementar ninguna funcionalidad. Además, también tuvimos que aprender React desde cero ya que ninguno de nosotros había trabajado con esta tecnología tampoco anteriormente.
-Tras la implementación de React, nos pusimos a trabajar en el otro incremento que estaba definido previamente, que era adaptar el código para generar una interfaz móvil mediante una aplicación. Para ello, existe un marco de desarrollo llamado React Native. Por lo tanto, el equipo tuvo que portar el código de React a React Native para poder tener la posibilidad de desplegar la aplicación también en dispositivos móviles y no solo en web.
+Tras la implementación de React, nos pusimos a trabajar en el otro incremento que estaba definido previamente, que era adaptar el código para generar una interfaz móvil mediante una aplicación. Para ello, existe un marco de desarrollo llamado React Native. Por lo tanto, el equipo tuvo que portar el código de React a React Native para poder tener la posibilidad de desplegar la aplicación también en dispositivos móviles y no solo en web. 
+
+***
 
 Otro incremento realizado en el proyecto consiste en la implementación de un modo oscuro para nuestro módulo. Tanto para la versión web como la aplicación móvil, se ha añadido en la barra un botón para cambiar de tema. De esta forma, al pulsar en dicho botón, el sistema comprueba qué tema se está aplicando en ese momento (claro u oscuro) y llama a la función 'setStyles' dentro de 'App.js' para cambiar el tema por el que no se está usando.
 La diferencia del modo oscuro al claro es que los fondos de la vista son de tonos más cercanos al negro, en cambio, el texto se cambia a color blanco, para mantener ese contraste existente en el modo claro, que utiliza el estilo al revés.
+
+***
+
+Por otra parte, se ha implementado un bot de Discord capaz de votar mediante comandos en cualquier canal donde este instalado el bot.
 
 ## Visión global del proceso de desarrollo ##
 
