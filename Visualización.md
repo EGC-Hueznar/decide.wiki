@@ -167,6 +167,31 @@ También se ha hecho uso de las ramas release, aunque sólo ha sido usada una ve
 
 ## Gestión de la construcción e integración continua ##
 
+Desde el inicio del proyecto, se tuvo clara la integración de nuestro equipo de votación con el resto de los equipos, como son censo, cabina de votación y votación, que conforman el proyecto Huéznar.
+
+Para conseguir dicha integración, era necesario un firme compromiso por parte del resto de los integrantes en el uso de GitHub para la gestión de tareas. GitHub es una herramienta usada tanto para la gestión del código como de la creación de las distintas tareas a realizar por los distintos equipos y sus respectivos miembros.
+Se creó una organización dentro de la herramienta denominada Decida-Huéznar, con la que hicimos un fork del repositorio Decide proporcionado por la asignatura.
+
+En este repositorio es en el cuál se crearían las distintas ramas de cada uno de los distintos equipos, así como para cada feature. Una vez terminadas las tareas, se integraron en la rama develop de cada equipo y luego esto se integraron en una rama general. Siempre para hacer cada una de las integraciones, el integrante debía hacer merge de su rama con la develop, para así solucionar los conflictos previamente a la integración.
+
+También se hizo hincapié en la necesidad de mantener una comunicación fluida tanto entre los miembros de los distintos equipos, como entre los distintos Project Manager que conforman el proyecto. Para esto se procedió a la creación de un canal de Discord, en la cual se llevarían acabo las reuniones, así como dejar claros los avances que se fueran produciendo en los canales de texto, así como de información relevante para el resto de los equipos, visibles para todos.
+
+Para la gestión de construcción del proyecto, se ha basado en el gestor de paquetes y librerías de Python. Por ello se creó un archivo denominado “requirements.txt” en el cual se incluían las librerías necesarias para la construcción correcta del proyecto. Así, todas las dependencias quedaban instaladas, y dejando preparado el entorno de desarrollo de forma local.
+
+Para conseguir la integración continua se ha hecho uso de Travis-CI. Este un sistema de integración continua, integrable fácilmente con Github y automáticamente ejecuta y testea el pipeline en cada push o pull request. 
+
+Por tanto, una vez integrado en nuestro repositorio, en cada ocasión que se produzca una modificación del nuestro código, el sistema automáticamente realiza las comprobaciones. Esto permite comprobar que los commits realizados por cada integrante pasan los tests realizados por el sistema Travis, permitiéndonos mantener un código en cada una de nuestra ramas estable y fiable.
+
+Para configurar el sistema Travis, es necesario activar nuestro repositorio en dicha plataforma. Luego se han de dar los permisos a Travis para conectarse con el mismo. Se debe configurar el archivo de nuestro repositorio “travis.yml” dentro de nuestro repositorio. Posteriormente se crea el fichero "local_settings.travis.py", donde se recopila la configuración que se requiere para el correcto funcionamiento de la aplicación en el sistema de Travis. Todos estos archivos se incorporan a nuestro repositorio, para qué, cada vez que se realice un commit, Travis comenzará a comprobar que la build se realiza correctamente. 
+
+Una vez que se realice un commit a nuestro repositorio, el sistema travis puede devolvernos 3 tipos de respuestas:
+-	Passed: El commit ha superado los tests.
+-	Errored : La build ha fallado antes de llegar a la fase de Script.
+-	Failed : La build ha fallado durante la fase de Script
+-	Cancelled : El usuario ha cancelado la ejecución.
+
+Por otra parte, se ha realizado la integración con Heroku, un servidor de aplicaciones junto con la configuración de Travis.  Es necesario añadir un archivo Procfile, que contiene los comandos imprescindibles para desplegar la aplicación, al igual que las librerías que se necesitan para ello. Para realizar la integración de Heroku con Travis, dicha configuración debe ir incluida en el fichero “.travis.yml”, como también el token necesario para su despliegue. 
+
 ## Gestión de liberaciones, despliegue y entregas ##
 
 ## Ejercicio de propuesta de cambio ##
