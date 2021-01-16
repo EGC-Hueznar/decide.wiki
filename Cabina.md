@@ -67,20 +67,31 @@
     * Acuerdo 2021-01-01: Acuerdo de la petición de un nuevo punto de la API de censo para recoger las votaciones de un usuario en concreto.
 
 ### Acta 2021-02 ### 
-* Asistentes: Manuel (Censo), David(Visualización), Carlos(votación) y Pablo
+* Asistentes: Manuel (Censo), David(Visualización), Carlos(votación), José y Álvaro
 * Acuerdos tomados:
-    * Acuerdo 2021-02-01: Aceptación del nuevo método para la API de censo, para generar el filtro de votaciones para un usuario.
+    * Acuerdo 2021-02-01: Primera configuración del Travis para el despliegue de pruebas
 
 ### Acta 2021-03 ### 
-* Asistentes: José, Álvaro, Nicolás, Francisco Javier, Pablo e Iván
+* Asistentes: Manuel (Censo), David(Visualización), Carlos(votación) y Pablo
 * Acuerdos tomados:
-    * Acuerdo 2021-03-01: Realizar un modo nocturno para la interfaz de React.
-    * Acuerdo 2021-03-02: Implentar un sistema de inicio de sesión y votación mediante un bot en Discord.
+    * Acuerdo 2021-03-01: Decisión de desarrollo de un nuevo método para la API de censo, para generar el filtro de votaciones para un usuario.
 
 ### Acta 2021-04 ### 
 * Asistentes: Manuel (Censo), David(Visualización), Carlos(votación) y Pablo
 * Acuerdos tomados:
-    * Acuerdo 2021-02-01: Aceptación del nuevo método para la API de censo, para generar el filtro de votaciones para un usuario.
+    * Acuerdo 2021-04-01: Aceptación del nuevo método para la API de censo, para generar el filtro de votaciones para un usuario.
+
+### Acta 2021-05 ### 
+* Asistentes: José, Álvaro, Nicolás, Francisco Javier, Pablo e Iván
+* Acuerdos tomados:
+    * Acuerdo 2021-05-01: Realizar un modo nocturno para la interfaz de React.
+    * Acuerdo 2021-05-02: Implentar un sistema de inicio de sesión y votación mediante un bot en Discord.
+
+### Acta 2021-06 ### 
+* Asistentes: Manuel (Censo), David(Visualización), Carlos(votación) y Pablo
+* Acuerdos tomados:
+    * Acuerdo 2021-06-01: El módulo de Visualización pide la corrección de ciertos parámetros que cabina pasa cuando se realiza una votación.
+    * Acuerdo 2021-06-02: Cabina detecta un error en la encriptación. Para solucionarlo pide a su vez un cambio en Votación para poder enviar las claves en formato cadena (String).
 
 ## Resumen ejecutivo ##
 
