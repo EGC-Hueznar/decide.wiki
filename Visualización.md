@@ -43,9 +43,9 @@
 
 ## Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes ##
 ### ACTA 1 ###
-* Fecha
-* Lugar
-* Asistentes:
+* Fecha: 2 de Noviembre de 2020
+* Lugar: Servidor de Discord oficial Decide Hueznar
+* Asistentes: 
 
 | Miembros del equipo | Asistencia |
 | ------------- | ------------- |
@@ -56,10 +56,22 @@
 | San José García, Daniel | X |
 | Cadenas Sánchez, María Jesús | X |
 
+* Orden del día:
+** Presentación de los integrantes del grupo
+** Elección del coordinador del grupo
+** Selección de incrementos funcionales para la aplicación decide
+** Elaboración del Acta de Constitución
+
+* Acuerdos alcanzados
+** Se elige a David Morales Llucia como coordinador del grupo.
+** Se seleccionan los incrementos funcionales detallados en el apartado [Descripción del Sistema](https://github.com/EGC-Hueznar/decide/wiki/Visualizaci%C3%B3n#descripci%C3%B3n-del-sistema)
+** Se elabora la siguiente [Acta de Constitución](https://hdvirtual.us.es/discovirt/index.php/s/2jsWLHC9fXZpZLA#pdfviewer)
+
 ### ACTA 2 ###
-* Fecha
-* Lugar
+* Fecha: 17 de Diciembre de 2020
+* Lugar: Servidor de Discord oficial Decide Hueznar
 * Asistentes:
+
 | Miembros del equipo | Asistencia |
 | ------------- | ------------- |
 |  Morales Llucia, David | X |
