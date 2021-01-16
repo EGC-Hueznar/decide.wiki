@@ -145,6 +145,12 @@
   * Acuerdo 2021-02-02: Realizar reuniones periódicas hasta la entrega para seguimiento
 
 ## Resumen ejecutivo ##
+Se han realizado los siguientes incrementos de funcionalidades:
+
+- Importación de censo desde Excel: ya que la creación del censo de la votación se hacía uno a uno, se ha creado un sistema de importación de censos a través de Excel, de forma que se puedan incluir varios censos de forma simultanea que hayan sido antes escritos en un documento de cuadrícula como Excel. El formato admitido es "xlsx". De esta parte se ha encargado el compañero Francisco Gómez, quien ha desarrollado tanto la propia funcionalidad como pruebas unitarias para la misma.
+- Importación de censo mediante LDAP: para tener varias formas de importar el censo, también se ha implementado un sistema de importación de este mediante el protocolo LDAP. Una de las características de este sistema de importación es que es más seguro. Las pruebas y el desarrollo de la funcionalidad han sido llevadas a cabo por la compañera Andrea Meca y el compañero Ezequiel Pérez.
+- Mejora visual del sistema: Nuestras compañeras Lourdes Prieto y Manuela González se han encargado de dar un lavado de cara completo al sistema, utilizando para ello el framework de react.js. Las pruebas han sido también a cargo de ellas.
+- Exportación del censo en Excel: se ha desarrollado una nueva funcionalidad que permite realizar exportaciones de censos ya creados. Esto nos permite tener una información mas clara en un documento de Excel para poder consultar ahí la información de los censos existentes. Manuel Cañizares ha sido el compañero encargado de los desarrollos y las pruebas.
 
 ## Indicadores del proyecto ##
 | Miembros del equipo | Horas | Commits | LoC | Tests | Issues | Incremento |
