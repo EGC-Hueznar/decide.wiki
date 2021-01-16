@@ -208,13 +208,13 @@ Par la gestión de estas incidencias se hará uso de las issues de GitHub, como 
 
 * Las issues tendrán que estar asignadas al proyecto ‘Visualización’. 
 
-Podemos fijarnos por ejemplo en la siguiente issue, la #191, aunque la ‘VI-031: Gráficas de Votación Binaria’ según la nomenclatura específica de visualización, que cumple todas estas normas: 
+Podemos fijarnos por ejemplo en la siguiente issue, la [#191](https://github.com/EGC-Hueznar/decide/issues/191 ), que cumple todas estas normas: 
 
-https://github.com/EGC-Hueznar/decide/issues/191 
 
-Los commits relacionados con una incidencia expresarán dicha relación por medio del título del commit, el que comenzará con el código de la incidencia, como en el siguiente ejemplo referente a la incidencia usada de ejemplo anteriormente, la ‘VI-031’: 
 
-https://github.com/EGC-hueznar/decide/commit/04f229247f80627f5ee57a8b458452cc7bb5e04b 
+Los commits relacionados con una incidencia expresarán dicha relación por medio del título del commit, el que comenzará con el código de la incidencia, como en el siguiente ejemplo referente a la incidencia usada de [ejemplo](https://github.com/EGC-hueznar/decide/commit/04f229247f80627f5ee57a8b458452cc7bb5e04b ) anteriormente, la ‘VI-031’: 
+
+
 
 En el ya mencionado documento, Acta fundacional, queda recogido también que, si hubiera diferentes opiniones sobre un mismo punto entre los miembros del equipo, se trataría primero de dar una solución viable al problema mediante una reunión de las partes que no están de acuerdo. En caso de no llegar a un acuerdo mutuo, se realizaría una exposición del problema a todo el equipo y se trataría de, entre todos los integrantes, buscar una vía de solución factible al problema existente. Y, finalmente, en caso de no encontrar esa vía, se trasladaría este problema al coordinador y sería éste el que tendría la potestad para decantarse por la solución que considerase fuere la mejor manera de resolver el problema en cuestión.
 
