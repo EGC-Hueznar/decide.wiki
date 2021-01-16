@@ -185,7 +185,7 @@ Poniendo esta información en conocimiento del prof. Jose Antonio Galindo, acaba
 
 Finalmente, debido a la retirada de un miembro del equipo, a los camios de modelo realizados por el equipo encargado del subsistema de ‘votacion’ provocando, por consiguiente, los nuevos tipos de votaciones para los que habría que realizar nuevas gráficas y a las indicaciones recibidas en el seguimiento del proyecto, el M2, sospechamos que el posible impacto a la nota para estas dos personas se ha reducido al mínimo, si no a cero.
 
-*** Gestión incidencias externas ***
+### Gestión incidencias externas ###
 El protocolo establecido para la gestión de incidencias externas queda definido en el ya mencionado documento, Acta fundacional, en el que se indica el procedimiento para la suscripción de incidencias entre los equipos encargados de distintos subsistemas: cada equipo tendrá dentro de su proyecto en GitHub una columna llamada ‘Pendiente de aceptación’ en la que cualquier integrante del grupo (y por grupo se refiere al conjunto de personas formado por todos los equipos presentes en este proyecto) podrá suscribir incidencias que tendrán que ser tratadas por el equipo propietario de la columna donde se deposite la incidencia. 
 
 La incidencia debe quedar bien documentada y para ello será necesario incluir una descripción exhaustiva de la misma que debe responder, al menos, a las siguientes cuestiones: qué sucede, qué debería suceder, cómo se accede a dicho error, cuál es el entorno de desarrollo donde se da el error, cuál es el sistema operativo (o maquina virtual) en el que se ejecuta el proyecto para que dé ese error y, si fuera necesario, acompañar esta información de capturas de pantalla.
