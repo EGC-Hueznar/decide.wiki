@@ -96,19 +96,19 @@ Para la primera parte, el encargado, Daniel San José García, ha realizado una 
 
 Por otra parte, nuestros compañeros Manuel Pérez Carillo y José Rodríguez Adame, han sido los encargados de realizar la visualización de los resultados de las votaciones mediante gráficas tanto de diagramas de barras como diagramas de sectores circulares.
 
-Además, el compañero David Morales Llucia ha realizado el bot en Telegram el cual permite compartir en que estado se encuentra una votación, así como los resultados obtenidos. Todo esto se produce a través de un botón que se muestra cuando visualizamos los resultados y con la API de Telegram, además de compartir automáticamente un reporte cuando se comienza, se termina o se realiza el recuento de una votación. 
+Además, el compañero David Morales Llucia ha realizado el bot en Telegram el cual permite compartir en que estado se encuentra una votación, así como los resultados obtenidos. Todo esto se produce a través de un botón que se muestra cuando visualizamos los resultados y con la API de Telegram. Además se comparte automáticamente un reporte cuando se comienza, se termina o se realiza el recuento de una votación. 
 
 Por último, la compañera María Jesús Cadenas ha realizado un bot de Twitter, que, cuando la votación se encuentra finalizada, permite compartir automáticamente los resultados de las votaciones. Esto se hace a través, igualmente que para el bot de Telegram, de un botón en la vista de los resultados de la votación y gracias a la API de Tweepy.
 
 ## Indicadores del proyecto ##
 | Miembros del equipo | Horas Asignadas | Commits | LoC | Tests | Issues | Funcionalidad |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
-|  Morales Llucia, David | 50 | - | - | - | - | - | 
-| Pérez Carrillo, Manuel  | 50 | - | - | - | - | - | 
-| Rodríguez Adame, José  | 50 | - | - | - | - | - | 
+|  Morales Llucia, David | 50 | 20 | 389 | 11 | 21 | Creación de canal de Telegram donde mostrar los resultados. Gestión de la Integración con Travis y Heroku | 
+| Pérez Carrillo, Manuel  | 50 | 15 | 271 | 6 | 10 | Realización de gráficas | 
+| Rodríguez Adame, José  | 50 | 14 | 208 | 6 | 10 | Realización de gráficas | 
 | Macias Portillo, Jose Antonio  | 60 | - | - | - | - | - | 
-| San José García, Daniel | 70 | - | - | - | - | - | 
-| Cadenas Sánchez, María Jesús | 50 | - | - | - | - | - | 
+| San José García, Daniel | 70 | 21 | 616 | 11 | 8 | Acceso a las votaciones, página de inicio y estilo con Bootstrap | 
+| Cadenas Sánchez, María Jesús | 50 | 28 | 260 | 6 | 10 | Compartir resultados en distintas redes sociales | 
 
 Los indicadores mínimos que deben cumplirse según la normativa del proyecto según las horas asignadas son:
 | Horas Asignadas | Commits | LoC | Tests | Issues |
