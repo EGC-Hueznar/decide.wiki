@@ -96,7 +96,7 @@ Para la primera parte, el encargado, Daniel San José García, ha realizado una 
 
 Por otra parte, nuestros compañeros Manuel Pérez Carillo y José Rodríguez Adame, han sido los encargados de realizar la visualización de los resultados de las votaciones mediante gráficas tanto de diagramas de barras como diagramas de sectores circulares.
 
-Además, el compañero David Morales Llucia ha realizado el bot en Telegram el cual permite compartir en que estado se encuentra una votación, así como los resultados obtenidos. Todo esto se produce a través de un botón que se muestra cuando visualizamos los resultados y con la API de Telegram. 
+Además, el compañero David Morales Llucia ha realizado el bot en Telegram el cual permite compartir en que estado se encuentra una votación, así como los resultados obtenidos. Todo esto se produce a través de un botón que se muestra cuando visualizamos los resultados y con la API de Telegram, además de compartir automáticamente un reporte cuando se comienza, se termina o se realiza el recuento de una votación. 
 
 Por último, la compañera María Jesús Cadenas ha realizado un bot de Twitter, que, cuando la votación se encuentra finalizada, permite compartir automáticamente los resultados de las votaciones. Esto se hace a través, igualmente que para el bot de Telegram, de un botón en la vista de los resultados de la votación y gracias a la API de Tweepy.
 
