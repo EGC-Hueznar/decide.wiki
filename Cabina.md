@@ -71,12 +71,12 @@
 ## Indicadores del proyecto ##
 | Miembros del equipo | Horas | Commits | LoC | Tests | Issues | Incremento |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
-| [De los Santos Carrión, Pablo](https://github.com/pasanca7) | - | - | - | - | - | - | 
-| [Gamaza Díaz, José](https://github.com/josgamdia1) | - | - | - | - | - | - | 
-| [Martos Suero, Álvaro Ezequiel](https://github.com/alvez29) | - | - | - | - | - | - | 
-| [Pazos Sardella, Nicolás](https://github.com/nicpazsar) | - | - | - | - | - | - | 
-| [Rosa Rodríguez, Francisco Javier](https://github.com/frarosrod2) | - | - | - | - | - | - | 
-| [Santos Domínguez, Iván](https://github.com/ivasandom) | - | - | - | - | - | - | 
+| [De los Santos Carrión, Pablo](https://github.com/pasanca7) | - | 36 | 417 | - | - | - | 
+| [Gamaza Díaz, José](https://github.com/josgamdia1) | - | 24 | 1085 | - | - | - | 
+| [Martos Suero, Álvaro Ezequiel](https://github.com/alvez29) | 18 | 434 | - | - | - | - | 
+| [Pazos Sardella, Nicolás](https://github.com/nicpazsar) | - | 16 | 504 | - | - | - | 
+| [Rosa Rodríguez, Francisco Javier](https://github.com/frarosrod2) | - | 18 | 550 | - | - | - | 
+| [Santos Domínguez, Iván](https://github.com/ivasandom) | - | 27 | 328 | - | - | - | 
 | **TOTAL** | - | - | - | - | - | - |
 
 ## Integración con otros equipos ##
