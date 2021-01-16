@@ -262,7 +262,7 @@ Por otra parte, se ha implementado un bot de Discord capaz de votar mediante com
 
 ## Entorno de desarrollo ##
 
-Para el desarrollo del proyecto hemos utilizado Windows Linux Subsystem (WSL) en su versión 2, con la distribución Ubuntu. Hemos elegido esta opción ya que, a diferencia de las particiones, WSL permite formatear el contenido de la máquina con un solo click. Además, algunas aplicaciones no están disponibles en Ubuntu lo que nos obliga a cambiar de sistema operativo de manera frecuente. Existe otra opción alternativa a WSL que sería utilizar VirtualBox para correr una máquina virtual, pero a diferencia Windows Linux Subsystem, este requiere más memoria y CPU. Tenemos que tener en cuenta que muchos de los equipos que se disponen no tienen gran potencia de cálculo. Aún así, varios compañeros del grupo han decidido trabajar sobre Ubuntu, ya que tenían más facilidades para ello gracias a sus ordenadores.
+Para el desarrollo del proyecto hemos utilizado Windows Linux Subsystem (WSL) en su versión 2, con la distribución Ubuntu. Hemos elegido esta opción ya que, a diferencia de las particiones, WSL permite formatear el contenido de la máquina con un solo click. Además, algunas aplicaciones no están disponibles en Ubuntu lo que nos obliga a cambiar de sistema operativo de manera frecuente. Existe otra opción alternativa a WSL que sería utilizar VirtualBox para correr una máquina virtual, pero a diferencia Windows Linux Subsystem, este requiere más memoria y CPU. Tenemos que tener en cuenta que muchos de los equipos que se disponen no tienen gran potencia de cálculo. Aún así, varios compañeros del grupo han decidido trabajar sobre una distribución Ubuntu, ya que tenían más facilidades para ello gracias a sus propios ordenadores.
 
 Para la edición de código utilizamos el IDE open-source de Microsoft, Visual Studio Code. Al abrir la terminal de Windows Linux Subsystem, podemos abrir el proyecto con el comando <code>code .</code>. Para ello debemos tener instalado Visual Studio Code en Windows y que esté añadido al path para que nos lo detecte. Automáticamente se detectará que se encuentra en una imagen de WSL y se instalarán las extensiones necesarias para su correcto funcionamiento. Por otro lado, se han instalado otras extensiones para facilitar el desarrollo de código:
 
@@ -340,7 +340,8 @@ Por último, para ejecutar las pruebas hemos utilizado las siguientes librerías
 
 Para ejecutarlas basta con correr el comando <code>jest</code> en la carpeta decide-react
 
-
+Por otra parte, para ejecutar el bot de Discord es necesario lanzar <code>npm install</code> dentro del directorio <code>decide/booth/discord-bot/</code>. Luego lanzar <code>node index.js<code> para iniciar el proceso. Para que este comando nos funcione correctamente debemos tener una variable de entorno definida con la forma <code>BOT_TEST_TOKEN="valor_del_token"</code> para que el bot haga el login correctamente.
+Para ejecutar las pruebas debemos tener definida otra variable de entorno aparte de BOT_TEST_TOKEN de la forma <code>CORDE_TEST_TOKEN</code> para poder configurar de forma correcta el archivo corde.json.
 
 ## Gestión de incidencias ##
 
