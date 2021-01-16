@@ -214,7 +214,31 @@ Con el fin de normalizar el trabajo entre todos los equipos se han seguido las s
 - El identificador será el número que único para cada entregable.
 - Se empieza por una versión estándar v1.0, que se irá incrementando en su segundo dígito cada vez que se realicen versiones con pequeños cambios y el primer dígito en caso que el entregable tenga un cambio mas significativo.
 - La fecha será la fecha del cierre de versión.
+
 ## Ejercicio de propuesta de cambio ##
 En primer lugar, y después de una reunión entre los miembros del equipo, accederíamos al repositorio del proyecto en GitHub, donde se crearía una issue con el código y una breve descripción de la tarea, además de asignar esa tarea a uno o varios miembros del equipo.
+
+![image]()
+
+Si la tarea comienza a realizarse, debería moverse la tarjeta a la columna de “In progress”.
+A continuación, debe crearse la rama en GitHub sobre la que se trabajará y se completará la tarea. La rama deberá crearse a partir de la rama “ce/develop” en nuestro caso y seguirá el siguiente formato “feature/Dos primeras letras del módulo-Código de la tarea”.
+El comando para crear una rama nueva es: git branch (Nombre de la rama)
+El comando para desplazarse hasta la rama: git checkout (Nombre de la rama)
+
+![image]()
+
+Cuando estamos situado en la rama correspondiente a la tarea, se procede al desarrollo del código. Si la tarea puede visualizarse a través de alguna vista en el navegador debemos arrancar el servidor en la consola de comandos con el comando: “./manage.py runserver” y acceder a la url correspondiente en el navegador.
+
+![image]()
+
+Cuando se finaliza la tarea será necesario subir esos cambios al repositorio remoto.
+
+![image]()
+
+En el caso de que se utilice el IDE PyCharm, hacer un commit de los cambios será tan sencillo como seleccionar los archivos que queramos subir, en el caso de la imagen se encuentran marcados urls.py y views.py, y añadir un comentario siguiendo el estándar acordado, que en nuestro caso es “Código de la tarea: descripción breve de los cambios y la tarea”.
+
+![image]()
+
+El siguiente paso será realizar un push de los cambios haciendo click en el icono de la flecha verde del extremo derecho de la imagen.
 
 ## Conclusiones y trabajo futuro ##
