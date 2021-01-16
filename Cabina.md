@@ -66,6 +66,22 @@
 * Acuerdos tomados:
     * Acuerdo 2021-01-01: Acuerdo de la petición de un nuevo punto de la API de censo para recoger las votaciones de un usuario en concreto.
 
+### Acta 2021-02 ### 
+* Asistentes: Manuel (Censo), David(Visualización), Carlos(votación) y Pablo
+* Acuerdos tomados:
+    * Acuerdo 2021-02-01: Aceptación del nuevo método para la API de censo, para generar el filtro de votaciones para un usuario.
+
+### Acta 2021-03 ### 
+* Asistentes: José, Álvaro, Nicolás, Francisco Javier, Pablo e Iván
+* Acuerdos tomados:
+    * Acuerdo 2021-03-01: Realizar un modo nocturno para la interfaz de React.
+    * Acuerdo 2021-03-02: Implentar un sistema de inicio de sesión y votación mediante un bot en Discord.
+
+### Acta 2021-04 ### 
+* Asistentes: Manuel (Censo), David(Visualización), Carlos(votación) y Pablo
+* Acuerdos tomados:
+    * Acuerdo 2021-02-01: Aceptación del nuevo método para la API de censo, para generar el filtro de votaciones para un usuario.
+
 ## Resumen ejecutivo ##
 
 ## Indicadores del proyecto ##
