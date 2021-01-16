@@ -144,26 +144,26 @@ La funcionalidad del canal de Telegram, se trata de crear un bot que de forma au
 
 ![Imagen 1](https://hdvirtual.us.es/discovirt/index.php/s/TQjqLjCLQ9mgrzL/preview)
 
-https://hdvirtual.us.es/discovirt/index.php/s/EDygABGfkRTwjqM
+![Imagen 2](https://hdvirtual.us.es/discovirt/index.php/s/EDygABGfkRTwjqM)
 
-https://hdvirtual.us.es/discovirt/index.php/s/HXbER74gaT3F6SM
+![Imagen 3](https://hdvirtual.us.es/discovirt/index.php/s/HXbER74gaT3F6SM)
 
 El segundo incremento trataba de elaborar una página de inicio para el módulo de visualización en la que se mostrase un resumen de todos los tipos de votaciones indicando cuántas votaciones hay en curso, terminadas, y por comenzar. Además, también se debían desarrollar vistas para cada tipo de forma que al acceder desde la página de inicio se pudiera elegir entre cuál de las votaciones del tipo que se ha seleccionado se desea consultar, y al entrar en dicha votación, poder ver los resultados de la misma, o el estado, si no ha sido finalizada. Todo esto se debía elaborar usando la biblioteca de CSS Bootstrap.
 
-https://hdvirtual.us.es/discovirt/index.php/s/nmGpq2QQ6ACXwmH
+![Imagen 4](https://hdvirtual.us.es/discovirt/index.php/s/nmGpq2QQ6ACXwmH)
 
-https://hdvirtual.us.es/discovirt/index.php/s/yLfAFGsXbsDcEBB
+![Imagen 5](https://hdvirtual.us.es/discovirt/index.php/s/yLfAFGsXbsDcEBB)
 
-https://hdvirtual.us.es/discovirt/index.php/s/SaPkt4ipqGsndpp
+![Imagen 5](https://hdvirtual.us.es/discovirt/index.php/s/SaPkt4ipqGsndpp)
 
 El tercer incremento tenía como finalidad compartir los resultados y el estado de las votaciones en distintas redes sociales, como Twitter, Slack, etc. Finalmente, se llevó a cabo el desarrollo de un bot de Twitter que llevaba a cabo esta tarea. Para ello, se usó la herramienta Tweepy, la cual fue añadida al archivo requirements.txt ya que requiere de una instalación previa para que pueda funcionar. El resultado de esta funcionalidad es similar a la del bot de Telegram, a diferencia de la plataforma donde se comparten los datos descritos anteriormente. Para compartir los resultados (tanto de Twitter como de Telegram), se implementaron botones en la página donde se muestran los resultados de las votaciones que al ser pulsados generan el informe con los datos que se describen en esa pantalla y los muestra en la plataforma correspondiente. Estos botones se pueden ver en la imagen 6.
 El último incremento que se ha llevado a cabo ha sido el del pintado y realización de gráficas, que se ha llevado a cabo por dos componentes del equipo como se ha mencionado ya. Para esta función, se intentó al principio usar Charts.js, que es una biblioteca para el desarrollo dinámico de gráficas en JavaScript, pero tras varios problemas en el desarrollo con esta biblioteca se acabó usando Highcharts (www.highcharts.com), que es una biblioteca similar, pero más fácil de usar y que ofrecía un resultado más completo a nuestro juicio. Esta herramienta también hacía uso del lenguaje JavaScript. Se implementaron dos tipos de gráficas, de barras y de sectores, para todos los tipos de votación, dividiendo también su desarrollo entre el número de votos de cada votación y sus puntuaciones. Además, la herramienta Highcharts, permite que las gráficas que se muestran puedan ser impresas en una gran variedad de formatos como CSV, PNG, incluso en PDF, de forma que se pudo cubrir un poco la funcionalidad de descargar los resultados en PDF al fin y al cabo.
 
-https://hdvirtual.us.es/discovirt/index.php/s/g8c646SoCrHb7y8
+![Imagen 6](https://hdvirtual.us.es/discovirt/index.php/s/g8c646SoCrHb7y8)
 
-https://hdvirtual.us.es/discovirt/index.php/s/TyojHCT5rCTZT5W
+![Imagen 7](https://hdvirtual.us.es/discovirt/index.php/s/TyojHCT5rCTZT5W)
 
-https://hdvirtual.us.es/discovirt/index.php/s/9Q2wgMsjNPxsoaD
+![Imagen 8](https://hdvirtual.us.es/discovirt/index.php/s/9Q2wgMsjNPxsoaD)
 
 Como se ha podido ver a lo lagro de este apartado, la tarea de desarrollo llevada a cabo por el equipo de Visualización ha estado muy dividida entre aspectos visuales e internos del proyecto. Con esto, se quiere decir que no sólo se han modificado o implementado funciones que únicamente se dedican a mostrar datos que ya están hechos, sino que en todos los incrementos que se han llevado a cabo ha sido necesario desarrollar funciones en el controlador del módulo de visualización de Decide que recoja los datos del modelo de Votación para luego mostrarlos en las vistas que se han desarrollado.
 Un último aspecto a destacar es que se ha llevado a cabo la integración del proyecto de Decide con Travis y Heroku, teniendo por lo tanto una herramienta de integración continua que se comunica con la herramienta de despliegue para ir desplegando cada vez que se actualizaban la rama master o develop de nuestro grupo de trabajo.
