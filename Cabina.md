@@ -77,7 +77,7 @@
 | [Pazos Sardella, Nicolás](https://github.com/nicpazsar) | - | 16 | 504 | - | 16 | - | 
 | [Rosa Rodríguez, Francisco Javier](https://github.com/frarosrod2) | - | 18 | 550 | 9 | 15 | - | 
 | [Santos Domínguez, Iván](https://github.com/ivasandom) | - | 27 | 328 | 11 | 8 | - | 
-| **TOTAL** | - | - | - | - | - | - |
+| **TOTAL** | - | 139 | 3318 | - | 78 | - |
 
 Para recopilar los commits y líneas de código de cada miembro del grupo se ha utilizado el comando git fame excluyendo los cambios en el 'package-lock.json'. El comando es el siguiente: **git fame --excl=package-lock.json\|sjcl.js**.
 
