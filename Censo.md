@@ -193,7 +193,7 @@ Por otra parte, en uno de nuestros incrementos, decidimos mejorar el front-end d
 
 ## Gestión de liberaciones, despliegue y entregas ##
 
-## Liberaciones ##
+### Liberaciones ###
 Estamos desarrollando un software de tipo software libre, debido a que el código fuente esta liberado al publico y por lo tanto los usuarios pueden consultarlo para estudiar como funciona el programa, 
 y la complejidad de su código y sus algoritmos. Gracias a esto, fuentes externas podrían modificar el código para adaptarlo a sus necesidades o bien incluso, realizar pull request para mejorar el código existente o bien, incluir nuevas funcionalidades. Esto es gracias también a que el proyecto es público en git hub, y por tanto cualquiera podría traerse el código a su maquina para poder editarlo o simplemente estudiarlo. Para realizar la liberación del software primero los equipos de forma individual probaron todas las funcionalidades e incrementos desarrollados y luego las mergearon en una rama develop de cada equipo, una vez hecho esto, todos los incrementos de cada equipo se integraron en una rama principal del proyecto, una vez realizado todo esto, se realizó la propia liberación con el código final del software.
 
