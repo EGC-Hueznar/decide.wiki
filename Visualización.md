@@ -148,6 +148,55 @@ Los pasos para instalar este entorno de desarrollo con un pendrive con Ubuntu se
 *	El PC actuará como si tuviese Ubuntu nativo.
 
 ## Gestión de incidencias ##
+### Gestión de incidencias internas ###
+Para la gestión de incidencias internas hemos seguido una estrategia parecida a la definida en al acta fundacional para la gestión de incidencias externas, ya que el proceso descrito es sólido y útil también para el manejo de las incidencias internas. 
+
+Como se explica en el acta fundacional, existe una columna llamada ‘Pendiente de aceptación’ en el proyecto en GitHub para la gestión de incidencias externas. Pues para la gestión de incidencias internas la columna que usaremos es la columna llamada ‘to do’ en la que se registrarán las incidencias (issues) correspondientes a la actividad interna del equipo y, dependiendo de su estado, se irán moviendo a las columnas ‘in progress’ cuando comience el proceso de realización de las acciones que atañen a esa issue y ‘done’ cuando estén terminadas, listas para revisarse y, si todo va bien, cerrarse.
+
+Par la gestión de estas incidencias se hará uso de las issues de GitHub, como ya hemos indicado, y tendrán que seguir unas normas concretas:
+
+* Seguirán la nomenclatura definida en el ya mencionado documento, Acta Fundacional, que indica que todas las issues del equipo encargado del subsistema de visualización tendrán la siguiente estructura: ‘VI-XXX’ donde ‘XXX’ es el número de la issue, seguido de un título descriptivo y escueto.
+
+* Estas issues estarán asignadas a las personas encargadas de resolver lo planteado en la misma y deberán ser cerradas por otra persona, no asignada a la issue, tras la revisión del trabajo del compañero/s. 
+
+*Las issues tendrán las etiquetas correspondientes, siendo ‘enhancement’ para issues relacionados con la realización del incremento funcional, ‘documentation’ para issues relacionadas con la realización de documentación, ‘bug’ si la issue corresponde al arreglo de un bug detectado, ‘duplicate’ si se encuentra que es una issue duplicada, ‘good first issue’ para issues relacionadas a la primera participación de un nuevo integrante, ‘help wanted’ para issues relacionadas con la realización de alguna labor que requiere ayuda externa, ‘invalid’ para issues relacionadas con aspectos que parece que no están bien y requieren especial atención para decidir si se requiere alguna acción especial, ‘question’ para issues relacionadas con labores sobre las que no se tiene suficiente información y ésta es necesaria para seguir trabajando y ‘wontfix’ para issues relacionadas con acciones que no se llevarán a cabo por la imposibilidad de arreglar la situación descrita en ella.
+
+*Las issues tendrán que estar asignadas al proyecto ‘Visualización’. 
+
+Podemos fijarnos por ejemplo en la siguiente issue, la #191, aunque la ‘VI-031: Gráficas de Votación Binaria’ según la nomenclatura específica de visualización, que cumple todas estas normas: 
+
+https://github.com/EGC-Hueznar/decide/issues/191 
+
+Los commits relacionados con una incidencia expresarán dicha relación por medio del título del commit, el que comenzará con el código de la incidencia, como en el siguiente ejemplo referente a la incidencia usada de ejemplo anteriormente, la ‘VI-031’: 
+
+https://github.com/EGC-hueznar/decide/commit/04f229247f80627f5ee57a8b458452cc7bb5e04b 
+
+En el ya mencionado documento, Acta fundacional, queda recogido también que, si hubiera diferentes opiniones sobre un mismo punto entre los miembros del equipo, se trataría primero de dar una solución viable al problema mediante una reunión de las partes que no están de acuerdo. En caso de no llegar a un acuerdo mutuo, se realizaría una exposición del problema a todo el equipo y se trataría de, entre todos los integrantes, buscar una vía de solución factible al problema existente. Y, finalmente, en caso de no encontrar esa vía, se trasladaría este problema al coordinador y sería éste el que tendría la potestad para decantarse por la solución que considerase fuere la mejor manera de resolver el problema en cuestión.
+
+Aunque sí que es verdad que se ha llegado a una situación que cabe dentro de la descripción de esta problemática, también es verdad que no han sido necesarias la mayoría de las acciones descritas para llegar a una solución dado que en el primer planteamiento de resolución del conflicto, éste ya quedó zanjado. 
+
+Nos referimos concretamente a la problemática encontrada después del paso por la evaluación y valoración de los incrementos funcionales por parte del profesor encargado de nuestro proyecto, el prof. Jose Antonio Galindo, en el M1, en la que nos comunicó que el incremento funcional de adición de gráficas para las representaciones de las votaciones podría resultar en poco trabajo para las 2 personas asignadas al mismo. Debido a esta recomendación, la primera idea que se planteó fue que una de las personas asignadas a esta funcionalidad debería abandonar este incremento y buscar otra funcionalidad nueva, aunque también quedó en el aire la posibilidad explorar otras vías. 
+
+En el proceso de exploración de otras vías, nos encontramos consultando al prof. Jose Antonio Galindo por la profundidad de esta recomendación. La respuesta recibida nos indicó que esta recomendación era de cara a que ambas partes pudieran optar a la máxima nota posible, aunque no era vinculante con la obligatoriedad de buscar una funcionalidad nueva. 
+
+Dado que ambas personas fueron parte del comité de organización de Innosoft Days y lo que esto supone en la parte de la evaluación de la asignatura correspondiente a las Jornadas y, por ende, a la evaluación de la parte correspondiente al proyecto, su participación en el trabajo no tendría que ser la misma que la de una persona que no hubiera participado en la organización de las Jornadas InnoSoft Days. 
+
+Poniendo esta información en conocimiento del prof. Jose Antonio Galindo, acabamos por llegar a la conclusión que el posible impacto a la nota de ambas personas era asumible y se decidió seguir con esta funcionalidad asignada a dos personas ya que ambos aceptaron las posibles consecuencias de esta decisión.
+
+Finalmente, debido a la retirada de un miembro del equipo, a los camios de modelo realizados por el equipo encargado del subsistema de ‘votacion’ provocando, por consiguiente, los nuevos tipos de votaciones para los que habría que realizar nuevas gráficas y a las indicaciones recibidas en el seguimiento del proyecto, el M2, sospechamos que el posible impacto a la nota para estas dos personas se ha reducido al mínimo, si no a cero.
+
+*** Gestión incidencias externas ***
+El protocolo establecido para la gestión de incidencias externas queda definido en el ya mencionado documento, Acta fundacional, en el que se indica el procedimiento para la suscripción de incidencias entre los equipos encargados de distintos subsistemas: cada equipo tendrá dentro de su proyecto en GitHub una columna llamada ‘Pendiente de aceptación’ en la que cualquier integrante del grupo (y por grupo se refiere al conjunto de personas formado por todos los equipos presentes en este proyecto) podrá suscribir incidencias que tendrán que ser tratadas por el equipo propietario de la columna donde se deposite la incidencia. 
+
+La incidencia debe quedar bien documentada y para ello será necesario incluir una descripción exhaustiva de la misma que debe responder, al menos, a las siguientes cuestiones: qué sucede, qué debería suceder, cómo se accede a dicho error, cuál es el entorno de desarrollo donde se da el error, cuál es el sistema operativo (o maquina virtual) en el que se ejecuta el proyecto para que dé ese error y, si fuera necesario, acompañar esta información de capturas de pantalla.
+
+Para incidencias creadas por un miembro de nuestro equipo a otros equipos, el procedimiento definido se limita a lo ya descrito, además de un seguimiento de la resolución de la incidencia, prestar ayuda si fuera necesario, y revisar la solución a la incidencia para comprobar la calidad de la solución dada, cerrando la incidencia si cumple con la calidad esperada. 
+
+Afortunadamente aún no se han dado casos en los que este protocolo se haya activado y, por tanto, no se pueden ofrecer ejemplos.
+
+Para incidencias a nuestro equipo creadas por miembros de otros equipos, el procedimiento definido se limita a lo ya descrito, además de proceder a una evaluación de la incidencia depositada en nuestra columna de ‘Pendiente de aceptación’ donde se valorará si es rechazada o aceptada. En caso de ser aceptada, la incidencia tendrá que ser asignada a un miembro, o miembros, de nuestro equipo que será el encargado de buscar la solución y se moverá a la columna ‘to do’, a partir de la cual seguirá el mismo procedimiento que una incidencia interna en cuanto a encontrar una solución se refiere. Para esta asignación se seguirá una estrategia que tenga en cuenta la proximidad del cambio a la funcionalidad concreta de cada uno, para así, si la incidencia detectada estuviera, por ejemplo, estrechamente relacionada con un incremento funcional, será el encargado, o encargados, de ese incremento el que desempeñe la labor de buscar una solución a la incidencia. En el caso que no estuviera relacionada con ningún incremento funcional en concreto, se abrirá la posibilidad de presentar voluntariedad de ser el encargado de buscar la solución. En caso de que nadie se presentara voluntario, será el coordinador quien decida quien o quiénes serán los encargados de buscar la solución a la incidencia.
+
+Afortunadamente aún no se han dado casos en los que este protocolo se haya activado y, por tanto, no se pueden ofrecer ejemplos.
 
 ## Gestión del código fuente ##
 
