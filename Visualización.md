@@ -35,13 +35,14 @@
 * [San José García, Daniel](https://github.com/dansangar2)
 
 ## Resumen de total de reuniones empleadas en el equipo ##
-* Total de reuniones: TR
-* Total de reuniones presenciales: TRP
-* Total de reuniones virtuales: TRV
-* Total de tiempo empleado en reuniones presenciales: TTRP
-* Total de tiempo empleado en reuniones virtuales: TTRP
+* Total de reuniones: TR (2)
+* Total de reuniones presenciales: TRP (0)
+* Total de reuniones virtuales: TRV (2)
+* Total de tiempo empleado en reuniones presenciales: TTRP (0)
+* Total de tiempo empleado en reuniones virtuales: TTRP (2)
 
 ## Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes ##
+### ACTA 1 ###
 
 ## Resumen ejecutivo ##
 
