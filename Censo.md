@@ -205,7 +205,7 @@ Existen dos tipos de despliegues de la aplicación. El despliegue en local para 
 
 - En el despliegue en la nube se ha usado Heroku, una herramienta gratuita cuando se trata de aplicaciones livianas que no tienen que recibir muchas peticiones. Para que la aplicación se pueda desplegar en Heroku se ha debido de configurar para el propio despliegue. Se han tenido que modificar los archivos "settings.py" y"requirements.py" y crear dos nuevos para que se pueda permitir el despliegue en heroku, "Procfile" y "runtime.txt"
 
-## Entregas ## 
+### Entregas ### 
 La entrega final del proyecto se hará una vez que todos los sub-proyectos hayan realizado sus desarrollos con las pruebas incluidas y se hayan integrados todos. Antes de la entrega final, cada equipo tenía un sistema de entregas propio para definir los tiempos en los que tenían que estar listas las diferentes tareas de cada equipo. En Censo, se acuerdan las tareas que deben de estar listas por cada semana, poniendo fechas límite a la realización de estas. 
 
 ### Política de nombrado e identificación de los entregables ###
