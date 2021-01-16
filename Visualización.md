@@ -57,11 +57,10 @@
 | Cadenas Sánchez, María Jesús | X |
 
 * Orden del día:
-
-** Presentación de los integrantes del grupo
-** Elección del coordinador del grupo
-** Selección de incrementos funcionales para la aplicación decide
-** Elaboración del Acta de Constitución
+1. Presentación de los integrantes del grupo.
+2. Elección del coordinador del grupo.
+3. Selección de incrementos funcionales para la aplicación Decide.
+4. Elaboración del Acta de Constitución.
 
 * Acuerdos alcanzados
 ** Se elige a David Morales Llucia como coordinador del grupo.
