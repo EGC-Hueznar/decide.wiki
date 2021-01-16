@@ -63,9 +63,9 @@
 4. Elaboración del Acta de Constitución.
 
 * Acuerdos alcanzados
-** Se elige a David Morales Llucia como coordinador del grupo.
-** Se seleccionan los incrementos funcionales detallados en el apartado [Descripción del Sistema](https://github.com/EGC-Hueznar/decide/wiki/Visualizaci%C3%B3n#descripci%C3%B3n-del-sistema)
-** Se elabora la siguiente [Acta de Constitución](https://hdvirtual.us.es/discovirt/index.php/s/2jsWLHC9fXZpZLA#pdfviewer)
+1. Se elige a David Morales Llucia como coordinador del grupo.
+2. Se seleccionan los incrementos funcionales detallados en el apartado [Descripción del Sistema](https://github.com/EGC-Hueznar/decide/wiki/Visualizaci%C3%B3n#descripci%C3%B3n-del-sistema)
+3. Se elabora la siguiente [Acta de Constitución](https://hdvirtual.us.es/discovirt/index.php/s/2jsWLHC9fXZpZLA#pdfviewer)
 
 ### ACTA 2 ###
 * Fecha: 17 de Diciembre de 2020
