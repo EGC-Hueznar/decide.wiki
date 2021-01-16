@@ -147,6 +147,24 @@ Los pasos para instalar este entorno de desarrollo con un pendrive con Ubuntu se
 
 ## Gestión del código fuente ##
 
+La gestión del código fuente se ha realizado mediante la plataforma de control de versiones Git, y para el desarrollo se ha empleado la metodología GitFlow con una pequeña adaptación a nuestro caso, ya que el equipo Decide-Huéznar es un grupo formado por 4 grupos que trabajan en módulos distintos del proyecto Decide, y requiere una organización un poco más compleja para poder seguir esta metodología tanto en cada subgrupo en concreto, como para el grupo general.
+
+La jerarquía de ramas que se ha seguido para el grupo general ha sido la siguiente:
+
+La rama master creada por defecto será la que contenga la versión final del proyecto, con los cuatro módulos integrados (Cabina, Censo, Votación y Visualización). Por debajo de esta rama habrá cuatro ramas secundarias para cada módulo nombradas con el nombre del mismo, siendo éstas las que hagan el papel de ramas master dedicadas a cada uno de los equipos. En estas "subramas master" se integrará la versión final de cada uno de ellos, una vez que se compruebe que no hay errores en la integración y que todo funciona correctamente. 
+
+Esta prueba de integración de cada grupo se realizará en las ramas develop que se crearán a partir de cada subrama master, las cuales serán nombradas con la nomenclatura XX/develop, siendo XX las dos primeras letras del módulo correspondiente. Por ejemplo, la rama develop del módulo de visualización sería vi/develop.
+
+Por debajo de estas ramas develop se encontrarán las ramas feature, que serán dedicadas a cada incremento desarrollado por los miembros de cada equipo. Estas ramas llevarán el nombre con una nomenclatura similar a la de las ramas develop, siendo en este caso XX/feat-YY, donde XX vuelve a ser las dos primeras letras del módulo al que pertenece la rama e YY será el nombre de la feature correspondiente. Por ejemplo, la rama dedicada al incremento de la realización de gráficas tendrá como nombre vi/feat-graficas. Aquí es donde cada miembro realizará los commits necesarios para implementar su parte del trabajo siempre que sean cambios significativos, aunque la funcionalidad no esté acabada. Una vez terminada, se fusionará dicha rama con la rama develop correspondiente a su módulo. Para ello, se realiza un merge de la rama develop a la rama feature correspondiente, y una vez solventados los conflictos si los hubiere, otro merge hacia develop. De esta forma se evitan los problemas directos en la rama develop, quedando aislados en la rama feature y permitiendo que los demás componentes del equipo puedan fusionar sus ramas con develop sin ningún problema. El esquema descrito podría representarse de esta forma:
+
+![](https://hdvirtual.us.es/discovirt/index.php/s/m8AejX3LFKHdySi)
+
+Para los commits de cada rama, se ha establecido una política que, como se ha mencionado anteriormente, limitará esta acción a sólo cuando haya cambios en la funcionalidad que sean relevantes. Sin embargo, si se realiza un cambio pequeño en una funcionalidad que ya ha sido subida a la rama, se puede volver hacer un commit siempre y cuando se preceda el nombre del commit con el prefijo "Fix". Un ejemplo de este tipo de commits es https://github.com/EGC-Hueznar/decide/commit/9f48dba1d1fed9c297ce4c331ec56ffc66c8d57f. De forma general (tanto como para un commit normal como para un Fix), el nombre del commit empezará siempre con el identificador de la issue a la que pertenece, siendo éste XX-YYY, donde XX vuelve a ser las dos primeras letras del módulo correspondiente, e YYY es en este caso el número de la issue del módulo. Esto se puede ver, por ejemplo, en el commit https://github.com/EGC-Hueznar/decide/commit/a52e62ee17fcbb15407af2107d8a0f57b7d5e4b7
+
+De esta forma, ha habido aspectos de la metodología GitFlow que no han sido necesarios implementar. Por ejemplo, las ramas hotfix no han sido necesarias ya que hemos usado los commits con el prefijo Fix. Esta decisión se llevó a cabo para agilizar el proceso y no tener que crear una rama nueva cada vez que quiera hacerse un cambio pequeño en el código, siendo más fácil modificarlo en la misma rama que se subió y subirlo indicando que ese commit actúa como un hotfix.
+
+También se ha hecho uso de las ramas release, aunque sólo ha sido usada una vez para la versión final del proyecto, una vez integrados todos los módulos del equipo Decide-Hueznar, una vez probada la intergración y solventados los problemas en la rama master general del proyecto.
+
 ## Gestión de la construcción e integración continua ##
 
 ## Gestión de liberaciones, despliegue y entregas ##
