@@ -89,7 +89,7 @@ Para recopilar los commits y líneas de código de cada miembro del grupo se ha 
 
 * **[decide-full-hueznar-visualización](https://github.com/orgs/EGC-Hueznar/teams/visualizacion)**: Al integrar los sistemas cabina, visualización y votaciones surgió el error de que las votaciones que se hacían no aparecían en visualización y este grupo nos pidió lidiar con dicho problema. Nos dimos cuenta de que este se daba en el apartado de encriptación y al realizar los cambios pertinentes le tuvimos que hacer una petición al equipo de votaciones para que realizasen los cambios que les incumbía.
 
-Se han ido integrando los equipos uno a uno y cada vez que se añadía uno nuevo se han resuelto los conflictos con los anteriores. Este proceso de integración se ha hecho en la rama **releaseM3**.
+Al terminar el trabajo cada equipo se han ido integrando estos uno a uno y cada vez que se añadía uno nuevo se han resuelto los conflictos con los anteriores. Este proceso de integración se ha hecho en la rama **releaseM3**.
 
 ## Descripción del sistema ##
 
