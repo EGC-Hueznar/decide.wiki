@@ -85,6 +85,10 @@ Para recopilar los commits y líneas de código de cada miembro del grupo se ha 
 
 * **[decide-full-hueznar-censo](https://github.com/orgs/EGC-Hueznar/teams/censo)** : petición de un nuevo punto de la API tal y como se refleja en el Acuerdo 2021-01-01 del Acta 2021-01 realizada telematicamente. El motivo de este cambio es para mejorar la accesibilidad de la pagina. Queríamos una respuesta de la API donde dado el id de un votante nos devuelva las id de las votaciones donde participa en el censo. Con estos datos filtramos las votaciones para mostrar solo las activas en el momento en el que se vote.
 
+* **[decide-full-hueznar-votaciones](https://github.com/orgs/EGC-Hueznar/teams/votaciones)**: petición de  un cambio para que en la encriptación devolviese la clave pública como una cadena en vez de como un entero.
+
+* **[decide-full-hueznar-visualización](https://github.com/orgs/EGC-Hueznar/teams/visualizacion)**: Al integrar los sistemas cabina, visualización y votaciones surgió el error de que las votaciones que se hacían no aparecían en visualización y este grupo nos pidió lidiar con dicho problema. Nos dimos cuenta de que este se daba en el apartado de encriptación y al realizar los cambios pertinentes le tuvimos que hacer una petición al equipo de votaciones para que realizasen los cambios que les incumbía.
+
 Se han ido integrando los equipos uno a uno y cada vez que se añadía uno nuevo se han resuelto los conflictos con los anteriores. Este proceso de integración se ha hecho en la rama **releaseM3**.
 
 ## Descripción del sistema ##
