@@ -43,6 +43,31 @@
 
 ## Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes ##
 ### ACTA 1 ###
+* Fecha
+* Lugar
+* Asistentes:
+
+| Miembros del equipo | Asistencia |
+| ------------- | ------------- |
+|  Morales Llucia, David | X |
+| Pérez Carrillo, Manuel  | X |
+| Rodríguez Adame, José  | X |
+| Macias Portillo, Jose Antonio  | X |
+| San José García, Daniel | X |
+| Cadenas Sánchez, María Jesús | X |
+
+### ACTA 2 ###
+* Fecha
+* Lugar
+* Asistentes:
+| Miembros del equipo | Asistencia |
+| ------------- | ------------- |
+|  Morales Llucia, David | X |
+| Pérez Carrillo, Manuel  | X |
+| Rodríguez Adame, José  | X |
+| Macias Portillo, Jose Antonio  | X |
+| San José García, Daniel | X |
+| Cadenas Sánchez, María Jesús | X |
 
 ## Resumen ejecutivo ##
 
