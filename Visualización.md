@@ -75,6 +75,49 @@ Los indicadores mínimos que deben cumplirse según la normativa del proyecto se
 ## Integración con otros equipos ##
 
 ## Descripción del sistema ##
+Nuestro equipo se ha encargado de implementar todas las funcionalidades del módulo de visualización del equipo de desarrollo Decide-Huéznar. Nuestra tarea ha consistido en obtener todos los datos del post-procesado de los tipos de votaciones que se han implementado en el módulo de Votaciones, aparte del que está implementado ya por defecto en el proyecto, y hacer que se muestren de diferentes formas, las cuales vamos a describir con más detalle a continuación. Un detalle para añadir es que en Decide-Huéznar no hay ningún equipo encargado del módulo de post-procesado, de forma que ha sido el equipo dedicado al módulo de Votaciones el que se ha ocupado de esta parte, salvo en un tipo de votación en concreto en el que nos hemos ocupado nosotros. Esto se verá también en los próximos párrafos de este apartado.
+Nuestro comienzo en el desarrollo general resultó ser lento, además de que empezamos relativamente tarde a trabajar debido a que la mayoría del equipo se dedicó a la organización de las Jornadas InnoSoft 2020 y carecía de tiempo para emplearlo en el proyecto. La causa de que el comienzo fuese lento fue sobre todo la inexperiencia de la mayor parte del equipo en Python y, sobre todo, en el framework de Django. Esto fue especialmente costoso ya que, aunque Django es una herramienta cuyos conceptos son en su mayoría asequibles, en lo que a comprensión se refiere, para gente con poca experiencia tanto en el lenguaje como en la propia herramienta, el proyecto de Decide tiene un nivel de desarrollo que se puede considerar avanzado para aquel que trabaja por primera vez con estos recursos. Sin embargo, tras dedicarle unos días únicamente a la comprensión del código, los miembros que tenían más dificultades pudieron salir adelante y llevar a cabo su desarrollo correctamente.
+Vamos a enumerar ahora los distintos incrementos de los que nos hemos ocupado y el miembro del equipo de Decide-Huéznar-Visualización que se ha encargado de dicha funcionalidad:
+
+| Miembro | Incremento |
+| ------- | ---------- |
+| David Morales Llucia | Creación de canal de Telegram donde mostrar los resultados. Gestión de la Integración con Travis y Heroku |
+| Daniel San José García | Acceso a las votaciones, página de inicio y estilo con Bootstrap |
+| María Jesús Cadenas Sánchez | Compartir resultados en distintas redes sociales |
+| José Antonio Macías Portillo | Descarga de resultados en PDF |
+| José Rodríguez Adame | Realización de gráficas |
+| Manuel Pérez Carrillo | Realización de gráficas |
+
+Hay que destacar que, antes del comienzo del desarrollo, el componente encargado de la descarga de resultados en PDF tuvo que abandonar el equipo debido a problemas personales, de forma que esta funcionalidad no pudo ser implementada.
+Como se puede observar, a diferencia del resto del equipo, dos de los componentes se han dedicado al desarrollo de la misma funcionalidad. Esto se debe a que, en el momento del estudio y asignación de los incrementos para el proyecto, consideramos que la funcionalidad que trata del pintado y realización de gráficas era lo suficientemente grande como para que se dedicasen a ella dos personas.
+De esta forma, todos los cambios de una funcionalidad eran única y exclusivamente responsabilidad de una persona (o dos, hemos visto en el párrafo anterior), de forma que había un mayor control sobre todas las partes de nuestro módulo y ayudaba a que el desarrollo se hiciese de forma más rápida y efectiva.
+La funcionalidad del canal de Telegram, se trata de crear un bot que de forma automática obtenga los datos de una votación y los muestre en un mensaje en dicha plataforma en un canal creado para ello. Estos datos pueden ser su estado (por ejemplo, que diga que la votación no ha comenzado, o que está en curso), una alerta que indique que se ha abierto una nueva votación, o directamente los resultados de la votación una vez finalizados. Para el desarrollo de esta funcionalidad se ha usado la herramienta “Telegram-send”, habiéndose añadido al fichero “requirements.txt” ya que es una herramienta que se debe instalar para que su funcionamiento sea posible. Las imágenes de a continuación son ejemplos de algunos casos:
+
+https://hdvirtual.us.es/discovirt/index.php/s/TQjqLjCLQ9mgrzL
+
+https://hdvirtual.us.es/discovirt/index.php/s/EDygABGfkRTwjqM
+
+https://hdvirtual.us.es/discovirt/index.php/s/HXbER74gaT3F6SM
+
+El segundo incremento trataba de elaborar una página de inicio para el módulo de visualización en la que se mostrase un resumen de todos los tipos de votaciones indicando cuántas votaciones hay en curso, terminadas, y por comenzar. Además, también se debían desarrollar vistas para cada tipo de forma que al acceder desde la página de inicio se pudiera elegir entre cuál de las votaciones del tipo que se ha seleccionado se desea consultar, y al entrar en dicha votación, poder ver los resultados de la misma, o el estado, si no ha sido finalizada. Todo esto se debía elaborar usando la biblioteca de CSS Bootstrap.
+
+https://hdvirtual.us.es/discovirt/index.php/s/nmGpq2QQ6ACXwmH
+
+https://hdvirtual.us.es/discovirt/index.php/s/yLfAFGsXbsDcEBB
+
+https://hdvirtual.us.es/discovirt/index.php/s/SaPkt4ipqGsndpp
+
+El tercer incremento tenía como finalidad compartir los resultados y el estado de las votaciones en distintas redes sociales, como Twitter, Slack, etc. Finalmente, se llevó a cabo el desarrollo de un bot de Twitter que llevaba a cabo esta tarea. Para ello, se usó la herramienta Tweepy, la cual fue añadida al archivo requirements.txt ya que requiere de una instalación previa para que pueda funcionar. El resultado de esta funcionalidad es similar a la del bot de Telegram, a diferencia de la plataforma donde se comparten los datos descritos anteriormente. Para compartir los resultados (tanto de Twitter como de Telegram), se implementaron botones en la página donde se muestran los resultados de las votaciones que al ser pulsados generan el informe con los datos que se describen en esa pantalla y los muestra en la plataforma correspondiente. Estos botones se pueden ver en la imagen 6.
+El último incremento que se ha llevado a cabo ha sido el del pintado y realización de gráficas, que se ha llevado a cabo por dos componentes del equipo como se ha mencionado ya. Para esta función, se intentó al principio usar Charts.js, que es una biblioteca para el desarrollo dinámico de gráficas en JavaScript, pero tras varios problemas en el desarrollo con esta biblioteca se acabó usando Highcharts (www.highcharts.com), que es una biblioteca similar, pero más fácil de usar y que ofrecía un resultado más completo a nuestro juicio. Esta herramienta también hacía uso del lenguaje JavaScript. Se implementaron dos tipos de gráficas, de barras y de sectores, para todos los tipos de votación, dividiendo también su desarrollo entre el número de votos de cada votación y sus puntuaciones. Además, la herramienta Highcharts, permite que las gráficas que se muestran puedan ser impresas en una gran variedad de formatos como CSV, PNG, incluso en PDF, de forma que se pudo cubrir un poco la funcionalidad de descargar los resultados en PDF al fin y al cabo.
+
+https://hdvirtual.us.es/discovirt/index.php/s/g8c646SoCrHb7y8
+
+https://hdvirtual.us.es/discovirt/index.php/s/TyojHCT5rCTZT5W
+
+https://hdvirtual.us.es/discovirt/index.php/s/9Q2wgMsjNPxsoaD
+
+Como se ha podido ver a lo lagro de este apartado, la tarea de desarrollo llevada a cabo por el equipo de Visualización ha estado muy dividida entre aspectos visuales e internos del proyecto. Con esto, se quiere decir que no sólo se han modificado o implementado funciones que únicamente se dedican a mostrar datos que ya están hechos, sino que en todos los incrementos que se han llevado a cabo ha sido necesario desarrollar funciones en el controlador del módulo de visualización de Decide que recoja los datos del modelo de Votación para luego mostrarlos en las vistas que se han desarrollado.
+Un último aspecto a destacar es que se ha llevado a cabo la integración del proyecto de Decide con Travis y Heroku, teniendo por lo tanto una herramienta de integración continua que se comunica con la herramienta de despliegue para ir desplegando cada vez que se actualizaban la rama master o develop de nuestro grupo de trabajo.
 
 ## Visión global del proceso de desarrollo ##
 
