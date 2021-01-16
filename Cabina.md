@@ -80,7 +80,6 @@
 | **TOTAL** | - | - | - | - | - | - |
 
 Para recopilar los commits y líneas de código de cada miembro del grupo se ha utilizado el comando git fame excluyendo los cambios en el 'package-lock.json'. El comando es el siguiente: **git fame --excl=package-lock.json\|sjcl.js**.
-Para el recuento de horas se ha utilizado la herramienta web toggl.
 
 ## Integración con otros equipos ##
 
