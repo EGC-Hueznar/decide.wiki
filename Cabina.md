@@ -71,12 +71,12 @@
 ## Indicadores del proyecto ##
 | Miembros del equipo | Horas | Commits | LoC | Tests | Issues | Incremento |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
-| [De los Santos Carrión, Pablo](https://github.com/pasanca7) | - | 36 | 417 | - | - | - | 
-| [Gamaza Díaz, José](https://github.com/josgamdia1) | - | 24 | 1085 | - | - | - | 
-| [Martos Suero, Álvaro Ezequiel](https://github.com/alvez29) | - | - | 18 | 434 | - | - | 
-| [Pazos Sardella, Nicolás](https://github.com/nicpazsar) | - | 16 | 504 | - | - | - | 
-| [Rosa Rodríguez, Francisco Javier](https://github.com/frarosrod2) | - | 18 | 550 | - | - | - | 
-| [Santos Domínguez, Iván](https://github.com/ivasandom) | - | 27 | 328 | - | - | - | 
+| [De los Santos Carrión, Pablo](https://github.com/pasanca7) | - | 36 | 417 | 10 | 12 | - | 
+| [Gamaza Díaz, José](https://github.com/josgamdia1) | - | 24 | 1085 | 7 | 11 | - | 
+| [Martos Suero, Álvaro Ezequiel](https://github.com/alvez29) | - | 18 | 434 | 9 | 16 | - | 
+| [Pazos Sardella, Nicolás](https://github.com/nicpazsar) | - | 16 | 504 | - | 16 | - | 
+| [Rosa Rodríguez, Francisco Javier](https://github.com/frarosrod2) | - | 18 | 550 | 9 | 15 | - | 
+| [Santos Domínguez, Iván](https://github.com/ivasandom) | - | 27 | 328 | 11 | 8 | - | 
 | **TOTAL** | - | - | - | - | - | - |
 
 Para recopilar los commits y líneas de código de cada miembro del grupo se ha utilizado el comando git fame excluyendo los cambios en el 'package-lock.json'. El comando es el siguiente: **git fame --excl=package-lock.json\|sjcl.js**.
@@ -353,5 +353,4 @@ Como ejemplo, ponemos el commit [feature/CA-021 Prueba si los métodos no son ll
 
 
 **CONS:**
-* Distribución de carga de trabajo. A pesar de que todos los miembros del grupo han cumplido con los requisitos mínimos de evaluación respecto al proyecto, ha habido miembros que le han dedicado más tiempo y esfuerzo por distintas razones (Complejidad de sus tareas, ofrecimiento de ayuda a los demás miembros...)
 * Puesta al día con los demás equipos. Desde el inicio del proyecto no se ha ido actualizando mediante reuniones entre módulos la funcionalidad que se ha ido añadiendo. Esto se hizo en la etapa final y, por lo tanto, surgieron problemas de integración que se tuvieron que solucionar y se pudieron haber evitado de haber estado al tanto del trabajo de los demás equipos en todo momento.
