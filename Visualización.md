@@ -208,11 +208,11 @@ Par la gestión de estas incidencias se hará uso de las issues de GitHub, como 
 
 * Las issues tendrán que estar asignadas al proyecto ‘Visualización’. 
 
-Podemos fijarnos por ejemplo en la siguiente issue, la [#191](https://github.com/EGC-Hueznar/decide/issues/191 ), que cumple todas estas normas: 
+Podemos fijarnos por ejemplo en la siguiente issue, la [#191](https://github.com/EGC-Hueznar/decide/issues/191 ), que cumple todas estas normas.
 
 
 
-Los commits relacionados con una incidencia expresarán dicha relación por medio del título del commit, el que comenzará con el código de la incidencia, como en el siguiente ejemplo referente a la incidencia usada de [ejemplo](https://github.com/EGC-hueznar/decide/commit/04f229247f80627f5ee57a8b458452cc7bb5e04b ) anteriormente, la ‘VI-031’: 
+Los commits relacionados con una incidencia expresarán dicha relación por medio del título del commit, el que comenzará con el código de la incidencia, como en el siguiente ejemplo referente a la incidencia usada de [ejemplo](https://github.com/EGC-hueznar/decide/commit/04f229247f80627f5ee57a8b458452cc7bb5e04b ) anteriormente, la ‘VI-031’. 
 
 
 
@@ -228,7 +228,7 @@ Dado que ambas personas fueron parte del comité de organización de Innosoft Da
 
 Poniendo esta información en conocimiento del prof. Jose Antonio Galindo, acabamos por llegar a la conclusión que el posible impacto a la nota de ambas personas era asumible y se decidió seguir con esta funcionalidad asignada a dos personas ya que ambos aceptaron las posibles consecuencias de esta decisión.
 
-Finalmente, debido a la retirada de un miembro del equipo, a los camios de modelo realizados por el equipo encargado del subsistema de ‘votacion’ provocando, por consiguiente, los nuevos tipos de votaciones para los que habría que realizar nuevas gráficas y a las indicaciones recibidas en el seguimiento del proyecto, el M2, sospechamos que el posible impacto a la nota para estas dos personas se ha reducido al mínimo, si no a cero.
+Finalmente, debido a la retirada de un miembro del equipo, a los cambios de modelo realizados por el equipo encargado del subsistema de ‘votacion’ provocando, por consiguiente, los nuevos tipos de votaciones para los que habría que realizar nuevas gráficas y a las indicaciones recibidas en el seguimiento del proyecto, el M2, sospechamos que el posible impacto a la nota para estas dos personas se ha reducido al mínimo, si no a cero.
 
 ### Gestión incidencias externas ###
 El protocolo establecido para la gestión de incidencias externas queda definido en el ya mencionado documento, Acta fundacional, en el que se indica el procedimiento para la suscripción de incidencias entre los equipos encargados de distintos subsistemas: cada equipo tendrá dentro de su proyecto en GitHub una columna llamada ‘Pendiente de aceptación’ en la que cualquier integrante del grupo (y por grupo se refiere al conjunto de personas formado por todos los equipos presentes en este proyecto) podrá suscribir incidencias que tendrán que ser tratadas por el equipo propietario de la columna donde se deposite la incidencia. 
@@ -237,7 +237,7 @@ La incidencia debe quedar bien documentada y para ello será necesario incluir u
 
 Para incidencias creadas por un miembro de nuestro equipo a otros equipos, el procedimiento definido se limita a lo ya descrito, además de un seguimiento de la resolución de la incidencia, prestar ayuda si fuera necesario, y revisar la solución a la incidencia para comprobar la calidad de la solución dada, cerrando la incidencia si cumple con la calidad esperada. 
 
-Afortunadamente aún no se han dado casos en los que este protocolo se haya activado y, por tanto, no se pueden ofrecer ejemplos.
+Un ejemplo de este proceso es la issue [#270](https://github.com/EGC-Hueznar/decide/issues/270), que es una petición de cambio al equipo de Cabina.
 
 Para incidencias a nuestro equipo creadas por miembros de otros equipos, el procedimiento definido se limita a lo ya descrito, además de proceder a una evaluación de la incidencia depositada en nuestra columna de ‘Pendiente de aceptación’ donde se valorará si es rechazada o aceptada. En caso de ser aceptada, la incidencia tendrá que ser asignada a un miembro, o miembros, de nuestro equipo que será el encargado de buscar la solución y se moverá a la columna ‘to do’, a partir de la cual seguirá el mismo procedimiento que una incidencia interna en cuanto a encontrar una solución se refiere. Para esta asignación se seguirá una estrategia que tenga en cuenta la proximidad del cambio a la funcionalidad concreta de cada uno, para así, si la incidencia detectada estuviera, por ejemplo, estrechamente relacionada con un incremento funcional, será el encargado, o encargados, de ese incremento el que desempeñe la labor de buscar una solución a la incidencia. En el caso que no estuviera relacionada con ningún incremento funcional en concreto, se abrirá la posibilidad de presentar voluntariedad de ser el encargado de buscar la solución. En caso de que nadie se presentara voluntario, será el coordinador quien decida quien o quiénes serán los encargados de buscar la solución a la incidencia.
 
@@ -255,7 +255,7 @@ Esta prueba de integración de cada grupo se realizará en las ramas develop que
 
 Por debajo de estas ramas develop se encontrarán las ramas feature, que serán dedicadas a cada incremento desarrollado por los miembros de cada equipo. Estas ramas llevarán el nombre con una nomenclatura similar a la de las ramas develop, siendo en este caso XX/feat-YY, donde XX vuelve a ser las dos primeras letras del módulo al que pertenece la rama e YY será el nombre de la feature correspondiente. Por ejemplo, la rama dedicada al incremento de la realización de gráficas tendrá como nombre vi/feat-graficas. Aquí es donde cada miembro realizará los commits necesarios para implementar su parte del trabajo siempre que sean cambios significativos, aunque la funcionalidad no esté acabada. Una vez terminada, se fusionará dicha rama con la rama develop correspondiente a su módulo. Para ello, se realiza un merge de la rama develop a la rama feature correspondiente, y una vez solventados los conflictos si los hubiere, otro merge hacia develop. De esta forma se evitan los problemas directos en la rama develop, quedando aislados en la rama feature y permitiendo que los demás componentes del equipo puedan fusionar sus ramas con develop sin ningún problema. El esquema descrito podría representarse de esta forma:
 
-![](C:\Users\Usuario\Desktop\git.png)
+![Esquema](https://hdvirtual.us.es/discovirt/index.php/s/m8AejX3LFKHdySi/preview)
 
 Para los commits de cada rama, se ha establecido una política que, como se ha mencionado anteriormente, limitará esta acción a sólo cuando haya cambios en la funcionalidad que sean relevantes. Sin embargo, si se realiza un cambio pequeño en una funcionalidad que ya ha sido subida a la rama, se puede volver hacer un commit siempre y cuando se preceda el nombre del commit con el prefijo "Fix". Un ejemplo de este tipo de commits es https://github.com/EGC-Hueznar/decide/commit/9f48dba1d1fed9c297ce4c331ec56ffc66c8d57f. De forma general (tanto como para un commit normal como para un Fix), el nombre del commit empezará siempre con el identificador de la issue a la que pertenece, siendo éste XX-YYY, donde XX vuelve a ser las dos primeras letras del módulo correspondiente, e YYY es en este caso el número de la issue del módulo. Esto se puede ver, por ejemplo, en el commit https://github.com/EGC-Hueznar/decide/commit/a52e62ee17fcbb15407af2107d8a0f57b7d5e4b7
 
