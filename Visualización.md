@@ -29,7 +29,7 @@
 
 ## Miembros del equipo ##
 * [Cadenas Sánchez, María Jesús](https://github.com/marcadsan2)
-* [Macías Portillo, Jose Antonio](https://github.com/JosanFCS03)
+* [Macías Portillo, Jose Antonio](https://github.com/JosanFCS03) (Abandona el grupo)
 * [Morales Llucia, David](https://github.com/dml1994)
 * [Pérez Carrillo, Manuel](https://github.com/manpercar1)
 * [Rodríguez Adame, José](https://github.com/PepeRodriAdams)
