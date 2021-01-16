@@ -295,3 +295,18 @@ Por otra parte, se ha realizado la integración con Heroku, un servidor de aplic
 ## Ejercicio de propuesta de cambio ##
 
 ## Conclusiones y trabajo futuro ##
+
+Tras la finalización del desarrollo e implementación de nuestro proyecto, hemos puesto en común las siguientes conclusiones:
+
+En primer lugar, agradecer a todos los integrantes de los distintos grupos por la comunicación fluida y constante que hemos tenido durante todo el desarrollo del proyecto. Con ello, hemos aprendido que se pueden resolver muchos problemas antes de su aparición o con una pronta resolución.
+
+Este proyecto nos ha ayudado a trabajar coordinados en equipo y posteriormente, conjuntamente coordinándonos con otros equipos. Esto nos lleva a una visión mucho más fehaciente de lo que será el mercado laboral y trabajar en empresas privadas.
+
+Por otro lado, hemos interiorizado la importancia de las fechas de límites, ya que un retraso en una tarea, puede conllevar retrasos en todo el proyecto y por tanto, retrasar la entrega o no poder dedicar el tiempo suficiente a tareas posteriores. 
+
+
+Entre los futuros cambios que se podrían llevar a cabo dentro del sistema:
+* Compartir los resultados de las votaciones en Slack.
+* Incluir información personal, económica y geográfica en los votos para realizar gráficas de mayor valor añadido.
+* Migración del módulo de visualización a React Native para realizar una aplicación multiplataforma.
+* Realizar traducciones de la página web.
