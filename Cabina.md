@@ -74,16 +74,18 @@
 | [De los Santos Carrión, Pablo](https://github.com/pasanca7) | - | 36 | 417 | 10 | 12 | Migración de la interfaz a React e implementación del modo oscuro | 
 | [Gamaza Díaz, José](https://github.com/josgamdia1) | - | 24 | 1085 | 7 | 11 | Migración de la interfaz a React e implementación de React Native | 
 | [Martos Suero, Álvaro Ezequiel](https://github.com/alvez29) | - | 18 | 434 | 9 | 16 | Migración de la interfaz a React y creación del bot para Discord | 
-| [Pazos Sardella, Nicolás](https://github.com/nicpazsar) | - | 16 | 504 | - | 16 | Migración de la interfaz a React y creación del bot para Discord | 
+| [Pazos Sardella, Nicolás](https://github.com/nicpazsar) | - | 16 | 504 | 8 | 16 | Migración de la interfaz a React y creación del bot para Discord | 
 | [Rosa Rodríguez, Francisco Javier](https://github.com/frarosrod2) | - | 18 | 550 | 9 | 15 | Migración de la interfaz a React y creación del bot para Discord | 
 | [Santos Domínguez, Iván](https://github.com/ivasandom) | - | 27 | 328 | 11 | 8 | Migración de la interfaz a React e implementación del modo oscuro | 
-| **TOTAL** | - | 139 | 3318 | - | 78 | 5 incrementos |
+| **TOTAL** | - | 139 | 3318 | 54 | 78 | 5 incrementos |
 
 Para recopilar los commits y líneas de código de cada miembro del grupo se ha utilizado el comando git fame excluyendo los cambios en el 'package-lock.json'. El comando es el siguiente: **git fame --excl=package-lock.json\|sjcl.js**.
 
 ## Integración con otros equipos ##
 
 * **[decide-full-hueznar-censo](https://github.com/orgs/EGC-Hueznar/teams/censo)** : petición de un nuevo punto de la API tal y como se refleja en el Acuerdo 2021-01-01 del Acta 2021-01 realizada telematicamente. El motivo de este cambio es para mejorar la accesibilidad de la pagina. Queríamos una respuesta de la API donde dado el id de un votante nos devuelva las id de las votaciones donde participa en el censo. Con estos datos filtramos las votaciones para mostrar solo las activas en el momento en el que se vote.
+
+Se han ido integrando los equipos uno a uno y cada vez que se añadía uno nuevo se han resuelto los conflictos con los anteriores. Este proceso de integración se ha hecho en la rama **releaseM3**.
 
 ## Descripción del sistema ##
 
