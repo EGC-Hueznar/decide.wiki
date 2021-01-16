@@ -57,6 +57,7 @@
 | Cadenas Sánchez, María Jesús | X |
 
 * Orden del día:
+
 ** Presentación de los integrantes del grupo
 ** Elección del coordinador del grupo
 ** Selección de incrementos funcionales para la aplicación decide
