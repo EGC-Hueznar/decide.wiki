@@ -340,7 +340,7 @@ Por último, para ejecutar las pruebas hemos utilizado las siguientes librerías
 
 Para ejecutarlas basta con correr el comando <code>jest</code> en la carpeta decide-react
 
-Por otra parte, para ejecutar el bot de Discord es necesario lanzar <code>npm install</code> dentro del directorio <code>decide/booth/discord-bot/</code>. Luego lanzar <code>node index.js<code> para iniciar el proceso. Para que este comando nos funcione correctamente debemos tener una variable de entorno definida con la forma <code>BOT_TEST_TOKEN="valor_del_token"</code> para que el bot haga el login correctamente.
+Por otra parte, para ejecutar el bot de Discord es necesario lanzar <code>npm install</code> dentro del directorio <code>decide/booth/discord-bot/</code>. Luego lanzar <code>node index.js</code> para iniciar el proceso. Para que este comando nos funcione correctamente debemos tener una variable de entorno definida con la forma <code>BOT_TEST_TOKEN="valor_del_token"</code> para que el bot haga el login correctamente.
 Para ejecutar las pruebas debemos tener definida otra variable de entorno aparte de BOT_TEST_TOKEN de la forma <code>CORDE_TEST_TOKEN</code> para poder configurar de forma correcta el archivo corde.json.
 
 ## Gestión de incidencias ##
