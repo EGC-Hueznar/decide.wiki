@@ -93,7 +93,7 @@ Como se puede observar, a diferencia del resto del equipo, dos de los componente
 De esta forma, todos los cambios de una funcionalidad eran única y exclusivamente responsabilidad de una persona (o dos, hemos visto en el párrafo anterior), de forma que había un mayor control sobre todas las partes de nuestro módulo y ayudaba a que el desarrollo se hiciese de forma más rápida y efectiva.
 La funcionalidad del canal de Telegram, se trata de crear un bot que de forma automática obtenga los datos de una votación y los muestre en un mensaje en dicha plataforma en un canal creado para ello. Estos datos pueden ser su estado (por ejemplo, que diga que la votación no ha comenzado, o que está en curso), una alerta que indique que se ha abierto una nueva votación, o directamente los resultados de la votación una vez finalizados. Para el desarrollo de esta funcionalidad se ha usado la herramienta “Telegram-send”, habiéndose añadido al fichero “requirements.txt” ya que es una herramienta que se debe instalar para que su funcionamiento sea posible. Las imágenes de a continuación son ejemplos de algunos casos:
 
-https://hdvirtual.us.es/discovirt/index.php/s/TQjqLjCLQ9mgrzL
+[[Archivo:https://hdvirtual.us.es/discovirt/index.php/s/TQjqLjCLQ9mgrzL|Imagen 1.]]
 
 https://hdvirtual.us.es/discovirt/index.php/s/EDygABGfkRTwjqM
 
