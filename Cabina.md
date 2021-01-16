@@ -71,12 +71,12 @@
 ## Indicadores del proyecto ##
 | Miembros del equipo | Horas | Commits | LoC | Tests | Issues | Incremento |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
-| [De los Santos Carrión, Pablo](https://github.com/pasanca7) | - | 36 | 417 | 10 | 12 | Migración de la interfaz a React e implementación del modo oscuro | 
-| [Gamaza Díaz, José](https://github.com/josgamdia1) | - | 24 | 1085 | 7 | 11 | Migración de la interfaz a React e implementación de React Native | 
-| [Martos Suero, Álvaro Ezequiel](https://github.com/alvez29) | - | 18 | 434 | 9 | 16 | Migración de la interfaz a React y creación del bot para Discord | 
-| [Pazos Sardella, Nicolás](https://github.com/nicpazsar) | - | 16 | 504 | 8 | 16 | Migración de la interfaz a React y creación del bot para Discord | 
-| [Rosa Rodríguez, Francisco Javier](https://github.com/frarosrod2) | - | 18 | 550 | 9 | 15 | Migración de la interfaz a React y creación del bot para Discord | 
-| [Santos Domínguez, Iván](https://github.com/ivasandom) | - | 27 | 328 | 11 | 8 | Migración de la interfaz a React e implementación del modo oscuro | 
+| [De los Santos Carrión, Pablo](https://github.com/pasanca7) | - | 36 | 417 | 10 | 12 | Migración de la interfaz a React, implementación del modo oscuro y creación del filtro de votaciones | 
+| [Gamaza Díaz, José](https://github.com/josgamdia1) | - | 24 | 1085 | 7 | 11 | Migración de la interfaz a React, implementación de React Native y creación del filtro de votaciones | 
+| [Martos Suero, Álvaro Ezequiel](https://github.com/alvez29) | - | 18 | 434 | 9 | 16 | Migración de la interfaz a React, creación del bot para Discord y creación del filtro de votaciones | 
+| [Pazos Sardella, Nicolás](https://github.com/nicpazsar) | - | 16 | 504 | 8 | 16 | Migración de la interfaz a React, creación del bot para Discord y creación del filtro de votaciones | 
+| [Rosa Rodríguez, Francisco Javier](https://github.com/frarosrod2) | - | 18 | 550 | 9 | 15 | Migración de la interfaz a React, creación del bot para Discord y creación del filtro de votaciones | 
+| [Santos Domínguez, Iván](https://github.com/ivasandom) | - | 27 | 328 | 11 | 8 | Migración de la interfaz a React, implementación del modo oscuro y creación del filtro de votaciones | 
 | **TOTAL** | - | 139 | 3318 | 54 | 78 | 5 incrementos |
 
 Para recopilar los commits y líneas de código de cada miembro del grupo se ha utilizado el comando git fame excluyendo los cambios en el 'package-lock.json'. El comando es el siguiente: **git fame --excl=package-lock.json\|sjcl.js**.
