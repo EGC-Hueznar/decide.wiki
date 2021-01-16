@@ -192,17 +192,28 @@ Por otra parte, en uno de nuestros incrementos, decidimos mejorar el front-end d
 ## Gestión de la construcción e integración continua ##
 
 ## Gestión de liberaciones, despliegue y entregas ##
-- Liberaciones: Estamos desarrollando un software de tipo software libre, debido a que el código fuente esta liberado al publico y por lo tanto los usuarios pueden consultarlo para estudiar como funciona el programa, 
+
+## Liberaciones ##
+Estamos desarrollando un software de tipo software libre, debido a que el código fuente esta liberado al publico y por lo tanto los usuarios pueden consultarlo para estudiar como funciona el programa, 
 y la complejidad de su código y sus algoritmos. Gracias a esto, fuentes externas podrían modificar el código para adaptarlo a sus necesidades o bien incluso, realizar pull request para mejorar el código existente o bien, incluir nuevas funcionalidades. Esto es gracias también a que el proyecto es público en git hub, y por tanto cualquiera podría traerse el código a su maquina para poder editarlo o simplemente estudiarlo. Para realizar la liberación del software primero los equipos de forma individual probaron todas las funcionalidades e incrementos desarrollados y luego las mergearon en una rama develop de cada equipo, una vez hecho esto, todos los incrementos de cada equipo se integraron en una rama principal del proyecto, una vez realizado todo esto, se realizó la propia liberación con el código final del software.
-- Despliegue: Existen dos tipos de despliegues de la aplicación. El despliegue en local para los desarrollos y el despliegue final en la nube.
 
-En el despliegue en local para las pruebas y los desarrollos, se realiza primero creando un entorno virtual de python, donde se instalaran todas las dependencias necesarias para ejecutar el proyecto. Una vez hecho esto, lanzará el servidor en local gracias al script de Django "manage.py". La primera vez que se realice el despliegue en local, se debe de hacer un migrate, una vez hecho, lanzar el servidor en local será tan fácil como realizar un "manage.py runserver". 
+## Despliegue ##
 
-En el despliegue en la nube se ha usado Heroku, una herramienta gratuita cuando se trata de aplicaciones livianas que no tienen que recibir muchas peticiones. Para que la aplicación se pueda desplegar en Heroku se ha debido de configurar para el propio despliegue. Se han tenido que modificar los archivos "settings.py" y"requirements.py" y crear dos nuevos para que se pueda permitir el despliegue en heroku, "Procfile" y "runtime.txt"
+Existen dos tipos de despliegues de la aplicación. El despliegue en local para los desarrollos y el despliegue final en la nube.
 
-- Entregas: La entrega final del proyecto se hará una vez que todos los sub-proyectos hayan realizado sus desarrollos con las pruebas incluidas y se hayan integrados todos. Antes de la entrega final, cada equipo tenía un sistema de entregas propio para definir los tiempos en los que tenían que estar listas las diferentes tareas de cada equipo. En Censo, se acuerdan las tareas que deben de estar listas por cada semana, poniendo fechas límite a la realización de estas. 
+- En el despliegue en local para las pruebas y los desarrollos, se realiza primero creando un entorno virtual de python, donde se instalaran todas las dependencias necesarias para ejecutar el proyecto. Una vez hecho esto, lanzará el servidor en local gracias al script de Django "manage.py". La primera vez que se realice el despliegue en local, se debe de hacer un migrate, una vez hecho, lanzar el servidor en local será tan fácil como realizar un "manage.py runserver". 
 
-- Politica de nombrado e identificación de los entregables: 
+- En el despliegue en la nube se ha usado Heroku, una herramienta gratuita cuando se trata de aplicaciones livianas que no tienen que recibir muchas peticiones. Para que la aplicación se pueda desplegar en Heroku se ha debido de configurar para el propio despliegue. Se han tenido que modificar los archivos "settings.py" y"requirements.py" y crear dos nuevos para que se pueda permitir el despliegue en heroku, "Procfile" y "runtime.txt"
+
+## Entregas ## 
+La entrega final del proyecto se hará una vez que todos los sub-proyectos hayan realizado sus desarrollos con las pruebas incluidas y se hayan integrados todos. Antes de la entrega final, cada equipo tenía un sistema de entregas propio para definir los tiempos en los que tenían que estar listas las diferentes tareas de cada equipo. En Censo, se acuerdan las tareas que deben de estar listas por cada semana, poniendo fechas límite a la realización de estas. 
+
+## Política de nombrado e identificación de los entregables ##
+Con el fin de normalizar el trabajo entre todos los equipos se han seguido las siguientes pautas:
+- El formato de los entregables será el siguiente: Entregable-Identificador-Versión-Fecha
+- El identificador será el número que único para cada entregable.
+- Se empieza por una versión estándar v1.0, que se irá incrementando en su segundo dígito cada vez que se realicen versiones con pequeños cambios y el primer dígito en caso que el entregable tenga un cambio mas significativo.
+- La fecha será la fecha del cierre de versión.
 ## Ejercicio de propuesta de cambio ##
 
 ## Conclusiones y trabajo futuro ##
