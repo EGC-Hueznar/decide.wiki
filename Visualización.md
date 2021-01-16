@@ -1,9 +1,8 @@
 # Decide-Huéznar-Visualización #
 * Grupo 2
-* ID de opera: el número asignado al proyecto (el de la URL)
 * Curso escolar: 2020/2021
 * Asignatura: Evolución y Gestión de la Configuración
-* Milestone en el que se entrega la documentación: M3/M4
+* Milestone en el que se entrega la documentación: M3
 
 ## Índice ##
 * [Enlaces de Interés](https://github.com/EGC-Hueznar/decide/wiki/Visualizaci%C3%B3n#enlaces-de-inter%C3%A9s)
