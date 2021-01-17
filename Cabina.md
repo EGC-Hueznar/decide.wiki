@@ -249,14 +249,71 @@ Nuestra decisión final de implementar React Native en el subsistema asignado se
 El proceso de puesta en marcha de la implementación del incremento fue largo, ya que el proyecto con el que hemos tenido que trabajar (decide) está escrito en Python y utiliza el framework Django. Tuvimos que llevar a cabo un proceso de aprendizaje de estas tecnologías ya que no presentábamos competencias previas en ellas y necesitábamos entender cómo funcionaba la aplicación antes de implementar ninguna funcionalidad. Además, también tuvimos que aprender React desde cero ya que ninguno de nosotros había trabajado con esta tecnología tampoco anteriormente.
 Tras la implementación de React, nos pusimos a trabajar en el otro incremento que estaba definido previamente, que era adaptar el código para generar una interfaz móvil mediante una aplicación. Para ello, existe un marco de desarrollo llamado React Native. Por lo tanto, el equipo tuvo que portar el código de React a React Native para poder tener la posibilidad de desplegar la aplicación también en dispositivos móviles y no solo en web. 
 
-***
-
 Otro incremento realizado en el proyecto consiste en la implementación de un modo oscuro para nuestro módulo. Tanto para la versión web como la aplicación móvil, se ha añadido en la barra un botón para cambiar de tema. De esta forma, al pulsar en dicho botón, el sistema comprueba qué tema se está aplicando en ese momento (claro u oscuro) y llama a la función 'setStyles' dentro de 'App.js' para cambiar el tema por el que no se está usando.
 La diferencia del modo oscuro al claro es que los fondos de la vista son de tonos más cercanos al negro, en cambio, el texto se cambia a color blanco, para mantener ese contraste existente en el modo claro, que utiliza el estilo al revés.
 
-***
+Por otra parte, se ha implementado un bot de Discord capaz de votar y logearte en decide a través de comandos en cualquier canal de Discord que lo tenga instalado. El enlace para integrar el bot en Discord con cualquier cuenta es el siguiente:[Integra el bot en tu canal](https://discord.com/api/oauth2/authorize?client_id=797429012493762590&permissions=210944&scope=bot)
 
-Por otra parte, se ha implementado un bot de Discord capaz de votar mediante comandos en cualquier canal donde este instalado el bot.
+El bot implementa una serie de comandos que se explicarán a continuación:
+
+> * **!help** – comando para listar todos los comandos disponibles del bot
+> * **!login** – comienza el proceso de inicio de sesión por privado. El usuari que representa al bot en el canal de Discord manda un mensaje directo al usuario para que éste introduzca el nombre de usuario y la contraseña de Decide. El bot guarda y vincula el usuario de Discord y el usuario en Decide para simular una sesión de votación.
+> * **!logout** – cierras sesión en el bot y éste deja de recordar tus credenciales.
+> * **!voting** – muestra el listado de votaciones abiertas donde el usuario con el que estás registrado está censado (este comando devuelve un error si se intenta ejecutar sin estar logeado con el comando !login). La lista muestra la votación tal que: <ID_VOTACION> - <NOMBRE_DE_LA VOTACION>
+> * **!voting <ID_VOTACION>** - muestra las opciones de la votación con la id <ID_VOTACION>. Este comando lanza un error si el usuario no está registrado
+> * **!voting <ID_VOTACION> <NUMERO_OPCIÓN>** - registra una votación del usuario a la opción <NUMERO_OPCION> de la votación con id <ID_VOTACION>
+> * **!ping** – manda una señal al bot y éste te responde con el mensaje “pong” por el canal que se haya escrito el comando. Sirve para comprobar la conectividad del bot.
+
+En cuanto a la arquitectura de la aplicación cabe destacar que se ha llevado a cabo como un proyecto node.js a parte del proyecto de Decide original. Al igual que el proyecto de react-native el bot solo de comunica con decide a través de la API. Los comandos para desplegar el bot son (en la carpeta raiz del proyecto del bot discord-bot situada en decide/booth/) npm install para instalar dependencias y node index.js para ejecutar el bot (nohup node index.js & si queremos ejecutarlo en segundo plano). El proyecto tiene la estructura de una aplicación node.js convencional:
+
+* <code>./package.json</code>: se especifica la configuracion de npm general y las dependencias necesarias: 
+    * **axios**: librería para hacer las peticiones a la API de Decide.
+ corde: librería encargada para de facilitar el proceso de testing del bot.
+    * **discord.js**: librería principal de Discord. Nos permite interactuar con la API de Discord, generar mensajes, logearnos, etc
+    * **dotenv**: nos permite crear archivos .env para definir variables de entorno.
+    * **fs**: nos permite manipular ficheros con javaScript
+    * **jsbn, json-bigint**: requeridos para la encriptación de mensajes
+
+* <code>./corde.json</code>: fichero de configuración de las pruebas del bot. Se especifican todas las credenciales necesarias para simular el lanzamiento de comandos.
+* <code>./utils/urls.json</code>: fichero auxiliar para especificar las urls de los endpoints de la API.
+* <code>./utils/utils.js</code>: fichero auxiliar donde se definen algunos métodos que se repetirán en la definición de los comandos.
+* <code>./tests/nombre.test.js</code>: localización de los tests. Se utiliza la librería Corde para hacer pruebas. La estructura de los test es:
+
+<pre> 	
+beforeStart(() => {
+    ...
+});
+
+group("must ping", () => {
+    test(“test”, () => {
+        ...
+	command("ping").mustReturn("pong");
+	...
+     });
+});
+
+afterAll(() => {
+    ...
+    client.destroy();
+    ...
+});
+</pre>
+
+* <code>./crypto/</code>: localización de los ficheros necesarios para la encriptación de las votaciones
+* <code>.index.js</code>: fichero principal de la aplicación. En él se logea al bot con el token dado, se recorre todos los comandos definidos en la carpeta ./commands/ y se define el comportamiento del bot al recibir un mensaje, al desconectar o iniciar el bot, etc
+* <code>./commands/index.js</code>: se recogen todos los comandos definidos en un modulo de javaScript y se exporta para que puedan ser consultado por otros ficheros.
+* <code>./commands/NOMBRE_DEL_COMANDO.js</code>: todos los ficheros dentro de la carpeta commands son implemetaciones de comandos. La estructura de estos ficheros es:
+
+<pre>
+module.exports = {
+    name: '!comando',
+    description: 'Descripción del comando',
+    execute(msg, args) {
+	// Implementacion del comportamiento del comando
+        ... 	
+    }
+}
+</pre>
 
 ## Visión global del proceso de desarrollo ##
 
