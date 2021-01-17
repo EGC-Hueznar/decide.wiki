@@ -355,14 +355,14 @@ Se puede asignar una incidencia a diferentes situaciones, algunos ejemplos puede
 Los pasos a seguir a la hora de crear una incidencia son los siguientes:
 1.	 Se comunicará al resto del equipo el objetivo de la nueva incidencia. Esto se realiza para evitar confusiones, fallos y demás tipo de problemas a la hora de seguir desarrollando la aplicación. Una vez que el equipo al completo esté al tanto de la nueva incidencia se pasará al siguiente paso.
 2.	Tras el paso previo, se creará la incidencia siguiendo los siguientes criterios:
-> •	Nombre de la incidencia. Este se compondrá de la abreviatura del modulo al que pertenece, en este caso “CA”. Tras esto, separado por un guion, vendrá el número de la incidencia. Este número será el siguiente al previo issue creado. Este número se compondrá de tres dígitos. Por último, se colocará una muy breve descripción de la incidencia, con el objetivo de orientar a los demás usuarios a comprender el objetivo de la incidencia. El resultado de todo esto, tendría que seguir un patrón como el señalado a continuación: 
+* 	Nombre de la incidencia. Este se compondrá de la abreviatura del modulo al que pertenece, en este caso “CA”. Tras esto, separado por un guion, vendrá el número de la incidencia. Este número será el siguiente al previo issue creado. Este número se compondrá de tres dígitos. Por último, se colocará una muy breve descripción de la incidencia, con el objetivo de orientar a los demás usuarios a comprender el objetivo de la incidencia. El resultado de todo esto, tendría que seguir un patrón como el señalado a continuación: 
 CA-XXX [descripción]
 
-> •	Asignación. Tras crear la incidencia, se deberá asignar esta a los integrantes del equipo que llevarán a cabo su resolución.
+*       Asignación. Tras crear la incidencia, se deberá asignar esta a los integrantes del equipo que llevarán a cabo su resolución.
 
-> •	Etiquetas. Más conocidas como “labels”, se encargarán de etiquetar la incidencia a una categoría concreta. Estas pueden ser: enhancement, para una nueva feature o una petición; bug, para algo que no esté funcionando correctamente; documentation, para añadir o mejorar documentación; wontfix, esta última será para indicar que una incidencia no será resuelta o no se trabajará en ella.
+* 	Etiquetas. Más conocidas como “labels”, se encargarán de etiquetar la incidencia a una categoría concreta. Estas pueden ser: enhancement, para una nueva feature o una petición; bug, para algo que no esté funcionando correctamente; documentation, para añadir o mejorar documentación; wontfix, esta última será para indicar que una incidencia no será resuelta o no se trabajará en ella.
 
-•	Asignar el proyecto. Para terminar, se asignará la incidencia al módulo correspondiente.
+* 	Asignar el proyecto. Para terminar, se asignará la incidencia al módulo correspondiente.
 
 3.	Al haber acabado la creación de la incidencia, se podrá pasar al siguiente paso, la creación de la rama en la que se trabajará la incidencia correspondiente. Para ello, se seguirán los siguientes pasos:
 Nombre de la incidencia. Para asociar la rama con la incidencia, y que esta pueda ser identificada, se tendrá que seguir el siguiente criterio. Primero de todo, la rama deberá comenzar con la categoría correspondiente. Pongamos el ejemplo de una incidencia para añadir una feature nueva, la rama asociada, deberá comenzar con la palabra “feature”. En el caso de que sea para arreglar un bug o algún problema, deberá comenzar con “hotfix”. Tras esto, le seguirá el identificador de la incidencia correspondiente, separado por una barra. El nombre de la rama tendrá que seguir el siguiente patrón:
