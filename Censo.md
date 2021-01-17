@@ -215,7 +215,7 @@ La importancia de estos identificadores es debida a que el nombre de las ramas d
     * VO para votaciones
 * `YYY` será el número de la issue que se referencia con dicha rama.
 
-Un ejemplo de rama para una funcionalidad de nuestro equipo podría ser `feature/CE-017` ([enlace a la rama](https://github.com/EGC-Hueznar/decide/tree/feature/CE-017)), donde CE-019 debe ser el código de una issue existente en el tablero kanban del proyecto censo ([enlace a la issue referenciada](https://github.com/EGC-Hueznar/decide/issues/5)).
+Un ejemplo de rama para una funcionalidad de nuestro equipo podría ser `feature/CE-017` ([enlace a la rama](https://github.com/EGC-Hueznar/decide/tree/feature/CE-017)), donde CE-017 debe ser el código de una issue existente en el tablero kanban del proyecto censo ([enlace a la issue referenciada](https://github.com/EGC-Hueznar/decide/issues/5)).
 
 Durante la realización de la funcionalidad, se realizarán los commits que cada persona crea conveniente a su propia rama según la complejidad de la misma y del propio código producido. La única restricción a tener en cuenta con los commits son los mensajes de estos. Los mensajes de los commits deberán seguir la siguiente estructura: CE-YYY: título, donde
 * CE-YYY es el código de la issue con número YYY a la que pertenece la propia rama del commit y
@@ -226,6 +226,29 @@ Un ejemplo de eso podría ser "CE-021: Added voting types in census" ([enlace al
 Una vez la funcionalidad es completamente implementada, la o las personas responsables de realizarla, deben crear una pull request desde la rama en la que se encuentre la funcionalidad ya implementada hacia la rama `ce/develop` y, en caso de existir, deben resolver cualquier conflicto surgido en el proceso. La petición de pull request debe ser revisada para asegurar que el código implementado se corresponde con lo descrito en las funcionalidades a implementar y ser aceptada o denegada por el coordinador del equipo, en este caso [Manuel Cañizares Juan](https://github.com/mancanjua) tal y como se observa en [esta pull request](https://github.com/EGC-Hueznar/decide/pull/281). En el caso en el que la persona que realiza la petición de pull request la realice el propio coordinador, este debe hablar con cualquier otro miembro del equipo para que revise el contenido del código a mergear y acepte o deniegue la petición tal y como haría el coordinador del equipo en cualquier otro caso, como se puede observar en [esta pull request](https://github.com/EGC-Hueznar/decide/pull/284).
 
 De la misma forma que se realizan la ramas para desarrollar las funcionalidades, se crearán las ramas para crear los tests de estas.
+
+Una vez terminadas todas las funcionalidades, el coordinador del equipo creará una pull request desde `ce/develop` hacia la rama `censo`, en la cual debe volver a revisarse todo el código que va a ser mergeado, esta vez por el equipo completo en una reunión, para asegurar que no existen errores y se alcanzan los objetivos de las funcionalidades e incrementos establecidos así como las pruebas de los mismos. En caso de no cumplirse eso, la pull request debe rechazarse y crear una rama, bien sea de feature en caso de albergar cambios mayores, bien de hotfix en caso de arreglos menores, en la que se realizarán las implementaciones necesarias para que se cumplan los criterios anteriormente mencionados. Una vez todo sea acorde a los objetivos establecidos, el coordinador del equipo, en representación del mismo podrá aceptar la pull request.
+
+Una vez todos los grupos hayan terminado sus respectivas funcionalidades e incrementos, se creará una rama a partir de la rama `master` del repositorio para el hito en el que se encuentre el proyecto de release. El nombre de esta rama será `releaseXX`,
+* donde `XX` se refiere al hito en cuestión:
+ * M3 para el hito 3
+ * M4 para el hito 4
+
+Un ejemplo de esta rama podría ser `releaseM3` ([enlace a la rama](https://github.com/EGC-Hueznar/decide/tree/releaseM3)).
+
+A esta rama el coordinador de cada equipo realizará la fusión de las funcionalidades implementadas por los respectivos equipos, acordando un orden entre cada módulo previamente en una reunión de coordinación. La fusión entre dos módulos consistirá en un trabajo colaborativo entre un representante de cada equipo, normalmente el coordinador, para arreglar los posibles conflictos surgidos y comprobar que los incrementos funcionan correctamente como se esperaría.
+
+De la misma forma que se hace de manera individual en cada equipo, si surgiera cualquier incidencia y fuese necesario modificar el código de algún módulo, el equipo encargado del módulo donde se encuentre el problema deberá crear una nueva issue y sacar una nueva rama a partir de su rama principal del módulo en caso de ser una modificación menor. Si se tratase de una modificación mayor, deberá crearse una rama de feature a partir de la rama de develop de ese grupo y realizar el proceso anteriormente descrito hasta llegar a tener el cambio en la rama principal del módulo en cuestión para su fusionado con el resto de módulos.
+
+Durante toda la realización del proyecto, se podrán crear ramas de hotfix para realizar arreglos menores del código ya implementado en cualquier fase. Estas ramas tendrán como nombre `hotfix/XX-YYY`, donde, de la misma manera que en las ramas de feature;
+* `XX` es el código del módulo al que se adscribe la rama creada
+    * CA para Cabina
+    * CE para Censo
+    * VI para visualización
+    * VO para votaciones
+* `YYY` será el número de la issue que se referencia con dicha rama.
+
+Un ejemplo de esta rama podría ser `hotfix/CE-029` ([enlace a la rama](https://github.com/EGC-Hueznar/decide/tree/hotfix/CE-029)).
 
 ## Gestión de la construcción e integración continua ##
 
