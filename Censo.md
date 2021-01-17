@@ -230,7 +230,7 @@ Se han realizado los siguientes incrementos de funcionalidades:
 | [Meca Sánchez, Andrea](https://github.com/AndreaMeca) | 52h | 5 | 329 | 6 | 6 | - | 
 | [Pérez Sosa, Ezequiel](https://github.com/EzequielP98) | 52h | 9 | 415 | 6 | 6 | - | 
 | [Prieto Cordero, Lourdes](https://github.com/Lourdespc) | 46h | 11 | 580 | 3 | 7 | - | 
-| **TOTAL** | 322h | 58 | 2442 | 33 | 42 | - |
+| **TOTAL** | 312h | 58 | 2442 | 33 | 42 | - |
 
 ## Integración con otros equipos ##
 
