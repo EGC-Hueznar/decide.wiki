@@ -481,7 +481,7 @@ Para poder visualizar la interfaz de administración y gestionar el censo de las
 7. Iniciar sesión con algún usuario de los existentes en la BD que tenga permisos de administración.
 8. ¡Listo! Navega por la web para obtener información sobre los usuarios y votaciones almacenadas en el backend y añadir nuevos usuarios al censo de una votación.
 
-Para el despliegue en Heroku, deben seguirse los siguientes pasos:
+Para el despliegue en Heroku, deben seguirse los siguientes pasos (desde la rama `releaseM3`):
 
 1. Instalar el CLI de Heroku:
    > curl https://cli-assets.heroku.com/install.sh | sh
@@ -709,7 +709,7 @@ Como con el resto de las herramientas vistas anteriormente, se realizó una reun
 
 Se decidió que el despliegue se realizaría una vez que todos los equipos hubiesen integrado correctamente su implementación y realizadas las pruebas con suficiente complejidad y profundidad.
 
-La configuración con Heroku es la siguiente: Se acuerda la creación de un proyecto dentro de la web para desplegar la aplicación, dicho proyecto web será desplegado solo con la rama `ce/develop` y no con las ramas de nuevas implementaciones.
+La configuración con Heroku es la siguiente: se acuerda la creación de un proyecto dentro de la web para desplegar la aplicación, dicho proyecto web será desplegado con la rama `releaseM3`.
 Dicho despliegue será usado también para realizar pruebas manuales ya una vez desplegada la aplicación.
 
 Una vez que la aplicación esta desplegada cada equipo realiza pruebas manuales dentro de la web, realizando las operaciones que se han implementado durante el proceso de desarrollo, con el fin de comprobar que la integración ha sido correcta y que no hay errores.
@@ -721,7 +721,17 @@ Explicaremos en esta última sección como se ha utilizado la herramienta de des
 
 Se decidió que el despliegue para probar cada implementación se haría en local.
 
-Para ello se realiza en una carpeta de docker y se ejecuta, dichos archivos son modificados respectos a la primera versión incluida en la plantilla de la asignatura. Una vez ejecutada la aplicación se puede acceder desde la consola.
+Para ello, se seguirán los siguientes pasos teniendo en cuenta los ficheros necesarios ya creados y modificados en la ruta `decide/docker`:
+
+1. Se lanza el contenedor:
+   > docker-compose up
+
+2. Se realizan las migraciones pertinentes:
+   > docker exec -it decide_web python manage.py makemigrations
+   > docker exec -it decide_web python manage.py migrate
+
+3. Se realiza una copia de los ficheros estáticos para el frontend realizado con React:
+   > docker exec -it decide_web cp -r booth/decide-react/web-build/static/js ../static
 
 Esto se utiliza para el despliegue en local ya que para el despliegue remoto, como hemos comentado, utilizamos Heroku.
 
@@ -729,7 +739,7 @@ Esto se utiliza para el despliegue en local ya que para el despliegue remoto, co
 
 ### Liberaciones ###
 Estamos desarrollando un software de tipo software libre, debido a que el código fuente esta liberado al publico y por lo tanto los usuarios pueden consultarlo para estudiar como funciona el programa, 
-y la complejidad de su código y sus algoritmos. Gracias a esto, fuentes externas podrían modificar el código para adaptarlo a sus necesidades o bien incluso, realizar pull request para mejorar el código existente o bien, incluir nuevas funcionalidades. Esto es gracias también a que el proyecto es público en git hub, y por tanto cualquiera podría traerse el código a su maquina para poder editarlo o simplemente estudiarlo. Para realizar la liberación del software primero los equipos de forma individual probaron todas las funcionalidades e incrementos desarrollados y luego las mergearon en una rama develop de cada equipo, una vez hecho esto, todos los incrementos de cada equipo se integraron en una rama principal del proyecto, una vez realizado todo esto, se realizó la propia liberación con el código final del software en una rama "RELEASE" seguida del código del "Milestone" correspondiente.
+y la complejidad de su código y sus algoritmos. Gracias a esto, fuentes externas podrían modificar el código para adaptarlo a sus necesidades o bien incluso, realizar pull request para mejorar el código existente o bien, incluir nuevas funcionalidades. Esto es gracias también a que el proyecto es público en git hub, y por tanto cualquiera podría traerse el código a su maquina para poder editarlo o simplemente estudiarlo. Para realizar la liberación del software primero los equipos de forma individual probaron todas las funcionalidades e incrementos desarrollados y luego las mergearon en una rama develop de cada equipo, una vez hecho esto, todos los incrementos de cada equipo se integraron en una rama principal del proyecto, una vez realizado todo esto, se realizó la propia liberación con el código final del software en una rama "releaseM3" seguida del código del "Milestone" correspondiente.
 
 ### Despliegue ###
 
@@ -749,7 +759,7 @@ Con el fin de normalizar el trabajo entre todos los equipos se han seguido las s
 - Se empieza por una versión estándar v1.0, que se irá incrementando en su segundo dígito cada vez que se realicen versiones con pequeños cambios y el primer dígito en caso que el entregable tenga un cambio mas significativo.
 - La fecha será la fecha del cierre de versión.
 
-Ya que el proyecto se basa en un fork del proyecto Decide de Wadobo, y este tiene una licencia "GNU Afuera General Pública License v3. 0", hemos adoptado la misma licencia software. 
+Ya que el proyecto se basa en un fork del proyecto Decide de Wadobo, y este tiene una licencia "GNU Afuera General Pública License v3. 0", se ha adoptado la misma licencia software. 
 
 ## Ejercicio de propuesta de cambio ##
 En primer lugar, y después de una reunión entre los miembros del equipo, accederíamos al repositorio del proyecto en GitHub, donde se crearía una issue con el código y una breve descripción de la tarea, además de asignar esa tarea a uno o varios miembros del equipo.
