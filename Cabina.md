@@ -98,7 +98,7 @@
 ## Indicadores del proyecto ##
 | Miembros del equipo | Horas | Commits | LoC | Tests | Issues | Incremento |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
-| [De los Santos Carrión, Pablo](https://github.com/pasanca7) | - | 36 | 417 | 10 | 12 | Migración de la interfaz a React, implementación del modo oscuro y creación del filtro de votaciones | 
+| [De los Santos Carrión, Pablo](https://github.com/pasanca7) | 78 | 36 | 417 | 10 | 12 | Migración de la interfaz a React, implementación del modo oscuro y creación del filtro de votaciones | 
 | [Gamaza Díaz, José](https://github.com/josgamdia1) | - | 24 | 1085 | 7 | 11 | Migración de la interfaz a React, implementación de React Native y creación del filtro de votaciones | 
 | [Martos Suero, Álvaro Ezequiel](https://github.com/alvez29) | - | 18 | 434 | 9 | 16 | Migración de la interfaz a React, creación del bot para Discord y creación del filtro de votaciones | 
 | [Pazos Sardella, Nicolás](https://github.com/nicpazsar) | - | 16 | 504 | 8 | 16 | Migración de la interfaz a React, creación del bot para Discord y creación del filtro de votaciones | 
