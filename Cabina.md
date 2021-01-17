@@ -363,7 +363,7 @@ CA-XXX [descripción]
 
     * Etiquetas. Más conocidas como “labels”, se encargarán de etiquetar la incidencia a una categoría concreta. Estas pueden ser: enhancement, para una nueva feature o una petición; bug, para algo que no esté funcionando correctamente; documentation, para añadir o mejorar documentación; wontfix, esta última será para indicar que una incidencia no será resuelta o no se trabajará en ella.
 
-   * Asignar el proyecto. Para terminar, se asignará la incidencia al módulo correspondiente.
+    * Asignar el proyecto. Para terminar, se asignará la incidencia al módulo correspondiente.
 
 3.	Al haber acabado la creación de la incidencia, se podrá pasar al siguiente paso, la creación de la rama en la que se trabajará la incidencia correspondiente. Para ello, se seguirán los siguientes pasos:
 Nombre de la incidencia. Para asociar la rama con la incidencia, y que esta pueda ser identificada, se tendrá que seguir el siguiente criterio. Primero de todo, la rama deberá comenzar con la categoría correspondiente. Pongamos el ejemplo de una incidencia para añadir una feature nueva, la rama asociada, deberá comenzar con la palabra “feature”. En el caso de que sea para arreglar un bug o algún problema, deberá comenzar con “hotfix”. Tras esto, le seguirá el identificador de la incidencia correspondiente, separado por una barra. El nombre de la rama tendrá que seguir el siguiente patrón:
@@ -372,17 +372,17 @@ Algunos ejemplos serían feature/CA-004 o hotfix/CA-005.
 Una vez creada la incidencia y la rama sobre la que se trabajará, tendremos que gestionar el proceso de desarrollo de la incidencia.
 La incidencia pasará por tres etapas en su ciclo de vida. Estas serán:
 
-•	To do. En esta etapa se colocarán las incidencias cuando sean creadas. Esta etapa representa las issues que todavía no se han comenzado, como bien indica su nombre, la traducción sería “a realizar”.
+    * To do. En esta etapa se colocarán las incidencias cuando sean creadas. Esta etapa representa las issues que todavía no se han comenzado, como bien indica su nombre, la traducción sería “a realizar”.
 
-•	In progress. Esta etapa intermedia será la etapa de desarrollo. Cuando se comience una incidencia que estaba en to do, pasará a in progress para indicar a los demás usuarios que se está trabajando en la incidencia.
+    * In progress. Esta etapa intermedia será la etapa de desarrollo. Cuando se comience una incidencia que estaba en to do, pasará a in progress para indicar a los demás usuarios que se está trabajando en la incidencia.
 
-•	Done. El ciclo de vida de una incidencia termina en esta etapa. Una incidencia que esté terminada y revisada se colocará en Done, para indicar que ha finalizado.
+    * Done. El ciclo de vida de una incidencia termina en esta etapa. Una incidencia que esté terminada y revisada se colocará en Done, para indicar que ha finalizado.
 
 Por último, se tratará el tema de la resolución de las incidencias. Este proceso, incluye varios apartados explicados anteriormente. Para que una incidencia esté resuelta se deben de cumplir varios requisitos:
 
-•	Lo más básico, que el incremento, el hotfix, el cambio, funcionen correctamente o que simplemente sea correcto, en el caso de la documentación. Esto será juzgado por un miembro del equipo de desarrollo, que probará que el objetivo de la incidencia funcione o sea correcto. Una vez este miembro revise los cambios, deberá indicarlo y podrá aplicar el desarrollo de la incidencia.
+    * Lo más básico, que el incremento, el hotfix, el cambio, funcionen correctamente o que simplemente sea correcto, en el caso de la documentación. Esto será juzgado por un miembro del equipo de desarrollo, que probará que el objetivo de la incidencia funcione o sea correcto. Una vez este miembro revise los cambios, deberá indicarlo y podrá aplicar el desarrollo de la incidencia.
 
-•	Tras este paso, la incidencia será marcada como “Done”, o realizada. Con esto terminará el ciclo de vida de la incidencia.
+    * Tras este paso, la incidencia será marcada como “Done”, o realizada. Con esto terminará el ciclo de vida de la incidencia.
 
 A continuación, se detallará el procedimiento de las incidencias externas.
 
