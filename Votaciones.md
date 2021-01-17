@@ -1,9 +1,8 @@
 # Decide-Huéznar-Votaciones #
 * Grupo 2
-* ID de opera: el número asignado al proyecto (el de la URL)
 * Curso escolar: 2020/2021
 * Asignatura: Evolución y Gestión de la Configuración
-* Milestone en el que se entrega la documentación: M3/M4
+* Milestone en el que se entrega la documentación: M3
 
 ## Indice ##
 * [Miembros del equipo](https://github.com/EGC-Hueznar/decide/wiki/Votaciones#miembros-del-equipo)
@@ -31,8 +30,8 @@
 * [Romero González-Regueral, Francisco Javier](https://github.com/fraromgon2us)
 
 ### Enlaces de interés: ###
-* [Repositorio de código]()
-* [Sistema desplegado]()
+* [Repositorio de código](https://github.com/EGC-Hueznar/decide)
+* [Sistema desplegado](https://egchueznarvotaciones.herokuapp.com/)
 
 ## Diario del Equipo ##
 
