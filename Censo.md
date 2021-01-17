@@ -14,7 +14,7 @@
 
 ### Enlaces de interés ###
 * [Repositorio de código](https://github.com/EGC-Hueznar/decide)
-* [Sistema desplegado]()
+* [Sistema desplegado](https://decidehueznaregc.herokuapp.com/)
 
 ## Índice ##
 * [Diario del equipo](https://github.com/EGC-Hueznar/decide/wiki/Censo#diario-del-equipo)
@@ -36,11 +36,11 @@
 ## Diario del Equipo ##
 
 ### Resumen de total de reuniones empleadas en el equipo ###
-* Total de reuniones: 9
+* Total de reuniones: 17
 * Total de reuniones presenciales: 0
-* Total de reuniones virtuales: 6,5h
+* Total de reuniones virtuales: 17
 * Total de tiempo empleado en reuniones presenciales: 0h
-* Total de tiempo empleado en reuniones virtuales: 6,5h
+* Total de tiempo empleado en reuniones virtuales: 20,1h
 
 ### Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes ###
 
@@ -140,8 +140,78 @@
   * Pérez Sosa, Ezequiel
   * Prieto Cordero, Lourdes
 * Acuerdos tomados:
-  * Acuerdo 2021-02-01: Reparto de redacción de documentación
-  * Acuerdo 2021-02-02: Realizar reuniones periódicas hasta la entrega para seguimiento
+  * Acuerdo 2021-04-01: Reparto de redacción de documentación
+  * Acuerdo 2021-04-02: Realizar reuniones periódicas hasta la entrega para seguimiento
+
+#### Acta 2020-05 ####
+* Asistentes:
+  * Cañizares Juan, Manuel
+  * Gómez Aguilera, Francisco
+  * González Trujillo, Manuela
+  * Meca Sánchez, Andrea
+  * Pérez Sosa, Ezequiel
+  * Prieto Cordero, Lourdes
+* Acuerdos tomados:
+  * Acuerdo 2021-05-01: Realización de reuniones periódicas en la última semana del proyecto para actualizar el estado del mismo
+  * Acuerdo 2021-06-02: Establecimiento de fecha límite para la finalización de todos los cambios en el código fuente
+
+#### Acta 2020-06 ####
+* Asistentes:
+  * Cañizares Juan, Manuel
+  * Gómez Aguilera, Francisco
+  * González Trujillo, Manuela
+  * Meca Sánchez, Andrea
+  * Pérez Sosa, Ezequiel
+  * Prieto Cordero, Lourdes
+* Acuerdos tomados:
+  * _Seguimiento de las funcionalidades_
+
+#### Acta 2020-07 ####
+* Asistentes:
+  * Cañizares Juan, Manuel
+  * Cruz Martínez, Carlos
+  * Morales Llucia, David
+  * de los Santos Carrión, Pablo
+* Acuerdos tomados:
+  * _Fusión de funcionalidades de los distintos equipos_
+
+#### Acta 2020-08 ####
+* Asistentes:
+  * Cañizares Juan, Manuel
+  * Cruz Martínez, Carlos
+  * Morales Llucia, David
+  * de los Santos Carrión, Pablo
+* Acuerdos tomados:
+  * _Fusión de funcionalidades de los distintos equipos_
+
+#### Acta 2020-09 ####
+* Asistentes:
+  * Cañizares Juan, Manuel
+  * Cruz Martínez, Carlos
+  * Morales Llucia, David
+  * de los Santos Carrión, Pablo
+* Acuerdos tomados:
+  * _Configuración de docker_
+
+#### Acta 2020-10 ####
+* Asistentes:
+  * Cañizares Juan, Manuel
+  * Cruz Martínez, Carlos
+  * Morales Llucia, David
+  * de los Santos Carrión, Pablo
+* Acuerdos tomados:
+  * _Configuración para el despliegue del sistema en heroku_
+
+#### Acta 2020-11 ####
+* Asistentes:
+  * Cañizares Juan, Manuel
+  * Gómez Aguilera, Francisco
+  * González Trujillo, Manuela
+  * Meca Sánchez, Andrea
+  * Pérez Sosa, Ezequiel
+  * Prieto Cordero, Lourdes
+* Acuerdos tomados:
+  * _Revisión de documentación y entrega_
 
 ## Resumen ejecutivo ##
 Se han realizado los siguientes incrementos de funcionalidades:
