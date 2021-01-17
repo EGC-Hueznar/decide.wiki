@@ -325,7 +325,7 @@ Una vez creada esta rama, comenzaría la implementación del código necesario p
 
 ![Checkout de la rama](https://hdvirtual.us.es/discovirt/index.php/s/6DBxAMTHBZ4g88A/preview) 
 
-Tras finalizar finalizar la escritura del código, se lanzarían los test de la aplicación para comprobar que la funcionalidad funciona correctamente. Una vez comprobado que no existan errores, se realizaría un commit con los cambios realizados.  El formato del commit es el descrito anteriormente en este documento, siendo "VI-XXX <TITULO DESCRIPTIVO>".
+Tras finalizar finalizar la escritura del código, se lanzarían los test de la aplicación para comprobar que la funcionalidad funciona correctamente. Una vez comprobado que no existan errores, se realizaría un commit con los cambios realizados.  El formato del commit es el descrito anteriormente en este documento, siendo "VI-XXX TITULO DESCRIPTIVO".
 
 
 ## Conclusiones y trabajo futuro ##
