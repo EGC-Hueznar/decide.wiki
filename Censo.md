@@ -626,11 +626,9 @@ Para realizar el pull request e integrar los cambios en la rama ce/develop, es n
 
 Acceder al apartado “Pull request” haciendo click.
 
-![image](https://hdvirtual.us.es/discovirt/index.php/s/3fxbLPaGHKqyYoc/preview)
+![image](https://hdvirtual.us.es/discovirt/index.php/s/gGwdrrNQyCAacHs/preview)
 
 Y una vez dentro se indicará la rama con la que se desean integrar los cambios, así como un título que resuma los cambios. Se crea haciendo click en “Create pull request” y se avisará al resto del grupo para que la persona responsable revise los cambios y acepte el pull request si lo cree conveniente.
-Después de realizar el merge con la rama ce/develop, Travis ejecutará otra build. Si ésta falla, será necesario crear una rama hotfix, siguiendo el convenio GitFlow, para solucionarlo.
-Por último, los aspectos relativos al despliegue pueden consultarse en el apartado “Gestión de liberaciones, despliegue y entregas” de este mismo documento.
 
 ## Conclusiones y trabajo futuro ##
 
