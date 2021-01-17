@@ -279,7 +279,7 @@ Con el fin de normalizar el trabajo entre todos los equipos se han seguido las s
 ## Ejercicio de propuesta de cambio ##
 En primer lugar, y después de una reunión entre los miembros del equipo, accederíamos al repositorio del proyecto en GitHub, donde se crearía una issue con el código y una breve descripción de la tarea, además de asignar esa tarea a uno o varios miembros del equipo.
 
-![image](https://hdvirtual.us.es/discovirt/index.php/s/mmB6qysNFdW5KJ4)
+![image](https://hdvirtual.us.es/discovirt/index.php/s/mmB6qysNFdW5KJ4/preview)
 
 Si la tarea comienza a realizarse, debería moverse la tarjeta a la columna de “In progress”.
 A continuación, debe crearse la rama en GitHub sobre la que se trabajará y se completará la tarea. La rama deberá crearse a partir de la rama “ce/develop” en nuestro caso y seguirá el siguiente formato “feature/Dos primeras letras del módulo-Código de la tarea”.
