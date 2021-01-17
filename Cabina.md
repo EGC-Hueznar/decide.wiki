@@ -613,11 +613,12 @@ Finalmente, para el despliegue remoto de la aplicación de ha hecho uso de la pl
 
 ### Proces de Entrega ### 
 
-El equipo de cabina tuvo un total de tres entregas. La primera, M0, consiste en un documento de Acta fundacional en el que se establecen una serie de acuerdos para el grupo. En la segunda, M1, se entrega un vídeo mostrando que todos los integrantes tiene el entorno de desarrollo listo para trabajar y se proponen los incrementos que se realizarán. En la tercera, M3, se realiza la entrega de todo el trabajo realizado por la organización Hueznar, en la que se entrega la documentación de la organización y de cada equipo, el proyecto común con todos los incrementos, se realizan los despliegues en Docker (no es un archivo entrgable) y Heroku (link) y se entrega un vídeo explicativo de cada equipo en el que se muestran los incrementos que han realizado. 
+El equipo de cabina tuvo un total de tres entregas. La primera, **M0**, consiste en un documento de Acta fundacional en el que se establecen una serie de acuerdos para el grupo. En la segunda, **M1**, se entrega un vídeo mostrando que todos los integrantes tiene el entorno de desarrollo listo para trabajar y se proponen los incrementos que se realizarán. En la tercera, **M3**, se realiza la entrega de todo el trabajo realizado por la organización Hueznar, en la que se entrega la documentación de la organización y de cada equipo, el proyecto común con todos los incrementos, se realizan los despliegues en Docker (no es un archivo entrgable) y Heroku (se facilitará el link) y se entrega un vídeo explicativo de cada equipo en el que se muestran los incrementos que han realizado.
+ 
 Hemos decidido no contar el M2 como una entrega ya que solo se enseña el avance individual del grupo para tener retroalimentación y no se entrega ningún documento.
 
 ### Politica de nombrado e identificacion de los entregables ### 
-Para organizar el verisonado y facilitar su comprensión, el equipo decidió almacenar en una carpeta compartida de Google Drive. Esta carpeta tiene tres directorios, uno por entregable. Cada carpeta contendrá los documentos que se entregaron con el formato de Nombre_del_Archivo-X.Y. Donde X es la versión principal y solo se cambiará si hubo un gran cambio con respecto a la versión anterior y la Y donde indicará el número del cambio a pequeña escala que haya sufrido el documento.
+Para organizar el verisonado y facilitar su comprensión, el equipo decidió almacenar en una carpeta compartida de Google Drive. Esta carpeta tiene tres directorios, uno por entregable. Cada carpeta contendrá los documentos que se entregaron con el formato de **Nombre_del_Archivo(dd/mm/aaaa)-X.Y**. Donde X es la versión principal y solo se cambiará si hubo un gran cambio con respecto a la versión anterior y la Y donde indicará el número del cambio a pequeña escala que haya sufrido el documento.
 
 
 ## Ejercicio de propuesta de cambio ##
