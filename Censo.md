@@ -188,6 +188,44 @@ Por otra parte, en uno de nuestros incrementos, decidimos mejorar el front-end d
 ## Gestión de incidencias ##
 
 ## Gestión del código fuente ##
+Para gestionar el código fuente durante la realización de todo el proyecto de una forma útil y efectiva, se ha decidido seguir entre los distintos equipos que nos integramos la metodología GitFlow.
+
+Debido a que en el mismo repositorio trabajaremos paralelamente 4 equipos distintos, creímos conveniente que cada equipo la adoptase de manera independiente de los demás. Esto es creando una rama a partir de `master` con el nombre del módulo del cual se encargaría cada grupo, en nuestro caso, nuestra rama se llama `censo`.
+
+Esta última rama en cuestión sería usada como rama master en lo que dicta la metodología de GitFlow, y una vez tenga cada equipo completamente terminadas todas las funcionalidades a añadir, se realizaría una pull request a la rama `master` desde la rama `censo` (en nuestro caso), teniendo esta que ser revisada y aprobada por los coordinadores de los otros tres equipos.
+
+De la rama principal de cada módulo, se creará una rama develop tal y como establece la metodología GitFlow, la cual tendrá el nombre en formato `XX/develop` donde:
+
+* `XX` indica las dos primeras letras del módulo al que pertenece dicha rama develop:
+    * CA para Cabina
+    * CE para Censo
+    * VI para visualización
+    * VO para votaciones
+
+En el caso de nuestro equipo, esta rama se denomina `ce/develop` ([enlace a la rama](https://github.com/EGC-Hueznar/decide/tree/ce/develop)).
+
+A partir de las ramas de develop, se crearán todas las ramas donde se desarrollarán las distintas funcionalidades del módulo correspondiente a cada equipo, en nuestro caso, el módulo de censo. Estas funcionalidades estarán especificadas, como se explica en la gestión de las incidencias, en el tablero kanban de cada equipo, imprescindiblemente con un código identificativo y único por cada tarea.
+
+La importancia de estos identificadores es debida a que el nombre de las ramas de desarrollo de las funcionalidades tienen el formato `feature/XX-YYY`, donde:
+
+* `XX` es el código del módulo al que se adscribe la rama creada
+    * CA para Cabina
+    * CE para Censo
+    * VI para visualización
+    * VO para votaciones
+* `YYY` será el número de la issue que se referencia con dicha rama.
+
+Un ejemplo de rama para una funcionalidad de nuestro equipo podría ser `feature/CE-017` ([enlace a la rama](https://github.com/EGC-Hueznar/decide/tree/feature/CE-017)), donde CE-019 debe ser el código de una issue existente en el tablero kanban del proyecto censo ([enlace a la issue referenciada](https://github.com/EGC-Hueznar/decide/issues/5)).
+
+Durante la realización de la funcionalidad, se realizarán los commits que cada persona crea conveniente a su propia rama según la complejidad de la misma y del propio código producido. La única restricción a tener en cuenta con los commits son los mensajes de estos. Los mensajes de los commits deberán seguir la siguiente estructura: CE-YYY: título, donde
+* CE-YYY es el código de la issue con número YYY a la que pertenece la propia rama del commit y
+* título es una muy breve descripción del motivo del motivo y/o contenido del commit en cuestión bien en inglés o español.
+
+Un ejemplo de eso podría ser "CE-021: Added voting types in census" ([enlace al commit](https://github.com/EGC-Hueznar/decide/commit/e4f3a634f0a286203fea7ec4d9962eddd62910d8)).
+
+Una vez la funcionalidad es completamente implementada, la o las personas responsables de realizarla, deben crear una pull request desde la rama en la que se encuentre la funcionalidad ya implementada hacia la rama `ce/develop` y, en caso de existir, deben resolver cualquier conflicto surgido en el proceso. La petición de pull request debe ser revisada para asegurar que el código implementado se corresponde con lo descrito en las funcionalidades a implementar y ser aceptada o denegada por el coordinador del equipo, en este caso [Manuel Cañizares Juan](https://github.com/mancanjua) tal y como se observa en [esta pull request](https://github.com/EGC-Hueznar/decide/pull/281). En el caso en el que la persona que realiza la petición de pull request la realice el propio coordinador, este debe hablar con cualquier otro miembro del equipo para que revise el contenido del código a mergear y acepte o deniegue la petición tal y como haría el coordinador del equipo en cualquier otro caso, como se puede observar en [esta pull request](https://github.com/EGC-Hueznar/decide/pull/284).
+
+De la misma forma que se realizan la ramas para desarrollar las funcionalidades, se crearán las ramas para crear los tests de estas.
 
 ## Gestión de la construcción e integración continua ##
 
