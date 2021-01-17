@@ -15,7 +15,7 @@
 * [Integración con otros equipos](https://github.com/EGC-Hueznar/decide/wiki/Cabina#integraci%C3%B3n-con-otros-equipos)
 * [Descripción del sistema](https://github.com/EGC-Hueznar/decide/wiki/Cabina#descripci%C3%B3n-del-sistema)
 * [Visión global del proceso de desarrollo](https://github.com/EGC-Hueznar/decide/wiki/Cabina#visi%C3%B3n-global-del-proceso-de-desarrollo)
-* [Entorno de desarrollo](https://github.com/EGC-Hueznar/decide/wiki/Visualizaci%C3%B3n#entorno-de-desarrollo)
+* [Entorno de desarrollo](https://github.com/EGC-Hueznar/decide/wiki/Cabina#entorno-de-desarrollo)
 * [Gestión de incidencias](https://github.com/EGC-Hueznar/decide/wiki/Cabina#gesti%C3%B3n-de-incidencias)
 * [Gestión del código fuente](https://github.com/EGC-Hueznar/decide/wiki/Cabina#gesti%C3%B3n-del-c%C3%B3digo-fuente)
 * [Gestión de la construcción e integración continua](https://github.com/EGC-Hueznar/decide/wiki/Cabina#gesti%C3%B3n-de-la-construcci%C3%B3n-e-integraci%C3%B3n-continua)
@@ -316,6 +316,20 @@ module.exports = {
 </pre>
 
 ## Visión global del proceso de desarrollo ##
+Para el desarrollo del proyecto hemos tenido que organizarnos de manera interna y externa. Interna en cuanto a lo que se refiere a incrementos relativos a cabina, tales como la aplicación móvil o el bot de Discord y externa en cuanto a la organización y coordinación con los grupos de otros subsistemas. Para la comunicación se ha usado la aplicación Discord, creando un servidor con los 24 miembros. En el se han creado tantos canales como subsistemas hubiera y uno general en el que se han tratado los temas que nos afectaran a todos.
+
+Al comienzo del proyecto, se realizó una reunión de los coordinadores de todos los subsistemas en el que se definieron una serie de normas básicas como la estructura de enramado del repositorio, los pasos a seguir para crear incidencias o la forma de gestionar estas.
+Se han utilizado las siguientes herramientas:
+
+- GitHub: utilizado para almacenar nuestro repositorio git, crear incidencias y gestionarlas mediante Github Projects. En este se han creado tantos proyectos como subsistemas implicados.
+
+- Travis: se ha configurado en cada rama del proyecto para que en cada push que se hiciera se ejecutaran las pruebas realizadas por cada grupo. Gracias a esto, podemos comprobar que no haya conflictos con otros módulos al cambiar algún elemento y poder revisar de manera más fácil que un pull request no afecte negativamente a otros módulos.
+
+- Codacy: esta herramienta nos permite analizar la calidad del código en cada push correspondiente, generando una serie de métricas como los code smells que nos facilitan la refactorización posterior.
+
+- Heroku: se ha utilizado para realizar el despliegue a la nube de la aplicación decide. Se han creado dos aplicaciones en heroku; una para el despliegue de decide y otra para el bot de Discord. El coordinador de cada grupo es el encargado de configurarla, siempre con la ayuda de los demás integrantes si la requiriese.
+
+
 
 ## Entorno de desarrollo ##
 
