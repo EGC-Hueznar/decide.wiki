@@ -251,6 +251,69 @@ Durante toda la realización del proyecto, se podrán crear ramas de hotfix para
 Un ejemplo de esta rama podría ser `hotfix/CE-029` ([enlace a la rama](https://github.com/EGC-Hueznar/decide/tree/hotfix/CE-029)).
 
 ## Gestión de la construcción e integración continua ##
+En este apartado describiremos las herramientas que se han utilizado en el proceso de construcción e integración, las cuales son _Codacy, Github, Heroku y Travis._ 
+A continuación, se explicarán las herramientas en el orden que se han ido utilizando durante el desarrollo.
+
+**GitHub**
+
+Explicaremos en esta sección como se ha utilizado la herramienta de control de versiones y repositorio de código fuente GitHub.
+
+Al inicio del proceso de desarrollo se creó un proyecto base a partir del proporcionado por la asignatura, de manera que se realizó un “fork” sobre dicho repositorio sobre el cual los equipos empezaron a trabajar. Para que cada equipo pudiese trabajar en sus funcionalidades a implementar, se realizó una rama “`XX/develop`” (siendo “`XX`” la etiqueta de cada equipo, en nuestro caso al ser censo la llamamos “CE”) para cada uno de los equipos, de esta manera la implementación iba siendo secuencial y por partes.
+
+Siguiendo esta política, cada vez que un integrante de un equipo va a realizar una nueva implementación, se crea una rama (del tipo “`feature/CE-XX`” correspondiéndose con la "issue" que había sido creada anteriormente en GitHub) a partir de la de su equipo, crea dicho incremento y finalmente sube su rama, gestionando los posibles conflictos que pudiera haber en ella.
+Hecho esto se notifica al coordinador del equipo para que autorice dicho cambio y autorice el “merge” en la rama “develop” del equipo, comprobando previamente que realmente no existen errores ni conflictos de los cambios subidos con respecto a la implementación que ya existía en la rama principal.  
+En esta herramienta podemos ver los distintos cambios que ha ido sufriendo la aplicación para tener un control de versiones de la aplicación y ver el historial en el tiempo de cada una de las implementaciones y las adaptaciones de estas.
+
+**Travis**
+
+Explicaremos en esta sección como se ha utilizado la herramienta de pruebas Travis.
+
+Al inicio de la integración de Travis se realizó una reunión entre los coordinadores de los equipos para configurar la herramienta y tomar decisiones respecto a esta, la cual finalmente sería configurada en cada rama de cada equipo.
+
+Esta herramienta funciona de manera que cada vez que se realiza un “push” o subida, se realizan las pruebas automáticamente y dichos resultados se pueden consultar después de dicho “push” al realizarse la build en Travis y que este realice las pruebas pertinentes incluidas en nuestro subsistema.
+
+El modo de funcionamiento era el siguiente:
+1. Cuando se hace una nueva implementación se comprueba que la build que realiza Travis es correcta
+2. En caso de que se produzca algún tipo de error se debe corregir y hacer una nueva subida señalando en el “commit” que se ha realizado la corrección del error previo.
+3. Una vez hecho el “push” de este último “commit”, Travis volverá a realizar las pruebas pertinentes y notificará el resultado. En caso de que el resultado sea de nuevo erróneo, se repetirán los pasos anteriores hasta que finalmente la build de Travis sea correcta y sin errores.
+
+**Codacy**
+
+Explicaremos en esta sección como se ha utilizado la herramienta de calidad de código fuente Codacy.
+
+Al inicio de la integración de Codacy se realizó una reunión entre los coordinadores de los equipos para configurar la herramienta y tomar decisiones respecto a esta, la cual finalmente sería configurada de manera que la herramienta mediría la calidad del código en cada una de las subidas de cada subsistema que se realicen durante el desarrollo. 
+
+Al realizar subidas y realizar las build en Travis se produce un nuevo análisis del código fuente en la herramienta de Codacy sobre la rama subida. Tras la configuración de la herramienta los coordinadores establecieron los requisitos mínimos a cumplir por una build que ha sido creada en Codacy. 
+La herramienta devuelve una serie de parámetros que indican como ha sido el resultado de esa build, estos son:
+-	Grade: Indica la calidad general de la build realizada.
+-	Coverage: Nos indica la cantidad de código fuente que ha sido cubierto por las pruebas realizadas en el proyecto.
+-	Duplication: Nos indica la cantidad de código duplicado en el proyecto.
+-	Complex: Nos indica la cantidad de ficheros complejos considerados por Codacy.
+-	Issues: La cantidad de problemas encontrados en el código fuente comparándolo con los errores que existen en los proyectos habitualmente dentro de la industria de software.
+
+Visto los parámetros anteriores se establecieron unos criterios a cumplir en cada uno para que los resultados fueran válidos.
+
+-	Grade (Nota) debería ser superior a “C” para que se considere que la build realizada es válida.
+-	Coverage (Código cubierto) Se estableció que debe ser superior al 60%.
+-	Duplication (Código duplicado) Se estableció que debe ser menor al 10%.
+-	Complex (Ficheros complejos) Se estableció que debe ser inferior al 10%.
+-	Issues (Problemas de código) Se estableció que debe ser inferior al 50% aunque lo ideal es aproximadamente un 20% o menor que este.
+
+La manera de proceder con Codacy en caso de errores es similar a lo explicado con la herramienta Travis, en caso de que no se cumpliesen con los requisitos se debe de corregir sobre la misma rama y para ello se tomarán los datos aportados por Codacy sobre el análisis realizado para una vez vistos estos volver a subir y comprobar que todo funciona como se ha establecido. 
+
+**Heroku**
+
+Explicaremos en esta última sección como se ha utilizado la herramienta de despliegue, Heroku.
+
+Como con el resto de las herramientas vistas anteriormente, se realizó una reunión con los coordinadores para ver como se iba a configurar el despliegue de la aplicación desarrollada mediante esta herramienta, Heroku.
+
+Se decidió que el despliegue se realizaría una vez que todos los equipos hubiesen integrado correctamente su implementación y realizadas las pruebas con suficiente complejidad y profundidad.
+
+La configuración con Heroku está explicada anteriormente por lo que pasaremos a ver su integración.
+
+Una vez que la aplicación esta desplegada cada equipo realiza pruebas manuales dentro de la web, realizando las operaciones que se han implementado durante el proceso de desarrollo, con el fin de comprobar que la integración ha sido correcta y que no hay errores.
+En caso de que en un futuro se hiciesen nuevas funcionalidades para la aplicación web, se volvería a desplegar la aplicación con los cambios siguiendo los pasos de configuración vistos. Además, las implementaciones deben ser aprobadas y comprobadas con su funcionamiento en conjunto.
+
 
 ## Gestión de liberaciones, despliegue y entregas ##
 
