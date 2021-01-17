@@ -648,7 +648,7 @@ El equipo de cabina tuvo un total de tres entregas. La primera, **M0**, consiste
 Hemos decidido no contar el M2 como una entrega ya que solo se enseña el avance individual del grupo para tener retroalimentación y no se entrega ningún documento.
 
 ### Politica de nombrado e identificacion de los entregables ### 
-Para organizar el verisonado y facilitar su comprensión, el equipo decidió almacenar en una carpeta compartida de Google Drive. Esta carpeta tiene tres directorios, uno por entregable. Cada carpeta contendrá los documentos que se entregaron con el formato de **Nombre_del_Archivo(dd/mm/aaaa)-X.Y**. Donde X es la versión principal y solo se cambiará si hubo un gran cambio con respecto a la versión anterior y la Y donde indicará el número del cambio a pequeña escala que haya sufrido el documento.
+Para organizar el verisonado y facilitar su comprensión, el equipo decidió almacenar en una carpeta compartida de Google Drive. Esta carpeta tiene tres directorios, uno por entregable. Cada carpeta contendrá los documentos que se entregaron con el formato de **Nombre_del_Archivo(dd/mm/aaaa)-X.Y**. Donde X es la versión principal y solo se cambiará si hubo un gran cambio con respecto a la versión anterior y la Y donde indicará el número del cambio a pequeña escala que haya sufrido el documento. En cuanto a la release, se ha creado una rama (releaseM3)[https://github.com/EGC-Hueznar/decide/tree/releaseM3] que tiene el contenido de la primera versión funcional del proyecto.
 
 
 ## Ejercicio de propuesta de cambio ##
