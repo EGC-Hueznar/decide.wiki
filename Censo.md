@@ -559,11 +559,22 @@ Como con el resto de las herramientas vistas anteriormente, se realizó una reun
 
 Se decidió que el despliegue se realizaría una vez que todos los equipos hubiesen integrado correctamente su implementación y realizadas las pruebas con suficiente complejidad y profundidad.
 
-La configuración con Heroku está explicada anteriormente por lo que pasaremos a ver su integración.
+La configuración con Heroku es la siguiente: Se acuerda la creación de un proyecto dentro de la web para desplegar la aplicación, dicho proyecto web será desplegado solo con la rama `ce/develop` y no con las ramas de nuevas implementaciones.
+Dicho despliegue será usado también para realizar pruebas manuales ya una vez desplegada la aplicación.
 
 Una vez que la aplicación esta desplegada cada equipo realiza pruebas manuales dentro de la web, realizando las operaciones que se han implementado durante el proceso de desarrollo, con el fin de comprobar que la integración ha sido correcta y que no hay errores.
 En caso de que en un futuro se hiciesen nuevas funcionalidades para la aplicación web, se volvería a desplegar la aplicación con los cambios siguiendo los pasos de configuración vistos. Además, las implementaciones deben ser aprobadas y comprobadas con su funcionamiento en conjunto.
 
+
+**Docker**
+
+Explicaremos en esta última sección como se ha utilizado la herramienta de despliegue, Docker.
+
+Se decidió que el despliegue para probar cada implementación se haría en local.
+
+Para ello se realiza en una carpeta de docker y se ejecuta, dichos archivos son modificados respectos a la primera versión incluida en la plantilla de la asignatura. Una vez ejecutada la aplicación se puede acceder desde la consola.
+
+Esto se utiliza para el despliegue en local ya que para el despliegue remoto, como hemos comentado, utilizamos Heroku.
 
 ## Gestión de liberaciones, despliegue y entregas ##
 
