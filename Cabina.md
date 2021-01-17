@@ -380,9 +380,9 @@ La incidencia pasará por tres etapas en su ciclo de vida. Estas serán:
 
 Por último, se tratará el tema de la resolución de las incidencias. Este proceso, incluye varios apartados explicados anteriormente. Para que una incidencia esté resuelta se deben de cumplir varios requisitos:
 
-    * Lo más básico, que el incremento, el hotfix, el cambio, funcionen correctamente o que simplemente sea correcto, en el caso de la documentación. Esto será juzgado por un miembro del equipo de desarrollo, que probará que el objetivo de la incidencia funcione o sea correcto. Una vez este miembro revise los cambios, deberá indicarlo y podrá aplicar el desarrollo de la incidencia.
+* Que el incremento, el hotfix, el cambio, funcionen correctamente o que simplemente sea correcto, en el caso de la documentación. Esto será juzgado por un miembro del equipo de desarrollo, que probará que el objetivo de la incidencia funcione o sea correcto. Una vez este miembro revise los cambios, deberá indicarlo y podrá aplicar el desarrollo de la incidencia.
 
-    * Tras este paso, la incidencia será marcada como “Done”, o realizada. Con esto terminará el ciclo de vida de la incidencia.
+* Tras este paso, la incidencia será marcada como “Done”, o realizada. Con esto terminará el ciclo de vida de la incidencia.
 
 A continuación, se detallará el procedimiento de las incidencias externas.
 
