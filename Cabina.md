@@ -331,10 +331,14 @@ Una vez se han creado las incidencias, se procede a la creación de la rama corr
 Tras finalizar la incidencia, se crearía un pull request hacia la rama develop correspondiente al subsistema que debería revisar y aprobar el coordinador del grupo. Una vez este diera el visto bueno se haría el merge a la rama develop.
 
 Para el desarrollo de los incrementos se han utilizado las siguientes herramientas:
-**GitHub:** esta herramienta perteneciente a Microsoft es utilizado para almacenar nuestro repositorio git, para crear incidencias y posteriormente gestionarlas mediante Github Projects. En este se han creado tantos proyectos como subsistemas implicado tal y como se ha explicado previamente. También permite crear pull requests y seleccionar reviewers que revisen si es correcto o no.
-**Travis:** se ha configurado en cada rama del proyecto para que en cada push que se hiciera se ejecutaran las pruebas realizadas por cada grupo. Gracias a esto, podemos comprobar que no haya conflictos con otros módulos al cambiar algún elemento y poder revisar de manera más fácil que un pull request no afecte negativamente a otros módulos.
-**Codacy:** esta herramienta nos permite analizar la calidad del código en cada push correspondiente, generando una serie de métricas como los code smells que nos facilitan la refactorización posterior.
-**Heroku:** se ha utilizado para realizar el despliegue a la nube de la aplicación decide. Se han creado dos aplicaciones en heroku; una para el despliegue de decide y otra para el bot de Discord. El coordinador de cada grupo es el encargado de configurarla, siempre con la ayuda de los demás integrantes si la requiriese.
+
+- **GitHub:** esta herramienta perteneciente a Microsoft es utilizado para almacenar nuestro repositorio git, para crear incidencias y posteriormente gestionarlas mediante Github Projects. En este se han creado tantos proyectos como subsistemas implicado tal y como se ha explicado previamente. También permite crear pull requests y seleccionar reviewers que revisen si es correcto o no.
+
+- **Travis:** se ha configurado en cada rama del proyecto para que en cada push que se hiciera se ejecutaran las pruebas realizadas por cada grupo. Gracias a esto, podemos comprobar que no haya conflictos con otros módulos al cambiar algún elemento y poder revisar de manera más fácil que un pull request no afecte negativamente a otros módulos.
+
+- **Codacy:** esta herramienta nos permite analizar la calidad del código en cada push correspondiente, generando una serie de métricas como los code smells que nos facilitan la refactorización posterior.
+
+- **Heroku:** se ha utilizado para realizar el despliegue a la nube de la aplicación decide. Se han creado dos aplicaciones en heroku; una para el despliegue de decide y otra para el bot de Discord. El coordinador de cada grupo es el encargado de configurarla, siempre con la ayuda de los demás integrantes si la requiriese.
 
 A continuación, se mostrará paso a paso el procedimiento interno que llevaría el equipo en el caso de que se proponga un cambio en el sistema desarrollado:
 
