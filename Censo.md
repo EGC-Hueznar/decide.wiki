@@ -251,7 +251,9 @@ Para desplegar el proyecto es necesario utilizar un sistema operativo Linux, y s
 
 2. Acceder a la carpeta decide, crear un entorno virtual y activarlo
    > cd decide
+
    > python3 -m venv [nombre del entorno, p.e. “egc”]
+
    > source [nombre del entorno, p.e. “egc”]/bin/activate
 
 3. Acceder a la edición del archivo requirements.txt.
@@ -285,7 +287,9 @@ Para desplegar el proyecto es necesario utilizar un sistema operativo Linux, y s
 
 8. Crear un nuevo usuario y una nueva base de datos.
    > psql -c “create user [nombre del usuario] with password ‘[contraseña]’”
+
    > psql -c “create database [nombre de la BD] owner [nombre del usuario]”
+
    > exit
 
 9. Acceder a la carpeta decide y copiar el archivo local_settings.example.py en un nuevo archivo llamado local_setings.py
@@ -300,6 +304,7 @@ Para desplegar el proyecto es necesario utilizar un sistema operativo Linux, y s
 
 13. Migrar la BD y crear un super usuario
    > ./manage.py migrate
+
    > ./manage.py createsuperuser
 
 14. Desplegar el servidor local
@@ -309,10 +314,10 @@ Si todo va bien, tendremos desplegado el servidor local y podremos entrar al adm
 
 Para poder acceder a la importación de censos con LDAP, necesitarás visitar diferentes direcciones en función de qué tipo de votación pertenece el censo:
 
-Tipo “votación”: “http://localhost:8000/census/addLDAPcensusVotacion”
-Tipo “binaria”: “http://localhost:8000/census/addLDAPcensusBinaria”
-Tipo “preferencia”: “http://localhost:8000/census/addLDAPcensusPreferencia”
-Tipo “múltiple”: “http://localhost:8000/census/addLDAPcensusMultiple”
+* Tipo “votación”: “http://localhost:8000/census/addLDAPcensusVotacion”
+* Tipo “binaria”: “http://localhost:8000/census/addLDAPcensusBinaria”
+* Tipo “preferencia”: “http://localhost:8000/census/addLDAPcensusPreferencia”
+* Tipo “múltiple”: “http://localhost:8000/census/addLDAPcensusMultiple”
 
 Para poder acceder a la importación de censos por excel, necesitarás acceder a la URL ”http://localhost:8000/census/template/import.html”
 
@@ -328,15 +333,21 @@ Para poder visualizar la interfaz de administración y gestionar el censo de las
 
 1. Acceder al directorio decide>booth>decide-react
    > cd decide (si no estamos ya en ese directorio)
+
    > cd booth
+
    > cd decide-react
+
 2. Instalar NodeJS (https://nodejs.org/es/)
 3. Instalar las dependencias necesarias. 
    > npm install
+
 4. Instalar expo
    > npm install --global expo-cli
+
 5. Montar el front-end sobre el servidor local desplegado.
    > expo build:web
+
 6. Acceder a la web donde podemos visualizar la interfaz mediante “http://localhost:8000/booth”
 7. Iniciar sesión con algún usuario de los existentes en la BD que tenga permisos de administración.
 8. ¡Listo! Navega por la web para obtener información sobre los usuarios y votaciones almacenadas en el backend y añadir nuevos usuarios al censo de una votación.
