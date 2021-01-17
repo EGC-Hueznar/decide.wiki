@@ -199,7 +199,7 @@ En la siguiente tabla, se muestran de forma ordenada datos de cada integrante so
 |       Arroyo Aponte, Fco Antonio       | 70:00 | 7 | 266 | 6 | 10 | Post-procesado de votaciones |
 |          Cruz Martínez, Carlos         | 71:30 | 5 | 287 | 6 | 9 | Implementación de votaciones binarias |
 |           Gómez Pérez, Álvaro          | 68:30 | 6 | 275 | 7 | 9 | Implementación de votaciones múltiples |
-|                **Total**               | 421:15 | 32 | 1.636 | 38 | 48 | 6 incrementos |
+|                **Total**               | **421:15** | **32** | **1.636** | **38** | **48** | **6 Incrementos** |
 
 *El número de commit's es reducido debido a que todas las funcionalidades que se subían al repositorio remoto una vez estábamos seguros de que funcionaban correctamente, se habían integrado correctamente con los otros módulos y que la funcionalidad se había completado entera*
 ## Integración con otros equipos ##
