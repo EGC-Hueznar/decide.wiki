@@ -323,6 +323,9 @@ Tras este paso, se crearán la rama o ramas necesarias para implementar la funci
 
 Una vez creada esta rama, comenzaría la implementación del código necesario para la funcionalidad. Para ello, se ejecutaría el comando "git pull origin" y "git checkout <NOMBRE DE LA RAMA>".
 
+![Checkout de la rama](https://hdvirtual.us.es/discovirt/index.php/s/6DBxAMTHBZ4g88A/preview) 
+
+Tras finalizar finalizar la escritura del código, se lanzarían los test de la aplicación para comprobar que la funcionalidad funciona correctamente. Una vez comprobado que no existan errores, se realizaría un commit con los cambios realizados.  El formato del commit es el descrito anteriormente en este documento, siendo "VI-XXX <TITULO DESCRIPTIVO>".
 
 
 ## Conclusiones y trabajo futuro ##
