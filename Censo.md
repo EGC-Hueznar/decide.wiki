@@ -669,6 +669,8 @@ Con el fin de normalizar el trabajo entre todos los equipos se han seguido las s
 - Se empieza por una versión estándar v1.0, que se irá incrementando en su segundo dígito cada vez que se realicen versiones con pequeños cambios y el primer dígito en caso que el entregable tenga un cambio mas significativo.
 - La fecha será la fecha del cierre de versión.
 
+Ya que el proyecto se basa en un fork del proyecto Decide de Wadobo, y este tiene una licencia "GNU Afuera General Pública License v3. 0", hemos adoptado la misma licencia software. 
+
 ## Ejercicio de propuesta de cambio ##
 En primer lugar, y después de una reunión entre los miembros del equipo, accederíamos al repositorio del proyecto en GitHub, donde se crearía una issue con el código y una breve descripción de la tarea, además de asignar esa tarea a uno o varios miembros del equipo.
 
