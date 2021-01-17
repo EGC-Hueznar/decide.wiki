@@ -617,8 +617,8 @@ El siguiente paso será realizar un push de los cambios haciendo click en el ico
 
 ![image](https://hdvirtual.us.es/discovirt/index.php/s/w6NBWdT86Woe5Ts/preview)
 
-Antes de dar la tarea por finalizada, habrá que comprobar en la herramienta de integración continua Travis que no se produce ningún error cuando se hace push de los cambios. Si se reportases errores, deberán solucionarse. 
-Posteriormente, deberá comprobarse en la herramienta Codacy la calidad del código fuente. Las líneas de código que se han generado durante la tarea deberán cumplir una serie de requisitos en cuanto a complejidad, duplicidad del código o cobertura. De nuevo, en el caso de que no se cumplan estos criterios, se realizarán los cambios necesarios para que tanto Travis como Codacy arrojen los resultados que se esperan. En nuestro caso Travis no ha ejecutado correctamente la builds, por lo que es un aspecto que intentaremos mejorar aunque no ha sido un factor decisivo para realizar los merge.
+Antes de dar la tarea por finalizada, habrá que comprobar en la herramienta de integración continua Travis los errores que se producen cuando se hace push de los cambios.
+Posteriormente, deberá comprobarse en la herramienta Codacy la calidad del código fuente. Las líneas de código que se han generado durante la tarea deberán cumplir una serie de requisitos en cuanto a complejidad, duplicidad del código o cobertura. De nuevo, en el caso de que no se cumplan estos criterios, se tendrán en cuenta los cambios necesarios en el futuro para que tanto Travis como Codacy arrojen los resultados que se esperan. En nuestro caso Travis no ha ejecutado correctamente la builds, por lo que es un aspecto que intentaremos mejorar aunque no ha sido un factor decisivo para realizar los merge.
 
 Para realizar el pull request e integrar los cambios en la rama ce/develop, es necesario entrar en nuestro proyecto y en la rama en la que hemos trabajado en GitHub.
 
