@@ -104,7 +104,7 @@
 | [Pazos Sardella, Nicolás](https://github.com/nicpazsar) | 69 | 16 | 504 | 8 | 16 | Migración de la interfaz a React, creación del bot para Discord y creación del filtro de votaciones | 
 | [Rosa Rodríguez, Francisco Javier](https://github.com/frarosrod2) | 68:15 | 18 | 550 | 9 | 15 | Migración de la interfaz a React, creación del bot para Discord y creación del filtro de votaciones | 
 | [Santos Domínguez, Iván](https://github.com/ivasandom) | 67:30 | 27 | 328 | 11 | 8 | Migración de la interfaz a React, implementación del modo oscuro y creación del filtro de votaciones | 
-| **TOTAL** | - | 139 | 3318 | 54 | 78 | 5 incrementos |
+| **TOTAL** | 438:15 | 139 | 3318 | 54 | 78 | 5 incrementos |
 
 Para recopilar los commits y líneas de código de cada miembro del grupo se ha utilizado el comando git fame excluyendo los cambios en el 'package-lock.json'. El comando es el siguiente: **git fame --excl=package-lock.json\|sjcl.js**.
 
