@@ -586,6 +586,13 @@ Para las incidencias externas, se seguirá el siguiente flujo de trabajo:
 
 Un ejemplo de incidencia interna es la incidencia [CE-021](https://github.com/EGC-Hueznar/decide/issues/216), en la cual puede observarse que el creador de la misma es un miembro del equipo de votaciones.
 
+Siempre que pueda existir el trabajo pararlelo entre dos incidencias por una misma persona o se haya de empezar una nueva incidencia, se deberá seguir el siguiente criterio de prioridad para resolver las incidencias:
+1. Peticiones de otros equipos
+2. Incidencias marcadas con la etiqueta `bug`
+3. Incidencias marcadas con la etiqueta `enhancement`
+4. Incidencias marcadas con la etiqueta `testing`
+5. Incidencias marcadas con la etiqueta `documentation`
+
 ## Gestión del código fuente ##
 Para gestionar el código fuente durante la realización de todo el proyecto de una forma útil y efectiva, se ha decidido seguir entre los distintos equipos que nos integramos la metodología GitFlow.
 
