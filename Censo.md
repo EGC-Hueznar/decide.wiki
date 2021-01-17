@@ -383,3 +383,26 @@ Después de realizar el merge con la rama ce/develop, Travis ejecutará otra bui
 Por último, los aspectos relativos al despliegue pueden consultarse en el apartado “Gestión de liberaciones, despliegue y entregas” de este mismo documento.
 
 ## Conclusiones y trabajo futuro ##
+
+
+Tras la finalización del proyecto se han sacado una serie de conclusiones sobre el mismo y el proceso que se ha pasado en la realización de este.
+
+-	Los problemas iniciales respecto al horario de reuniones se han ido resolviendo con el paso del tiempo, ya que al inicio no se conocían los horarios de cada uno, pero finalmente se ha resuelto tomando distancia entre la fijación de una fecha de reunión, dicha reunión y el entregable correspondiente. De esta manera finalmente se optó por una reunión cada ciertos días en caso de disponibilidad y un trabajo previo realizado por parte de cada miembro.
+-	El trabajo se empezó a desarrollar más tarde de lo previsto debido a que la tecnología era novedosa y tuvimos que pasar por un proceso de aprendizaje.
+-	La integración entre grupos fue novedosa y dificultaba nuestro trabajo al inicio ya que no conocíamos los conceptos de integración entre equipos que se introducen en la asignatura. Con el paso del tiempo hemos solventado y aceptado esos conocimientos de manera que finalmente se nos ha hecho cómoda la mecánica de trabajo de varios grupos.
+-	El uso de GitHub nos facilitó la manera de trabajar, ya que Git es una herramienta que ya habíamos utilizado ampliamente todos los integrantes del grupo y nos fue sencillo manejarnos con ella en el proceso de desarrollo.
+-	El uso de Django fue difícil para algunos de los miembros al principio ya que era totalmente desconocido y novedoso, pero finalmente hemos terminado por conocer esta tecnología sumamente interesante.
+-	 El uso de Travis y Codacy lo aceptamos de buena manera desde el inicio ya que vimos una nueva manera de controlar nuestro código e implementación.
+-	El uso de un SO distinto al habitual en la mayoría de nosotros nos fue complicado al inicio, pero finalmente también nos ha servido para conocer más de estos SO de software libre. 
+
+Visto todo lo anterior tenemos una serie de ideas para mejoras en el futuro para trabajar en equipo o añadir funciones nuevas a lo ya implementado.
+
+Hemos comentado la novedad que nos suponía Django y el proyecto Decide de votación electrónica. Al inicio nos fue difícil adaptarnos ya que algunos integrantes no había trabajo con Python y otros no había trabajado con Django aunque si conocían Python. Este hecho nos dificultó el inicio ya que tuvimos que pasar por un proceso de aprendizaje que no tuvimos en cuenta que podía ser más largo. Nos pareció que era abstracto y por ello el aprendizaje al inicio fue más lento.
+
+Una propuesta de mejora sería pasar por un proceso de aprendizaje previo para el que no conozca el SO que va a utilizar. Nos parece interesante utilizar y aprender nuevas tecnologías y sobre todo software libre, por lo cual, aunque el inicio fue difícil la configuración de estos, hemos terminado acostumbrándonos a ellos como para trabajar fuera de maquinas virtuales y tener toda la potencia del hardware en un solo SO anfitrión y no virtualizado.
+
+En relación con la anterior, debido a que es posible que no se pueda pasar por dicho proceso de aprendizaje, se considera una buena opción tener una configuración disponible para trabajar con otros SO como Windows o MacOS, de manera que aquellas personas que no puedan aprender de otros por falta de tiempo puedan trabajar desde el SO que están más habituados. 
+
+La organización del equipo pese a que ha sido correcta puede mejorar y realizar más reuniones para aclarar temas concretos, se podrían hacer reuniones de corta duración para que cada integrante del equipo explique en que ha estado trabajando y todos tengan conocimientos prácticamente actualizados diariamente sobre como avanza cada compañero y como avanza a su vez el proyecto.
+
+A pesar de todas estas propuestas para mejorar en un futuro, creemos que el trabajo que ha hecho el equipo ha sido bueno. La comunicación ha sido fluida y hemos conseguido los objetivos planteados.  
