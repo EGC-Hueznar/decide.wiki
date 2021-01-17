@@ -607,7 +607,7 @@ Para el despliegue en Docker, se accede a la carpeta homónima y se ejecuta el c
 
 A continuación, deberemos ejecutar otro comando para poder lanzar el bot de Discord en segundo plano de forma que siempre esté en espera para responder las llamadas que se hagan sin tener que para el resto del sistema. El comando es el siguiente:
 
-“docker exec -it decide_web nohup node ./booth/discord-bot/index.js &”
+``docker exec -it decide_web nohup node ./booth/discord-bot/index.js &``
 
 Finalmente, para el despliegue remoto de la aplicación de ha hecho uso de la plataforma Heroku. Una vez más, deberemos de configurar su despliegue. Para ello, hemos creado un archivo Procfile, donde se indican los pasos que Heroku debe seguir para su despliegue. Además, se ha modificado el archivo settings.py para que el sistema reconozca su nueva URL y se han añadido nuevas dependencias en el archivo “requirements.txt”. Una vez lanzada la aplicación, el sistema no responde correctamente debido a que la opción gratuita que nos ofrece tiene un Dyno muy limitado. Debido a esto, decidimos que el bot de Discord corriese en un despliegue aparte, para que de esta manera, no tuviese que encargarse de dos tareas a la vez. Por tanto, se ha repetido todo el proceso pero en esta ocasión solo con el subsistema discord-bot del módulo de cabina. En este caso hemos tenido que añadir una variable de entorno en Heroku, configurar su buildpack a node.js, cambiar la URL a la que hará las consultas a la de Heroku  donde corre nuestro despliegue, añadir una configuración worker en el Procfile y seleccionarla desde el Resource del Dyno habiendo subido estos cambios previamente.
 Proces de Entrega.
