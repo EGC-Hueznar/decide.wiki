@@ -666,11 +666,22 @@ Seguidamente, el integrante del módulo que ha realizado el push solicitará el 
 Por último, el revisor deberá cerrar la issue perteneciente a la rama que se ha mergeado, la cuál se moverá a la columna "Done".
 
 ## Conclusiones y trabajo futuro ##
+A continuación se expondrán las conclusiones obtenidas divididas en pros y contras: 
 **PROS:**
 * Utilización del método de programación por parejas. Gracias a esto la productividad se ha visto aumentada considerablemente.
 * Correcta gestión del código fuente. Esto es, se ha seguido la estrategia de uso y sintaxis de ramas, issues y commits tal y como se estableció al principio del proyecto junto a los demás grupos.
 * Disponibilidad horaria. Al haber seguido durante este cuatrimestre una metodología de docencia online, ha habido una mayor disponibilidad por parte de los miembros del equipo, debido a que nos hemos ahorrado tiempo de desplazamiento a la facultad.
 
 
-**CONS:**
+**CONTRAS:**
 * Puesta al día con los demás equipos. Desde el inicio del proyecto no se ha ido actualizando mediante reuniones entre módulos la funcionalidad que se ha ido añadiendo. Esto se hizo en la etapa final y, por lo tanto, surgieron problemas de integración que se tuvieron que solucionar y se pudieron haber evitado de haber estado al tanto del trabajo de los demás equipos en todo momento.
+
+**TRABAJO FUTURO:**
+Como posibles implementaciones futuras al proyecto tenemos en mente varias ideas que ampliarían la funcionalidad el mismo. Son las siguientes:
+- Implementación de nuevas interfaces dentro de cabina para los distintos tipos de votaciones (no se ha realizado porque se necesitaba el trabajo de otros módulos).
+- Realización de un bot en Telegram con la misma funcionalidad que en Discord.
+- Opción de compartir enlace en las principales redes sociales tras realizar una votación, en el que se anime a más usuarios a utilizar la plataforma.
+- Traducción de los textos de la interfaz de cabina para que exista mayor accesibilidad.
+
+
+
