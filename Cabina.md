@@ -344,21 +344,21 @@ A continuación, se mostrará paso a paso el procedimiento interno que llevaría
 
 A continuación, se mostrará paso a paso el procedimiento interno que llevaría el equipo en el caso de que se proponga un cambio en el sistema desarrollado:
 
-1-	Una vez el equipo que vaya a realizar la petición de cambio haya estudiado la viabilidad del cambio, este se comunicará con el representante de nuestro equipo utilizando cualquier vía posible. Se explicará el porqué del cambio, y como se ha de realizar.
+1. Una vez el equipo que vaya a realizar la petición de cambio haya estudiado la viabilidad del cambio, este se comunicará con el representante de nuestro equipo utilizando cualquier vía posible. Se explicará el porqué del cambio, y como se ha de realizar.
 
-2-	Tras esto, nuestro representante explicará el cambio que va a ser propuesto. El equipo deberá debatir si este cambio es posible o no. Si se llega a la conclusión que es posible, se desarrolla la idea de como será implementado el cambio. Tras dar el visto bueno, se pondrá en contacto con el representante que pidió el cambio para comunicarle que el cambio sigue adelante.
+2. Tras esto, nuestro representante explicará el cambio que va a ser propuesto. El equipo deberá debatir si este cambio es posible o no. Si se llega a la conclusión que es posible, se desarrolla la idea de como será implementado el cambio. Tras dar el visto bueno, se pondrá en contacto con el representante que pidió el cambio para comunicarle que el cambio sigue adelante.
 
-3-	A continuación, el coordinador del otro equipo creará una incidencia, o issue en inglés, en nuestro tablero, en la etapa “Pendiente de Aceptación”. Esta incidencia estará pendiente de revisión.
+3. A continuación, el coordinador del otro equipo creará una incidencia, o issue en inglés, en nuestro tablero, en la etapa “Pendiente de Aceptación”. Esta incidencia estará pendiente de revisión.
 
-4-	Una vez formalizada la petición de cambio, se realizará otra reunión en la que se revisará la issue y se preparará a los miembros que vayan a trabajar sobre ella. Esta reunión tiene que acabar con la petición de cambio totalmente revisada y asignada a los compañeros de trabajo correspondientes. Esta asignación se basará en los conocimientos, en la presente disponibilidad de los miembros y en mayor parte al incremento al que afecte. Este último requisito será el que decidirá al miembro en mayor parte, ya que es el más apropiado para el trabajo es que el que conoce el incremento trabajado.
+4. Una vez formalizada la petición de cambio, se realizará otra reunión en la que se revisará la issue y se preparará a los miembros que vayan a trabajar sobre ella. Esta reunión tiene que acabar con la petición de cambio totalmente revisada y asignada a los compañeros de trabajo correspondientes. Esta asignación se basará en los conocimientos, en la presente disponibilidad de los miembros y en mayor parte al incremento al que afecte. Este último requisito será el que decidirá al miembro en mayor parte, ya que es el más apropiado para el trabajo es que el que conoce el incremento trabajado.
 
-5-	En la etapa de desarrollo, los miembros trabajarán la sobre la petición de cambio de igual manera que se trabajaría si fuera un cambio en nuestro propio trabajo. Por lo tanto, se seguirán las mismas guías y la metodología de trabajo no cambiaría.
+5. En la etapa de desarrollo, los miembros trabajarán la sobre la petición de cambio de igual manera que se trabajaría si fuera un cambio en nuestro propio trabajo. Por lo tanto, se seguirán las mismas guías y la metodología de trabajo no cambiaría.
 
-6-	Una vez terminado el desarrollo de la petición, se escribirá un pequeño documento explicando de forma breve y concisa los cambios realizados y afectan al sistema. Esto ayuda a los demás miembros a entender como interpretar los cambios y más adelante a utilizarlos o modificarlos.
+6. Una vez terminado el desarrollo de la petición, se escribirá un pequeño documento explicando de forma breve y concisa los cambios realizados y afectan al sistema. Esto ayuda a los demás miembros a entender como interpretar los cambios y más adelante a utilizarlos o modificarlos.
 
-7-	El último paso sería el comunicado de que el cambio se ha realizado correctamente. Tras esto, nuestro cambio se sometería a una revisión para comprobar que cumple los requisitos pedidos.
+7. El último paso sería el comunicado de que el cambio se ha realizado correctamente. Tras esto, nuestro cambio se sometería a una revisión para comprobar que cumple los requisitos pedidos.
 
-8-	Este paso sería variable, ya que ocurre cuando el cambio no cumple los requisitos u objetivos pedidos. En este caso se tendría que realizar una nueva incidencia para la corrección de la petición de cambio. Se repetiría el mismo proceso que se ha llevado a cabo desde el principio, repitiendo este las veces que sea necesario hasta que el trabajo esté realizado correctamente.
+8. Este paso sería variable, ya que ocurre cuando el cambio no cumple los requisitos u objetivos pedidos. En este caso se tendría que realizar una nueva incidencia para la corrección de la petición de cambio. Se repetiría el mismo proceso que se ha llevado a cabo desde el principio, repitiendo este las veces que sea necesario hasta que el trabajo esté realizado correctamente.
 
 
 ## Entorno de desarrollo ##
