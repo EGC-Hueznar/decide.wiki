@@ -319,6 +319,9 @@ Tras la creación de la issue, se moverá dicha issue a la tabla de In Progress 
 
 ![Issue In progress en GitHub](https://hdvirtual.us.es/discovirt/index.php/s/kKJJ2d3gDJBP5Mw/preview) 
 
+Tras este paso, se crearán la rama o ramas necesarias para implementar la funcionalidad a partir de la rama "vi/develop". El nombre de la rama deberá ser como el formato usado hasta ahora "vi/feat-XXX", siendo XXX un nombre identificativo del cambio propuesto.
+
+Una vez creada esta rama, comenzaría la implementación del código necesario para la funcionalidad. Para ello, se ejecutaría el comando "git pull origin" y "git checkout <NOMBRE DE LA RAMA>".
 
 
 
