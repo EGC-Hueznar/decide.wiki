@@ -1,6 +1,5 @@
 # Decide-Huéznar-Censo #
 * Grupo 2
-* ID de opera:
 * Curso escolar: 2020/2021
 * Asignatura: Evolución y Gestión de la Configuración
 * Milestone en el que se entrega la documentación: M3/M4
