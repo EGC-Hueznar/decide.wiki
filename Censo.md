@@ -224,13 +224,13 @@ Se han realizado los siguientes incrementos de funcionalidades:
 ## Indicadores del proyecto ##
 | Miembros del equipo | Horas | Commits | LoC | Tests | Issues | Incremento |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
-| [Cañizares Juan, Manuel](https://github.com/mancanjua) | - | - | - | - | - | - | 
-| [Gómez Aguilera, Francisco](https://github.com/fr4231gm) | - | - | - | - | - | - | 
-| [González Trujillo, Manuela](https://github.com/manuelagt) | - | - | - | - | - | - | 
-| [Meca Sánchez, Andrea](https://github.com/AndreaMeca) | - | - | - | - | - | - | 
-| [Pérez Sosa, Ezequiel](https://github.com/EzequielP98) | - | - | - | - | - | - | 
-| [Prieto Cordero, Lourdes](https://github.com/Lourdespc) | - | - | - | - | - | - | 
-| **TOTAL** | - | - | - | - | - | - |
+| [Cañizares Juan, Manuel](https://github.com/mancanjua) | 65h  | 6 | 413 | 13 | 11 | - | 
+| [Gómez Aguilera, Francisco](https://github.com/fr4231gm) | 47h | 6 | 66 | 1 | 6 | - | 
+| [González Trujillo, Manuela](https://github.com/manuelagt) | 50h | 21 | 639 | 4 | 6 | - | 
+| [Meca Sánchez, Andrea](https://github.com/AndreaMeca) | 52h | 5 | 329 | 6 | 6 | - | 
+| [Pérez Sosa, Ezequiel](https://github.com/EzequielP98) | 52h | 9 | 415 | 6 | 6 | - | 
+| [Prieto Cordero, Lourdes](https://github.com/Lourdespc) | 46h | 11 | 580 | 3 | 7 | - | 
+| **TOTAL** | 322h | 58 | 2442 | 33 | 42 | - |
 
 ## Integración con otros equipos ##
 
