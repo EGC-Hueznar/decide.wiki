@@ -649,6 +649,16 @@ Una propuesta de mejora sería pasar por un proceso de aprendizaje previo para e
 
 En relación con la anterior, debido a que es posible que no se pueda pasar por dicho proceso de aprendizaje, se considera una buena opción tener una configuración disponible para trabajar con otros SO como Windows o MacOS, de manera que aquellas personas que no puedan aprender de otros por falta de tiempo puedan trabajar desde el SO que están más habituados. 
 
+Como propuesta de mejora para futuras implementaciones hemos planteado las siguientes:
+
+- Relacionar el objeto Censo con los Votantes mediante una lista, de manera que Censo no tenga un id de votantes sino un array de votantes.
+- Exportación de Censo un PDF bien formateado.
+- Añadir botones a la vista de administración para las nuevas funcionalidades implementadas
+- Notificación por correo electrónico al usuario que haya sido incluido en una votación
+- Adición de nuevos atributos al objeto censo, tales como una descripción, titulo, fecha de creación, Etc.
+- Restricción de no permitir la creación de Censo si se añaden votantes o votaciones que no existan. 
+
+
 La organización del equipo pese a que ha sido correcta puede mejorar y realizar más reuniones para aclarar temas concretos, se podrían hacer reuniones de corta duración para que cada integrante del equipo explique en que ha estado trabajando y todos tengan conocimientos prácticamente actualizados diariamente sobre como avanza cada compañero y como avanza a su vez el proyecto.
 
 A pesar de todas estas propuestas para mejorar en un futuro, creemos que el trabajo que ha hecho el equipo ha sido bueno. La comunicación ha sido fluida y hemos conseguido los objetivos planteados.  
