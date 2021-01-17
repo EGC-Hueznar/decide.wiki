@@ -286,19 +286,19 @@ A continuación, debe crearse la rama en GitHub sobre la que se trabajará y se 
 El comando para crear una rama nueva es: git branch (Nombre de la rama)
 El comando para desplazarse hasta la rama: git checkout (Nombre de la rama)
 
-![image]()
+![image](https://hdvirtual.us.es/discovirt/index.php/s/HdsQ5roRDSjWSeZ/preview)
 
 Cuando estamos situado en la rama correspondiente a la tarea, se procede al desarrollo del código. Si la tarea puede visualizarse a través de alguna vista en el navegador debemos arrancar el servidor en la consola de comandos con el comando: “./manage.py runserver” y acceder a la url correspondiente en el navegador.
 
-![image]()
+![image](https://hdvirtual.us.es/discovirt/index.php/s/AESc9QFZM7F28Qf/preview)
 
 Cuando se finaliza la tarea será necesario subir esos cambios al repositorio remoto.
 
-![image]()
+![image](https://hdvirtual.us.es/discovirt/index.php/s/tKgsnTD7Lsr3oSK/preview)
 
 En el caso de que se utilice el IDE PyCharm, hacer un commit de los cambios será tan sencillo como seleccionar los archivos que queramos subir, en el caso de la imagen se encuentran marcados urls.py y views.py, y añadir un comentario siguiendo el estándar acordado, que en nuestro caso es “Código de la tarea: descripción breve de los cambios y la tarea”.
 
-![image]()
+![image](https://hdvirtual.us.es/discovirt/index.php/s/tKgsnTD7Lsr3oSK/preview)
 
 El siguiente paso será realizar un push de los cambios haciendo click en el icono de la flecha verde del extremo derecho de la imagen.
 
@@ -307,11 +307,11 @@ Posteriormente, deberá comprobarse en la herramienta Codacy la calidad del cód
 
 Para realizar el pull request e integrar los cambios en la rama ce/develop, es necesario entrar en nuestro proyecto y en la rama en la que hemos trabajado en GitHub.
 
-![image]()
+![image](https://hdvirtual.us.es/discovirt/index.php/s/bmoonwF8qTozxgp/preview)
 
 Acceder al apartado “Pull request” haciendo click.
 
-![image]()
+![image](https://hdvirtual.us.es/discovirt/index.php/s/3fxbLPaGHKqyYoc/preview)
 
 Y una vez dentro se indicará la rama con la que se desean integrar los cambios, así como un título que resuma los cambios. Se crea haciendo click en “Create pull request” y se avisará al resto del grupo para que la persona responsable revise los cambios y acepte el pull request si lo cree conveniente.
 Después de realizar el merge con la rama ce/develop, Travis ejecutará otra build. Si ésta falla, será necesario crear una rama hotfix, siguiendo el convenio GitFlow, para solucionarlo.
