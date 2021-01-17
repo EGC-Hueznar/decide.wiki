@@ -327,7 +327,8 @@ Una vez creada esta rama, comenzaría la implementación del código necesario p
 
 Tras finalizar finalizar la escritura del código, se lanzarían los test de la aplicación para comprobar que la funcionalidad funciona correctamente. Una vez comprobado que no existan errores, se realizaría un commit con los cambios realizados.  El formato del commit es el descrito anteriormente en este documento, siendo "VI-XXX TITULO DESCRIPTIVO".
 
-![Lanzamiento tests](https://hdvirtual.us.es/discovirt/index.php/s/NDPgReenT9af7NK/preview) 
+![Lanzamiento tests](https://hdvirtual.us.es/discovirt/index.php/s/NDPgReenT9af7NK/preview)
+
 
 ## Conclusiones y trabajo futuro ##
 
