@@ -329,6 +329,14 @@ Tras finalizar finalizar la escritura del código, se lanzarían los test de la 
 
 ![Lanzamiento tests](https://hdvirtual.us.es/discovirt/index.php/s/NDPgReenT9af7NK/preview)
 
+Una vez realizado el push, otro miembro del equipo comprobaría la correcta implementación del cambio propuesto. Tras dar el visto bueno, cerraría la issue en el proyecto. 
+
+Tras terminar lo anterior, se comunicaría al coordinador del grupo, para que realice una Pull Request a la rama develop de visualización, y posteriormente a la rama de master de visualización, tras comprobar que haya pasado el build de Travis-CI.
+
+Si fuera necesario, se realizaría un despliegue con los cambios generados a la plataforma Heroku.
+
+Para incluir estos cambios en el código general del proyecto, se realizaría una reunión con el resto de coordinadores del equipo para integrar el código en la rama master del repositorio de DecideHueznar.
+
 
 ## Conclusiones y trabajo futuro ##
 
