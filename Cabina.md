@@ -517,9 +517,11 @@ A partir del código fuente subido al repositorio de Github, las demás herramie
 
 * Travis CI
 
-Una vez se ha implementado el nuevo código en el repositorio, en la herramienta Travis CI se analiza y testea el código para evitar errores a la hora de realizar el diesplegue, de forma que es de gran importancia que los builds realizados por Travis den un resultado correcto, sobre todos los pertenecientes a la parte final de un incremento funcional.
-Para poder realizar los builds del código fuente previamente se asocian Github y Travis de forma que al realizar un pull en una rama, el análisis se inicie automáticamente.
-Para que la interacción entre ambas herramientas se realice de forma correcta es necesaria la edición del archivo “travis.yml” en el que se deben describir las características que posee el proyecto, tales como el lenguaje en el que es desarrollado (node), los archivos que debe instalar o los comandos que debe ejecutar antes y durante la integración.
+Una vez se ha implementado el nuevo código en el repositorio, en la herramienta Travis CI se analiza y testea el código para evitar errores a la hora de realizar el despliegue, de forma que es de gran importancia que los builds realizados por Travis den un resultado correcto, sobre todos los pertenecientes a la parte final de un incremento funcional.
+Para poder realizar los builds del código fuente previamente se asocian Github y Travis para que al realizar un commit en una rama, el análisis se inicie automáticamente.
+Para que la interacción entre ambas herramientas se realice de forma correcta es necesaria la edición del archivo “travis.yml” en el que se deben describir las características que posee el proyecto, tales como el lenguaje en el que es desarrollado (node), los archivos que debe instalar o los comandos que debe ejecutar antes y durante el build.
+
+Estas son algunas líneas pertenecientes al travis.yml:
 
 `- language: node_js
       node_js:
@@ -541,11 +543,31 @@ Para que la interacción entre ambas herramientas se realice de forma correcta e
 El sistema ejecutará también de forma automática las pruebas implementadas para los incrementos realizados. Para ello es necesaria la instalación del framework “jest”, como se indica más arriba.
 También se especifica la ruta en la que se encuentra la funcionalidad del bot de Discord, para que la integración sea completa y dicha funcionalidad pueda ser testeada.
 
-* HEROKU
+* Codacy
 
-Una vez se hayan finalizado los incrementos funcionales, revisado en un servidor local y los builds realizados en Travis sean correctos las implementaciones por nuestro módulo estarían listas para ser unidas con las de los demás módulos. Tras ello, y comprobar que el build final es correcto se procedería al despliegue en la herramienta web Heroku. 
-Al igual que se realizó anteriormente con Travis CI, para que Heroku pueda desplegar el proyecto es necesario especificar las características del mismo. Estas características juntos con comandos para realizar el despliegue se almacenan en un archivo llamado Procfile. 
+Otra de las herramientas más importantes a la hora de gestionar la integración continua es Codacy. El repositorio principipal de EGC-Hueznar se vinculó a Codacy con el fin de conocer mediante estadísticas la calidad del código subido al repositorio. Esto es de gran ayuda para proyectos en los que trabajan tantas personas y se realizan tantos commits.
+Al enlazar el repositorio con esta herramienta se mostrarán 4 aspectos principales del código fuente en los que nos basaremos para mejorar la calidad de este. Dichos aspectos, medidos en porcentajes son: las issues, la complejidad, el código duplicado y la cobertura por los tests del código fuente.
+
+Para el módulo cabina, los aspectos más importantes a observar son el porcentaje de issues que tiene el repositorio respecto a los de la industria y la cobertura (coverage), que indica el porcentaje de código testeado. En concreto el apartado coverage es el más importante para nuestro módulo, debido a que es necesario que toda implementación realizada sea testeada de forma correcta. 
+Otro dato importante que proporciona Codacy es la nota general de la rama seleccionada. Para nuestro proyecto se considera una nota suficiente la C, ya que es la nota que posee la rama principal, master.
+El apartado de duplicación tendrá un porcentaje elevado a la hora de unir todas las las ramas de los distintos módulos. Esto es debido a que varios de ellos usan archivos con las mismas líneas de código.
+
+A la hora de realizar un merge de un incremento funcional a la rama de develop es importante revisar los distintos apartados y que no se produzca una diferencia negativa mayor a un 5 porciento respecto al commit anterior.
+
+
+* Heroku
+
+Una vez se hayan finalizado los incrementos funcionales, revisado en un servidor local y los builds realizados en Travis sean correctos las implementaciones de nuestro módulo estarían listas para ser unidas con las de los demás módulos. Tras ello, y tras comprobar que el build final es correcto se procedería al despliegue en la herramienta web Heroku. 
+Al igual que se realizó anteriormente con Travis CI, para que Heroku pueda desplegar el proyecto es necesario especificar las características del mismo. Estas características junto con comandos para realizar el despliegue se almacenan en un archivo llamado Procfile. 
 Llegados a este punto es necesaria una gran organización entre los distintos representantes de los módulos, ya que solo existirá un despliegue para todo el equipo de trabajo. Si existiesen problemas durante el despliegue, se subsanarían mediante una hotfix y se volvería a desplegar para comprobar que todo funciona a la perfección. Si se ha producido correctamente Heroku proporcionará un enlace en el que todos los miembros del equipo pueden comprobar que toda la funcionalidad se está ejecutando de forma correcta. 
+
+Tras comentar de forma general el uso de las herramientas anteriores para realizar la integración continua a continuación se detallarán cuales son los indicadores de calidad de los builds:
+
+-	Interacción con la web y aplicación en servidor local: el primer paso para conocer la calidad del código es que la funcionalidad del código fuente se ejecuta a la perfección. Para ello también se comprueba la terminal observando que no se ha producido ningún error.
+-	Pruebas en servidor: el siguiente paso es comprobar que los tests realizados en la carpeta “tests” se ejecutan de forma correcta y prueban todos los incrementos funcionales realizados hasta el momento.
+-	 Revisión de pull request: si un miembro del módulo desea que su pull request sea aprobada y mergeada en la rama develop, antes necesita que un compañero suyo revise y apruebe el nuevo código implementado. De esta forma se asegura que el nuevo código cumpla con los requisitos de calidad deseados por el equipo de trabajo.
+-	Pruebas en Travis: otro indicador de calidad es, obviamente, que los builds ejecutados en Travis se ejecutan correctamente y dan una respuesta positiva. De esta forma nos aseguramos de que el despliegue final se realizará correctamente.
+-	Calidad de código en Codacy: en Codacy, como se ha explicado anteriormente se han tenido en cuenta en especial dos indicadores de calidad. El primero es la cobertura de los tests respecto al código. Esta cobertura ha ido aumentando conforme avanzaba el desarrollo de los distintos incrementos funcionales, ya que los tests de dichos incrementos se realizaron tras comprobar que la funcionalidad se ejecutaba correctamente. El segundo indicador dentro de Codacy es el porcentaje de issues comparado con la media de la industria. Este porcentaje no ha sufrido grandes cambios a lo largo del proyecto, incluso ha bajado durante los últimos commits, lo que indica que el proyecto posee una calidad adecuada.
 
 
 ## Gestión de liberaciones, despliegue y entregas ##
