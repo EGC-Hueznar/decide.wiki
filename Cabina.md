@@ -319,15 +319,25 @@ module.exports = {
 Para el desarrollo del proyecto hemos tenido que organizarnos de manera interna y externa. Interna en cuanto a lo que se refiere a incrementos relativos a cabina, tales como la aplicación móvil o el bot de Discord y externa en cuanto a la organización y coordinación con los grupos de otros subsistemas. Para la comunicación se ha usado la aplicación Discord, creando un servidor con los 24 miembros. En el se han creado tantos canales como subsistemas hubiera y uno general en el que se han tratado los temas que nos afectaran a todos.
 
 Al comienzo del proyecto, se realizó una reunión de los coordinadores de todos los subsistemas en el que se definieron una serie de normas básicas como la estructura de enramado del repositorio, los pasos a seguir para crear incidencias o la forma de gestionar estas.
-Se han utilizado las siguientes herramientas:
 
-- GitHub: utilizado para almacenar nuestro repositorio git, crear incidencias y gestionarlas mediante Github Projects. En este se han creado tantos proyectos como subsistemas implicados.
+En cuanto a lo que organización interna se refiere, se nombró un coordinador del grupo que se encargara de las labores de un jefe de proyecto que repartiera las tareas de desarrollo, documentación y además, se comunicara frecuentemente con el resto de coordinadores.
 
-- Travis: se ha configurado en cada rama del proyecto para que en cada push que se hiciera se ejecutaran las pruebas realizadas por cada grupo. Gracias a esto, podemos comprobar que no haya conflictos con otros módulos al cambiar algún elemento y poder revisar de manera más fácil que un pull request no afecte negativamente a otros módulos.
+Para el almacenamiento del producto, control de desarrollo e incidencias, se optó por la plataforma de repositorios de Microsoft, Github. En esta se ha almacenado nuestro repositorio git y se han gestionado las incidencias. Se decidió crear un repositorio común a todos los grupos encargados de los otros subsistemas que contaría con una rama master, 4 ramas de módulo. Una rama develop por cada módulo y una rama para cada feature. Una vez terminara la implementación de la funcionalidad, se fusionaría la rama con develop. Para ello, habría que mergear la rama develop a la rama feature correspondiente y una vez se solventara cualquier tipo de conflicto, realizar una nuevo merge de la rama hacia develop. 
 
-- Codacy: esta herramienta nos permite analizar la calidad del código en cada push correspondiente, generando una serie de métricas como los code smells que nos facilitan la refactorización posterior.
+Cada subgrupo tiene un proyecto asignado en el repositorio donde gestionar las incidencias mediante un tablero Kanban. Para la creación de incidencias se llegó al acuerdo de que el nombre estas comenzaría siempre por el patrón XX-YYY siendo XX las iniciales del subsistema correspondiente e YYY el número de la incidencia en ese grupo. Por ejemplo: “CA/001 Implementar React”
 
-- Heroku: se ha utilizado para realizar el despliegue a la nube de la aplicación decide. Se han creado dos aplicaciones en heroku; una para el despliegue de decide y otra para el bot de Discord. El coordinador de cada grupo es el encargado de configurarla, siempre con la ayuda de los demás integrantes si la requiriese.
+Una vez se han creado las incidencias, se procede a la creación de la rama correspondiente. Para ello, se decidió por consenso que se denominarían de la siguiente forma: A partir de la rama develop correspondiente al sistema se crearía una nueva rama con el nombre feature/XXYYY en caso de que se tratara de una característica o hotfix/XXYYY si se tratara de la resolución de un problema o bug.
+
+Tras finalizar la incidencia, se crearía un pull request hacia la rama develop correspondiente al subsistema que debería revisar y aprobar el coordinador del grupo. Una vez este diera el visto bueno se haría el merge a la rama develop.
+
+Para el desarrollo de los incrementos se han utilizado las siguientes herramientas:
+**GitHub:** esta herramienta perteneciente a Microsoft es utilizado para almacenar nuestro repositorio git, para crear incidencias y posteriormente gestionarlas mediante Github Projects. En este se han creado tantos proyectos como subsistemas implicado tal y como se ha explicado previamente. También permite crear pull requests y seleccionar reviewers que revisen si es correcto o no.
+**Travis:** se ha configurado en cada rama del proyecto para que en cada push que se hiciera se ejecutaran las pruebas realizadas por cada grupo. Gracias a esto, podemos comprobar que no haya conflictos con otros módulos al cambiar algún elemento y poder revisar de manera más fácil que un pull request no afecte negativamente a otros módulos.
+**Codacy:** esta herramienta nos permite analizar la calidad del código en cada push correspondiente, generando una serie de métricas como los code smells que nos facilitan la refactorización posterior.
+**Heroku:** se ha utilizado para realizar el despliegue a la nube de la aplicación decide. Se han creado dos aplicaciones en heroku; una para el despliegue de decide y otra para el bot de Discord. El coordinador de cada grupo es el encargado de configurarla, siempre con la ayuda de los demás integrantes si la requiriese.
+
+A continuación, se mostrará paso a paso el procedimiento interno que llevaría el equipo en el caso de que se proponga un cambio en el sistema desarrollado:
+
 
 
 
