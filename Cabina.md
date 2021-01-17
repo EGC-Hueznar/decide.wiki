@@ -375,6 +375,45 @@ Como ejemplo, ponemos el commit [feature/CA-021 Prueba si los métodos no son ll
 
 ## Gestión de la construcción e integración continua ##
 
+Para el proceso de integración continua perteneciente a la implementación del módulo de cabina se han usado varias herramientas. A continuación, se detallará el uso de dichas herramientas, tales como Github, Codacy, Travis y Heroku, durante las distintas iteraciones.
+* Github
+Se trata de la herramienta de la que se nutren las demás, es decir sin ella no se podría realizar la integración continua. Para gestionar el código del módulo cabina de forma correcta se realizan una serie de pasos a seguir por todos los integrantes de este.
+Cuando una persona ha terminado la tarea que se le ha asignado, realizará un pull request, asignándole al resto de miembros del equipo de trabajo del módulo la labor de revisar el código implementado. Una vez algún compañero haya revisado dicho código realizará un merge a la rama develop de cabina, “ca/develop”. De este modo se asegura la construcción de forma organizada del código fuente del proyecto.
+A partir del código fuente subido al repositorio de Github, las demás herramientas podrán continuar con el proceso de integración continua.
+
+* Travis CI
+Una vez se ha implementado el nuevo código en el repositorio, en la herramienta Travis CI se analiza y testea el código para evitar errores a la hora de realizar el diesplegue, de forma que es de gran importancia que los builds realizados por Travis den un resultado correcto, sobre todos los pertenecientes a la parte final de un incremento funcional.
+Para poder realizar los builds del código fuente previamente se asocian Github y Travis de forma que al realizar un pull en una rama, el análisis se inicie automáticamente.
+Para que la interacción entre ambas herramientas se realice de forma correcta es necesaria la edición del archivo “travis.yml” en el que se deben describir las características que posee el proyecto, tales como el lenguaje en el que es desarrollado (node), los archivos que debe instalar o los comandos que debe ejecutar antes y durante la integración.
+
+`- language: node_js
+      node_js:
+        - "12"
+      before_install:
+        - cd decide/booth/decide-react
+      install:
+        - npm install
+        - npm install jest
+      script:
+        - npm test
+        
+    - language: node_js
+      node_js:
+        - "12"
+      before_install:
+        - cd decide/booth/discord-bot`
+
+
+El sistema ejecutará también de forma automática las pruebas implementadas para los incrementos realizados. Para ello es necesaria la instalación del framework “jest”, como se indica más arriba.
+También se especifica la ruta en la que se encuentra la funcionalidad del bot de Discord, para que la integración sea completa y dicha funcionalidad pueda ser testeada.
+``
+
+* HEROKU
+Una vez se hayan finalizado los incrementos funcionales, revisado en un servidor local y los builds realizados en Travis sean correctos las implementaciones por nuestro módulo estarían listas para ser unidas con las de los demás módulos. Tras ello, y comprobar que el build final es correcto se procedería al despliegue en la herramienta web Heroku. 
+Al igual que se realizó anteriormente con Travis CI, para que Heroku pueda desplegar el proyecto es necesario especificar las características del mismo. Estas características juntos con comandos para realizar el despliegue se almacenan en un archivo llamado Procfile. 
+Llegados a este punto es necesaria una gran organización entre los distintos representantes de los módulos, ya que solo existirá un despliegue para todo el equipo de trabajo. Si existiesen problemas durante el despliegue, se subsanarían mediante una hotfix y se volvería a desplegar para comprobar que todo funciona a la perfección. Si se ha producido correctamente Heroku proporcionará un enlace en el que todos los miembros del equipo pueden comprobar que toda la funcionalidad se está ejecutando de forma correcta. 
+
+
 ## Gestión de liberaciones, despliegue y entregas ##
 
 ## Ejercicio de propuesta de cambio ##
