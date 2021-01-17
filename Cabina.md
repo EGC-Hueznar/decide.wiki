@@ -357,38 +357,62 @@ Los pasos a seguir a la hora de crear una incidencia son los siguientes:
 2.	Tras el paso previo, se creará la incidencia siguiendo los siguientes criterios:
 •	Nombre de la incidencia. Este se compondrá de la abreviatura del modulo al que pertenece, en este caso “CA”. Tras esto, separado por un guion, vendrá el número de la incidencia. Este número será el siguiente al previo issue creado. Este número se compondrá de tres dígitos. Por último, se colocará una muy breve descripción de la incidencia, con el objetivo de orientar a los demás usuarios a comprender el objetivo de la incidencia. El resultado de todo esto, tendría que seguir un patrón como el señalado a continuación: 
 CA-XXX [descripción]
+
 •	Asignación. Tras crear la incidencia, se deberá asignar esta a los integrantes del equipo que llevarán a cabo su resolución.
+
 •	Etiquetas. Más conocidas como “labels”, se encargarán de etiquetar la incidencia a una categoría concreta. Estas pueden ser: enhancement, para una nueva feature o una petición; bug, para algo que no esté funcionando correctamente; documentation, para añadir o mejorar documentación; wontfix, esta última será para indicar que una incidencia no será resuelta o no se trabajará en ella.
+
 •	Asignar el proyecto. Para terminar, se asignará la incidencia al módulo correspondiente.
+
 3.	Al haber acabado la creación de la incidencia, se podrá pasar al siguiente paso, la creación de la rama en la que se trabajará la incidencia correspondiente. Para ello, se seguirán los siguientes pasos:
 Nombre de la incidencia. Para asociar la rama con la incidencia, y que esta pueda ser identificada, se tendrá que seguir el siguiente criterio. Primero de todo, la rama deberá comenzar con la categoría correspondiente. Pongamos el ejemplo de una incidencia para añadir una feature nueva, la rama asociada, deberá comenzar con la palabra “feature”. En el caso de que sea para arreglar un bug o algún problema, deberá comenzar con “hotfix”. Tras esto, le seguirá el identificador de la incidencia correspondiente, separado por una barra. El nombre de la rama tendrá que seguir el siguiente patrón:
 [categoría]/CA-XXX
 Algunos ejemplos serían feature/CA-004 o hotfix/CA-005.
 Una vez creada la incidencia y la rama sobre la que se trabajará, tendremos que gestionar el proceso de desarrollo de la incidencia.
 La incidencia pasará por tres etapas en su ciclo de vida. Estas serán:
+
 •	To do. En esta etapa se colocarán las incidencias cuando sean creadas. Esta etapa representa las issues que todavía no se han comenzado, como bien indica su nombre, la traducción sería “a realizar”.
+
 •	In progress. Esta etapa intermedia será la etapa de desarrollo. Cuando se comience una incidencia que estaba en to do, pasará a in progress para indicar a los demás usuarios que se está trabajando en la incidencia.
+
 •	Done. El ciclo de vida de una incidencia termina en esta etapa. Una incidencia que esté terminada y revisada se colocará en Done, para indicar que ha finalizado.
+
 Por último, se tratará el tema de la resolución de las incidencias. Este proceso, incluye varios apartados explicados anteriormente. Para que una incidencia esté resuelta se deben de cumplir varios requisitos:
+
 •	Lo más básico, que el incremento, el hotfix, el cambio, funcionen correctamente o que simplemente sea correcto, en el caso de la documentación. Esto será juzgado por un miembro del equipo de desarrollo, que probará que el objetivo de la incidencia funcione o sea correcto. Una vez este miembro revise los cambios, deberá indicarlo y podrá aplicar el desarrollo de la incidencia.
+
 •	Tras este paso, la incidencia será marcada como “Done”, o realizada. Con esto terminará el ciclo de vida de la incidencia.
 
 A continuación, se detallará el procedimiento de las incidencias externas.
+
 Estás incidencias ocurren cuando un modulo necesita un cambio o algo en específico de otro, por lo que se le hace una petición de cambio o una petición de adición.
 Nos encontramos dos tipos de incidencias externas, las entrantes y las salientes.
+
 Las entrantes, son las peticiones de otros módulos hacia el nuestro. Estas comienzan cuando un modulo decide en conjunto realizar una incidencia. Tras esto, el representante de dicho modulo, se comunica a través de un canal donde se encuentran todos los representantes de los módulos que los conforman el proyecto. Tras comunicarlo con el representante de nuestro grupo, este contará a los miembros la petición que se va a realizar, para discutir si dicha petición es posible, y si se puede hacer en ese momento concreto. Tras la elaboración de la respuesta, nuestro representante le comunicará a el emisor de la petición el veredicto de la reunión. 
+
 Si la petición es aceptada, el delegado, creará la incidencia correspondiente en una nueva etapa específica para las peticiones. Esta etapa se llama “Pendientes de Aceptacióin”. Una vez creada la incidencia, el equipo de desarrollo se encargará de revisarla otra vez para darle el visto bueno final.
+
 Tras esto, se llevará la incidencia a la etapa “To do”. Como explicado anteriormente, esta etapa servirá para indicar que la incidencia está por realizar y todavía no se ha comenzado a desarrollar. De igual manera que las incidencias internas, se creará una rama correspondiente para la incidencia y una vez que esta esté comenzada, y se esté trabajando en ella, se colocará en la etapa “In progress”. Cuando esté acabada, está será revisada y movida a la etapa “Done”. 
+
 Para terminar, el representante de nuestro modulo, comunicará los cambios al equipo que realizó la petición. Este equipo revisará los cambios realizados y los aceptará si están realizados de forma correcta y realizan los objetivos propuestos. De igual manera, se nos comunicará el resultado de esta revisión. En el caso de cambiar algo, se abriría una nueva incidencia con la categoría de hotfix, para solucionar los problemas si es que hubiera. Esta nueva incidencia seguiría los mismos pasos y criterios que los comentados anteriormente.
 Un ejemplo de este tipo de incidencias sería la siguiente:
+
 CA-045: Arreglo del registro de votos para la correcta visualización.
+
 En este caso, el módulo visualización, mandó una petición para arreglar el registro de los votos para poder visualizarlos de una forma correcta, ya que se tenían problemas a la hora de realizarlo.
+
 Esta petición, siguió los pasos estipulados. Una vez que el grupo de visualización decidió realizar la petición, esta se le fue comunicada a nuestro representante Pablo de los Santos. Una vez se le fue explicado los objetivos de la petición, le comunicó la incidencia a su equipo. Tras debatir si este cambio era posible o no, se aprobó y se le confirmó al representante la decisión tomada.
+
 Se creo la incidencia en la etapa “Pendientes de realización”, para luego ser realizada. Una vez acabada, se revisó y se le comunicó al modulo correspondiente el cambio realizado para comprobar su funcionamiento. Este fue aprobado y la incidencia se llevó a la etapa “Done”.
+
 Por último, se desarrollará el proceso de las incidencias salientes.
+
 Las incidencias salientes, son las incidencias que realiza nuestro modulo a algún otro modulo concreto.
+
 En estos casos, ocurre exactamente lo mismo que en el caso de las incidencias externas, pero en sentido contrario. Nuestro módulo, tras observar que necesita componentes o añadidos de diferentes módulos, elabora una petición de forma grupal. Una vez decida dicha petición, nuestro representante, le comunicará el objetivo de la petición al representante del modulo al que se le envía la petición. El proceso seguiría de igual manera que anteriormente explicado, variando la forma en la que se realiza la incidencia, ya que es algo que depende de cada grupo y sus metodologías de gestión de incidencias.
+
 Un ejemplo de este tipo de incidencias sería:
+
 VO-46: Cambio en el serializer
 
 En esta petición se pedía cambiar el Serializer a SerializerStr de voting para que el sistema sea capaz de desencriptar las claves del JSON correctamente. 
