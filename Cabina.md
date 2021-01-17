@@ -1,6 +1,5 @@
 # Decide-Huéznar-Cabina #
 * Grupo 2
-* ID de opera: el número asignado al proyecto (el de la URL)
 * Curso escolar: 2020/2021
 * Asignatura: Evolución y Gestión de la Configuración
 * Milestone en el que se entrega la documentación: M3/M4
