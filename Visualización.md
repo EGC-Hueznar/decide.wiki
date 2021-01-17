@@ -23,8 +23,8 @@
 * [Conclusiones y trabajo futuro](https://github.com/EGC-Hueznar/decide/wiki/Visualizaci%C3%B3n#conclusiones-y-trabajo-futuro)
 
 ## Enlaces de interés ##
-* [Repositorio de código]()
-* [Sistema desplegado]()
+* [Repositorio de código](https://github.com/EGC-Hueznar/decide)
+* [Sistema desplegado](https://decidehueznaregc.herokuapp.com/)
 
 ## Miembros del equipo ##
 * [Cadenas Sánchez, María Jesús](https://github.com/marcadsan2)
