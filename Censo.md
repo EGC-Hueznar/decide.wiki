@@ -233,6 +233,59 @@ Después de haber definido esto se creará una rama correspondiente al cambio si
 
 ## Gestión de incidencias ##
 
+Para la gestión de las incidencias se ha acordado, entre todos los equipos, utilizar los proyectos del repositorio. Estos proyectos tendrán como nombre el módulo del que se encarga cada equipo, en nuestro caso será “[Censo](https://github.com/EGC-Hueznar/decide/projects/2)”. El contenido de estos proyectos será un tablero de Kanban con 4 columnas:
+
+* To Do: columna donde irán las incidencias que aún no se han comenzado y están pendientes de realizar
+* In progress: columna en la cual estarán las incidencias que estén en progreso en ese momento.
+* Done: columna en la que se colocarán las incidencias que estén terminadas y cerradas.
+* Pendientes de aceptación: columna en la cual estarán las incidencias creadas por otros equipos sobre el módulo del grupo.
+
+Se crearán incidencias por cada apartado a realizar en la documentación del equipo, por cada funcionalidad o incremento o bien para las pruebas de un incremento, estas dos últimas para crear una rama de feature.
+
+En caso de ser necesario, también se crearán incidencias por cada arreglo a realizar para posteriormente crear una rama de hotfix o bien, si hiciera falta realizar una modificación mayor de última hora para una rama de feature.
+
+Según la naturaleza de cada incidencia, estas llevarán una etiqueta asociada, las cuales podrán ser:
+
+* documentation: etiqueta utilizada para especificar que el objetivo de esa incidencia es realizar un apartado de la documentación del proyecto el cual vendrá especificado en el título de la incidencia.
+* enhancement: etiqueta utilizada para especificar que el objetivo de esa incidencia en cuestión es para un incremento o funcionalidad añadida al sistema. Si tuviese que realizarse una modificación mayor de última hora, se utilizará esta etiqueta también para esa incidencia.
+* testing: etiqueta utilizada para especificar que el objetivo de esa incidencia será el de realizar las pruebas de una funcionalidad, incremento o modificación mayor de otra incidencia especificada anteriormente.
+* bug: etiqueta utilizada para especificar que el objetivo de esa incidencia será el de corregir algún error o realizar una modificación menor en alguna funcionalidad que haya sido olvidada o errónea.
+
+En cada tablero, las incidencias se representan por tarjetas las cuales tienen como nombre el siguiente formato: XX-YYY: título, donde:
+
+* XX es el código del módulo al que se adscribe la rama creada:
+   * CA para Cabina
+   * CE para Censo
+   * VI para visualización
+   * VO para votaciones
+* YYY será el número de la issue que se referencia con dicho módulo.
+* Título será una breve descripción de la incidencia.
+   * En caso de ser documentación será el apartado correspondiente de esta.
+   * En caso de ser un incremento será una descripción breve.
+   * En caso de ser pruebas se referirá a pruebas del incremento en cuestión.
+
+Un ejemplo de incidencia podría ser “CE-017: Exportación de censo” ([enlace a la incidencia])(https://github.com/EGC-Hueznar/decide/issues/5).
+
+Existen dos tipos de incidencias:
+
+* Incidencias internas: son aquellas que afectan únicamente al equipo de desarrollo encargado del módulo en cuestión, en este caso el módulo de censo. Estas incidencias podrían ser las de documentación propia, incrementos o funcionalidades añadidas del módulo de censo, pruebas de estas y, si procediera, las posibles correcciones de errores o modificaciones, ya fueran mayores o menores.
+* Incidencias externas: son aquellas que otro grupo precisa para la realización de su propia funcionalidad o incremento los cuales requieren modificar o añadir una pequeña funcionalidad en el módulo del equipo receptor de la incidencia externa.
+
+Para las incidencias internas, se seguirá el siguiente flujo de trabajo:
+
+1. En primer lugar, en una reunión se crearán las incidencias según requieran los incrementos y funcionalidades en el tablero. En la misma reunión, se asignará la persona o las personas encargadas de desarrollar esa incidencia según la complejidad de esta, siendo responsable una persona como mínimo y dos personas como máximo. Estas incidencias estarán en la columna de To Do.
+2. Una vez se vaya a comenzar con la realización de la incidencia en cuestión, esta será movida desde la columna de To Do a la columna de In progress por la persona encargada de desarrollarla y creará las ramas necesarias tal y como se especifican en la gestión del código fuente.
+3. Una vez terminada la incidencia y aceptada la pull request como se especifica en la gestión del código fuente (únicamente en caso de que proceda), la incidencia en cuestión se pasará a la columna de Done y será cerrada por el coordinador del equipo en el caso de que no se cierre automáticamente.
+
+Para las incidencias externas, se seguirá el siguiente flujo de trabajo:
+
+1. El coordinador del equipo que precise una incidencia de este tipo (o un encargado del mismo equipo), debe crearla en el tablero del equipo al que la solicita en la columna de pendiente de aceptación. 
+2. El coordinador del equipo que recibe esta petición deberá decidir si aceptarla o denegarla según crea conveniente dado el contenido de la petición. 
+3. Una vez aceptada la petición, esta pasará a ser tratada como una incidencia interna y deberá seguir el mismo flujo que las otras.
+4. En caso de ser denegada la petición, el coordinador que realiza esta acción deberá cerrar la incidencia y estableciendo como descripción el motivo del rechazo de la misma.
+
+Un ejemplo de incidencia interna es la incidencia [CE-021](https://github.com/EGC-Hueznar/decide/issues/216), en la cual puede observarse que el creador de la misma es un miembro del equipo de votaciones.
+
 ## Gestión del código fuente ##
 Para gestionar el código fuente durante la realización de todo el proyecto de una forma útil y efectiva, se ha decidido seguir entre los distintos equipos que nos integramos la metodología GitFlow.
 
