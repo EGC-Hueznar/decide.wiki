@@ -231,6 +231,117 @@ Después de haber definido esto se creará una rama correspondiente al cambio si
 
 ## Entorno de desarrollo ##
 
+Nuestro equipo ha desarrollado las siguientes tareas:
+
+* Interfaz para gestionar el censo de las votaciones, asignada a Manuela González y Lourdes Prieto.
+* Exportación del censo a csv, json o xls, asignada a Manuel Cañizares.
+* Importación del censo desde excel, asignada a Francisco Gómez.
+* Importación del censo desde LDAP, asignada a Andrea Meca y Ezequiel Pérez.
+
+Tanto para el desarrollo de la interfaz con React Native y la importación del censo desde excel, hemos desplegado una imagen de Ubuntu 64-bit 20.0.4.1 LTS en la máquina virtual de VirtualBox. Para el código hemos usado como IDE PyCharm, en su versión Community 2020.3.2.
+
+Para la importación del censo desde LDAP, se ha usado una imagen de Debian 64-bit 10 en su lugar, y se ha usado Visual Studio Code, en su versión 1.52, como IDE.
+
+Para la exportación del censo a csv, json o xls, se ha usado una partición de Ubuntu 64-bit 20.0.4.1 LTS, y PyCharm Professional 2020.3.2 como IDE.
+
+Para desplegar el proyecto es necesario utilizar un sistema operativo Linux, y seguir los pasos que se enumeran a continuación:
+
+1. Clonar o descargar el repositorio del proyecto alojado en https://github.com/EGCETSII/decide.git. 
+   > git clone https://github.com/EGCETSII/decide.git
+
+2. Acceder a la carpeta decide, crear un entorno virtual y activarlo
+   > cd decide
+   > python3 -m venv [nombre del entorno, p.e. “egc”]
+   > source [nombre del entorno, p.e. “egc”]/bin/activate
+
+3. Acceder a la edición del archivo requirements.txt.
+   > nano requirements.txt
+
+4. Comprobar que el archivo requirements.txt contiene lo siguiente:
+
+   Django==2.0
+   pycryptodome==3.6.6
+   djangorestframework==3.7.7
+   django-cors-headers==2.1.0
+   requests==2.18.4
+   django-filter==1.1.0
+   psycopg2-binary==2.8.4
+   django-rest-swagger==2.2.0
+   coverage==4.5.2
+   django-nose==1.4.6
+   jsonnet==0.1
+   django-import-export==2.5.0
+   ldap3==2.8.12.1
+
+
+5. Instalar los requisitos recogidos en el archivo requirements.txt.
+   > pip install -r requirements.txt
+
+6. Instalar PostgreSQL.
+   > sudo apt install postgresql
+
+7. Acceder a la gestión de las bases de datos usando PostgreSQL.
+   > sudo su - postgres
+
+8. Crear un nuevo usuario y una nueva base de datos.
+   > psql -c “create user [nombre del usuario] with password ‘[contraseña]’”
+   > psql -c “create database [nombre de la BD] owner [nombre del usuario]”
+   > exit
+
+9. Acceder a la carpeta decide y copiar el archivo local_settings.example.py en un nuevo archivo llamado local_setings.py
+   > cp local_settings.example.py local_settings.py
+
+10. Acceder al archivo creado local_settings.py
+   > nano local_settings.py
+
+11. Comprobar que las URLs que aparecen en los campos BASEURL y API son ‘http://localhost:8000’
+
+12. Rellenar el contenido del campo DATABASES con la información sobre la BD y el usuario creados anteriormente. Deberá añadir el subcampo ‘PASSWORD’ si ha establecido una contraseña para el usuario creado.
+
+13. Migrar la BD y crear un super usuario
+   > ./manage.py migrate
+   > ./manage.py createsuperuser
+
+14. Desplegar el servidor local
+   > ./manage.py runserver 0.0.0.0:8000
+
+Si todo va bien, tendremos desplegado el servidor local y podremos entrar al administrador de Django accediendo a la dirección “http://localhost:8000/admin”. Se recomienda crear usuarios y votaciones, y censar a los usuarios creados en las distintas votaciones para poder visualizar los resultados de las funcionalidades implementadas. 
+
+Para poder acceder a la importación de censos con LDAP, necesitarás visitar diferentes direcciones en función de qué tipo de votación pertenece el censo:
+
+Tipo “votación”: “http://localhost:8000/census/addLDAPcensusVotacion”
+Tipo “binaria”: “http://localhost:8000/census/addLDAPcensusBinaria”
+Tipo “preferencia”: “http://localhost:8000/census/addLDAPcensusPreferencia”
+Tipo “múltiple”: “http://localhost:8000/census/addLDAPcensusMultiple”
+
+Para poder acceder a la importación de censos por excel, necesitarás acceder a la URL ”http://localhost:8000/census/template/import.html”
+
+Para poder acceder a la exportación del censo tenemos dos opciones. Si accedemos a la dirección ”http://localhost:8000/census/export” podremos descargar un archivo csv (por defecto) con todos los censos. Por otro lado, si accedemos a la URL ”http://localhost:8000/census/export/<tipo>/<id>”, podremos descargar el censo de una votación en concreto, donde el <id> representa el número identificador de la votación y el tipo deberá ser:
+
+* VB para una votación de tipo “votación binaria”
+* V para una votación de tipo “votación”
+* VP para una votación de tipo “votación preferencia”
+* VM para una votación de tipo “votación múltiple”
+* Vo para una votación de tipo “voting”.
+
+Para poder visualizar la interfaz de administración y gestionar el censo de las votaciones deberemos realizar unos pasos más. 
+
+1. Acceder al directorio decide>booth>decide-react
+   > cd decide (si no estamos ya en ese directorio)
+   > cd booth
+   > cd decide-react
+2. Instalar NodeJS (https://nodejs.org/es/)
+3. Instalar las dependencias necesarias. 
+   > npm install
+4. Instalar expo
+   > npm install --global expo-cli
+5. Montar el front-end sobre el servidor local desplegado.
+   > expo build:web
+6. Acceder a la web donde podemos visualizar la interfaz mediante “http://localhost:8000/booth”
+7. Iniciar sesión con algún usuario de los existentes en la BD que tenga permisos de administración.
+8. ¡Listo! Navega por la web para obtener información sobre los usuarios y votaciones almacenadas en el backend y añadir nuevos usuarios al censo de una votación.
+
+
 ## Gestión de incidencias ##
 
 Para la gestión de las incidencias se ha acordado, entre todos los equipos, utilizar los proyectos del repositorio. Estos proyectos tendrán como nombre el módulo del que se encarga cada equipo, en nuestro caso será “[Censo](https://github.com/EGC-Hueznar/decide/projects/2)”. El contenido de estos proyectos será un tablero de Kanban con 4 columnas:
