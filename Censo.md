@@ -525,7 +525,7 @@ Esta herramienta funciona de manera que cada vez que se realiza un “push” o 
 
 El modo de funcionamiento era el siguiente:
 1. Cuando se hace una nueva implementación se comprueba que la build que realiza Travis es correcta
-2. En caso de que se produzca algún tipo de error se debe corregir y hacer una nueva subida señalando en el “commit” que se ha realizado la corrección del error previo.
+2. En caso de que se produzca algún tipo de error se debe corregir.
 3. Una vez hecho el “push” de este último “commit”, Travis volverá a realizar las pruebas pertinentes y notificará el resultado. En caso de que el resultado sea de nuevo erróneo, se repetirán los pasos anteriores hasta que finalmente la build de Travis sea correcta y sin errores.
 
 **Codacy**
@@ -550,7 +550,6 @@ Visto los parámetros anteriores se establecieron unos criterios a cumplir en ca
 -	Complex (Ficheros complejos) Se estableció que debe ser inferior al 10%.
 -	Issues (Problemas de código) Se estableció que debe ser inferior al 50% aunque lo ideal es aproximadamente un 20% o menor que este.
 
-La manera de proceder con Codacy en caso de errores es similar a lo explicado con la herramienta Travis, en caso de que no se cumpliesen con los requisitos se debe de corregir sobre la misma rama y para ello se tomarán los datos aportados por Codacy sobre el análisis realizado para una vez vistos estos volver a subir y comprobar que todo funciona como se ha establecido. 
 
 **Heroku**
 
