@@ -262,17 +262,29 @@ Para desplegar el proyecto es necesario utilizar un sistema operativo Linux, y s
 4. Comprobar que el archivo requirements.txt contiene lo siguiente:
 
    Django==2.0
+
    pycryptodome==3.6.6
+
    djangorestframework==3.7.7
+
    django-cors-headers==2.1.0
+
    requests==2.18.4
+
    django-filter==1.1.0
+
    psycopg2-binary==2.8.4
+
    django-rest-swagger==2.2.0
+
    coverage==4.5.2
+
    django-nose==1.4.6
+
    jsonnet==0.1
+
    django-import-export==2.5.0
+
    ldap3==2.8.12.1
 
 
