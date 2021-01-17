@@ -184,12 +184,35 @@ En el sistema de Decide dado se ha realizado varios incrementos funcionales que 
 
 **Importacion de Censo Mediante LDAP**
 
-El primero a describir será la importación de censo mediante LDAP, para el cual se han creado dos métodos en una clase llamada ldapMethods.py. Uno para realizar la conexión al servidor LDAP lanzado en la red, al cual le pasaremos los parámetros de la url del servidor, que debe contener el puerto que usa, la url del administrador del sistema, que deberá estar de la siguiente forma: cn=admin, dc=example,dc=com, y la contraseña del administrador. 
-El otro método será al que llamaremos nuestro método principal de importación, que llamará al primero y al que también le añadiremos el parámetro de la rama del grupo cuyos miembros queremos añadir al censo. Como aclaración, el método esta hecho de manera que solo los usuarios que previamente estén registrados en Decide podrán introducirse en el censo, es decir, el uid de los miembros del grupo de la rama deben ser nombre de usuarios en el sistema. Ya que en la parte de votación se especificaron varios tipos de votaciones distintas hemos implementado un tipo de importación por cada tipo de votación implementado, siendo iguales a diferencia del tipo de votación con el que se relaciona el censo. Este proceso se hará mediante un formulario creado en la clase forms.py en el que se le pasarán los datos descritos con anterioridad para los métodos de conexión e importación, estos métodos serán llamados en una vista html que tendremos definida en la carpeta plantillas, y que a su vez serán llamados en la clase urls.py que relaciona estas plantillas con la url que le pasaremos en el navegador para acceder al formulario. En la clase de views.py crearemos los métodos de validación del formulario. Primero validaremos que el usuario registrado tenga permisos de staff para poder crear el censo, luego verificaremos si la petición realizada se trata de un GET o un POST, en el caso del GET inicializaremos el formulario vacío y lo mostraremos, en el caso del POST, validaremos que los datos pasados en el formulario son correctos y, en el caso de serlo, verificaremos que el usuario pasado en el formulario existe en el sistema. Una vez verificado todo esto asociamos el id del usuario registrado en el sistema con el id de la votación que le hemos pasado y lo guardamos en el sistema. Si todo esto se ha realizado correctamente nos redirigirá a la página de admin/census para que verifiquemos que el censo se ha creado correctamente. 
+El primero a describir será la importación de censo mediante LDAP, para el cual se han creado dos métodos en una clase llamada ldapMethods.py. 
+
+Uno para realizar la conexión al servidor LDAP lanzado en la red, al cual le pasaremos los parámetros de la url del servidor, que debe contener el puerto que usa, la url del administrador del sistema, que deberá estar de la siguiente forma: cn=admin, dc=example,dc=com, y la contraseña del administrador. 
+
+El otro método será al que llamaremos nuestro método principal de importación, que llamará al primero y al que también le añadiremos el parámetro de la rama del grupo cuyos miembros queremos añadir al censo. Como aclaración, el método esta hecho de manera que solo los usuarios que previamente estén registrados en Decide podrán introducirse en el censo, es decir, el uid de los miembros del grupo de la rama deben ser nombre de usuarios en el sistema. Ya que en la parte de votación se especificaron varios tipos de votaciones distintas hemos implementado un tipo de importación por cada tipo de votación implementado, siendo iguales a diferencia del tipo de votación con el que se relaciona el censo. 
+
+Este proceso se hará mediante un formulario creado en la clase forms.py en el que se le pasarán los datos descritos con anterioridad para los métodos de conexión e importación, estos métodos serán llamados en una vista html que tendremos definida en la carpeta plantillas, y que a su vez serán llamados en la clase urls.py que relaciona estas plantillas con la url que le pasaremos en el navegador para acceder al formulario. 
+
+En la clase de views.py crearemos los métodos de validación del formulario. Primero validaremos que el usuario registrado tenga permisos de staff para poder crear el censo, luego verificaremos si la petición realizada se trata de un GET o un POST, en el caso del GET inicializaremos el formulario vacío y lo mostraremos, en el caso del POST, validaremos que los datos pasados en el formulario son correctos y, en el caso de serlo, verificaremos que el usuario pasado en el formulario existe en el sistema. Una vez verificado todo esto asociamos el id del usuario registrado en el sistema con el id de la votación que le hemos pasado y lo guardamos en el sistema. 
+
+Si todo esto se ha realizado correctamente nos redirigirá a la página de admin/census para que verifiquemos que el censo se ha creado correctamente. 
 
 **Implementación de interfaz Front-End**
 
-Lo segundo será la implementación de una interfaz front-end para la gestión de censo con React Native, para ellos nos pusimos de acuerdo con el equipo de cabina para usar el proyecto de native que tenían implementado y lo implementamos en el mismo directorio de booth dentro de decide-react/src y sobre ese proyecto base se crea un portal de administración que permita a los administradores de Decide la gestión de los censos de las votaciones. Para ello se crea diferentes componentes y vistas, en la carpeta antes mencionada se encuentra un archivo App.js, que es el que se encarga del renderizado de la web, cuya función equivaldría a un index.html, en ese archivo se hace una comprobación para saber si el usuario logueado tiene permisos de administración. En caso afirmativo se renderizará el componente Admin.js, este componente se encarga de gestionar si se debe mostrar la página principal o una lista de votaciones en función de unos parámetros que se almacena en el estado. El código de la página principal forma parte del archivo AdminHomepage.js y muestra dos botones, uno te permite acceder al listado de votaciones y otro al listado de usuarios. El listado de usuarios forma parte del archivo AdminUsers.js y muestra todos los usuarios almacenados en la base de datos tras realizar una petición al backend. El listado de votaciones se recoge en el archivo AdminVotings.js, este archivo también sirve como enrutado entre la vista del listado de votaciones y la vista de detalles de votación. La lista de votaciones forma parte del archivo AdminVotingsLists.js y mediante una llamada a backend almacena todas las votaciones existentes en la base de datos y las renderiza. Desde esta vista, es posible acceder al detalle de una votación en concreto, haciendo click en cualquiera de las votaciones. Dentro del detalle de una votación en el archivo AdminVotingsDetails.js podemos ver las personas que están actualmente censadas y pulsar un botón que nos lleva a una vista para poder añadir nuevos usuarios al censo, esta última vista está contenida en el archivo AddUserForm.js y contiene un formulario que realiza un POST a backend con la información necesaria para que se añada otro usuario al censo. A nivel de arquitectura hemos creado dos tipos de componentes, componentes de enrutado y componentes de vista. Los de enrutado se encargan de gestionar que componentes de vista deben ser renderizados en función a unas variables contenidas en el estado cuyo valor se va modificando conforme le usuario va navegando por la web. Lo componentes de vista son los encargados de mostrar en la interfaz los datos obtenidos del backend y además permiten al usuario modificar este.  
+Lo segundo será la implementación de una interfaz front-end para la gestión de censo con React Native, para ellos nos pusimos de acuerdo con el equipo de cabina para usar el proyecto de native que tenían implementado y lo implementamos en el mismo directorio de booth dentro de decide-react/src y sobre ese proyecto base se crea un portal de administración que permita a los administradores de Decide la gestión de los censos de las votaciones. 
+
+Para ello se crea diferentes componentes y vistas, en la carpeta antes mencionada se encuentra un archivo App.js, que es el que se encarga del renderizado de la web, cuya función equivaldría a un index.html, en ese archivo se hace una comprobación para saber si el usuario logueado tiene permisos de administración. En caso afirmativo se renderizará el componente Admin.js, este componente se encarga de gestionar si se debe mostrar la página principal o una lista de votaciones en función de unos parámetros que se almacena en el estado. 
+
+El código de la página principal forma parte del archivo AdminHomepage.js y muestra dos botones, uno te permite acceder al listado de votaciones y otro al listado de usuarios. 
+
+El listado de usuarios forma parte del archivo AdminUsers.js y muestra todos los usuarios almacenados en la base de datos tras realizar una petición al backend. 
+
+El listado de votaciones se recoge en el archivo AdminVotings.js, este archivo también sirve como enrutado entre la vista del listado de votaciones y la vista de detalles de votación. 
+
+La lista de votaciones forma parte del archivo AdminVotingsLists.js y mediante una llamada a backend almacena todas las votaciones existentes en la base de datos y las renderiza. Desde esta vista, es posible acceder al detalle de una votación en concreto, haciendo click en cualquiera de las votaciones. 
+
+Dentro del detalle de una votación en el archivo AdminVotingsDetails.js podemos ver las personas que están actualmente censadas y pulsar un botón que nos lleva a una vista para poder añadir nuevos usuarios al censo, esta última vista está contenida en el archivo AddUserForm.js y contiene un formulario que realiza un POST a backend con la información necesaria para que se añada otro usuario al censo. 
+
+A nivel de arquitectura hemos creado dos tipos de componentes, componentes de enrutado y componentes de vista. Los de enrutado se encargan de gestionar que componentes de vista deben ser renderizados en función a unas variables contenidas en el estado cuyo valor se va modificando conforme le usuario va navegando por la web. Lo componentes de vista son los encargados de mostrar en la interfaz los datos obtenidos del backend y además permiten al usuario modificar este.  
 
 **Importación de Censo con Excel**
 
@@ -197,7 +220,13 @@ El tercero la importación del censo con Excel, el cual nos permitirá importar 
 
 **Exportación de Censo en Varios Formatos**
 
-El ultimo incremento que realizamos es la exportación de censo. Para la realización de este incremento se han implementado dos métodos, uno para la exportación de todos los censos, que llamaremos exportación completa, y otro para una exportación de censos concretos, que llamaremos exportación parcial. Para el método de la exportación completa implementamos en la clase views.py un método donde definiremos un censusResource y un dataset que llamará a la exportación del censusResource, este método solo procesará peticiones GET donde se especificará el formato de exportación que deseamos, pudiendo ser csv, xls o json. En caso de especificar un formato que no exista devolverá una excepción. Para el método de exportación parcial la funcionalidad es la misma que para el primero con la excepción de que el dataset filtrará por el id de la votación y el tipo de votación que queramos exportar. Estos métodos serán llamados en el urls.py especificando la url desde la que llamaremos al método en el navegador, en este caso no tendremos asociada ninguna plantilla html ya que la url devuelve directamente la exportación que se especifique y la descarga en nuestro dispositivo. 
+El último incremento que realizamos es la exportación de censo. Para la realización de este incremento se han implementado dos métodos, uno para la exportación de todos los censos, que llamaremos exportación completa, y otro para una exportación de censos concretos, que llamaremos exportación parcial. 
+
+Para el método de la exportación completa implementamos en la clase views.py un método donde definiremos un censusResource y un dataset que llamará a la exportación del censusResource. Este método solo procesará peticiones GET donde se especificará el formato de exportación que deseamos, pudiendo ser csv, xls o json. En caso de especificar un formato que no exista devolverá una excepción. 
+
+Para el método de exportación parcial la funcionalidad es la misma que para el primero con la excepción de que el dataset filtrará por el id de la votación y el tipo de votación que queramos exportar. 
+
+Estos métodos serán llamados en el urls.py especificando la url desde la que llamaremos al método en el navegador, en este caso no tendremos asociada ninguna plantilla html ya que la url devuelve directamente la exportación que se especifique y la descarga en nuestro dispositivo. 
 
 ## Visión global del proceso de desarrollo ##
 
@@ -211,23 +240,23 @@ En cuanto al **control del desarrollo de los incrementos**, así como la documen
 
 Para el **control de las issues** de cada equipo se han creado repositorios en la misma plataforma GitHub para cada subgrupo donde se pueden etiquetar las tareas, colocarlas en tableros dependiendo del estado de acabado de estas e incluso asignarles etiquetas de documentación, desarrollo, entre otras cosas. Cada miembro el subgrupo deberá ser responsable de mover sus tareas dependiendo del estado de acabado de estas. 
 
-Para la** documentación** de cada subgrupo hay una página en el apartado wiki común del repositorio para que, cada subgrupo de forma individual suba la documentación relacionada con el subsistema a desarrollar. Deberá incluir los apartados necesarios para detallar la funcionalidad, el trabajo en equipo y la colaboración con otros subgrupos. Algunos de los apartados que deberá incluir será por ejemplo el diario de grupo, la descripción del sistema, etc. 
+Para la **documentación** de cada subgrupo hay una página en el apartado wiki común del repositorio para que, cada subgrupo de forma individual suba la documentación relacionada con el subsistema a desarrollar. Deberá incluir los apartados necesarios para detallar la funcionalidad, el trabajo en equipo y la colaboración con otros subgrupos. Algunos de los apartados que deberá incluir será por ejemplo el diario de grupo, la descripción del sistema, etc. 
 
-A parte de las herramientas mencionadas anteriormente s e han empleado algunas otras para añadir un seguimiento más exhaustivo del proyecto, siendo estas herramientas comunes para todos los subgrupos del sistema. Estas herramientas son las siguientes: 
+A parte de las herramientas mencionadas anteriormente se han empleado algunas otras para añadir un seguimiento más exhaustivo del proyecto, siendo estas herramientas comunes para todos los subgrupos del sistema. Estas herramientas son las siguientes: 
 
-* **Travis:** Es configurado en cada una de las ramas del proyecto de manera que por cada push o subida de implementación de cada subsistema se realicen las pruebas integradas en los proyectos. El fin del uso de esta herramienta es asegurar que el proyecto no tiene conflictos ni errores cada vez que se sube una nueva implementación o un nuevo cambio en el sistema. 
+* **Travis:** es configurado en cada una de las ramas del proyecto de manera que por cada push o subida de implementación de cada subsistema se realicen las pruebas integradas en los proyectos. El fin del uso de esta herramienta es asegurar que el proyecto no tiene conflictos ni errores cada vez que se sube una nueva implementación o un nuevo cambio en el sistema. 
 
 * **Codacy:** esta herramienta nos permite analizar la calidad del código desarrollado para evitar errores provocados por los bad smells. El uso periódico de esta herramienta para revisar el código durante un tiempo predeterminado evitamos que la deuda técnica del proyecto aumente ya que estaremos encontrados soluciones apropiadas a tiempo.  
 
-* **Heroku:** es una herramienta usada por todos los subgrupos de desarrollo, pero solo el coordinador de cada grupo será el encargado de configurarla. L a configuración se hará de manera que cuando la rama principal del sistema sufra algún cambio, esta se desplegará automáticamente para actualizar el sistema. 
+* **Heroku:** es una herramienta usada por todos los subgrupos de desarrollo, pero solo el coordinador de cada grupo será el encargado de configurarla. La configuración se hará de manera que cuando la rama principal del sistema sufra algún cambio, esta se desplegará automáticamente para actualizar el sistema. 
 
-Para mostrara como ha sido la comunicación y los procesos internos de nuestro grupo vamos a mostrar cómo se lleva a cabo una propuesta de cambio, en este caso de ejemplo vamos a ver cómo sería una propuesta de cambio del subgrupo de votaciones a censo: 
+Para mostrara cómo ha sido la comunicación y los procesos internos de nuestro grupo vamos a mostrar cómo se lleva a cabo una propuesta de cambio, en este caso de ejemplo vamos a ver cómo sería una propuesta de cambio del subgrupo de votaciones a censo: 
 
 El coordinador de nuestro grupo y jefe de proyecto, Manuel Cañizares Juan, se reúne con el coordinador del subgrupo de votaciones orden de atender la solitud de cambio propuesta por este. Se le detallan las necesidades del cambio, la justificación de este, en este caso se trata de crear una llamada a la API que devuelva la lista de votaciones en las que el usuario aparece en el censo. Esta reunión se realizará por el canal de Discord como se ha descrito anteriormente. 
 
-Una vez descrita y detallada los requisitos de la solicitud, el coordinador del subgrupo de votaciones deberá crear una issue en el table del subgrupo de censo en el que se detallará el cambio requerido de manera generalizada, sin entrar en muchos detalles ya que será el coordinador del grupo de censo, Manuel Cañizares Juan, en el que en una reunión posterior con el resto el subgrupo de censo deberá entrar en detalles de cómo ha de realizarse dicho cambio. Una vez explicado y aclaradas las dudas que puedan surgir al equipo se procederá a aceptar o rechazar la propuesta de cambio. En este caso de acepta la propuesta. Una vez decidido que se acepta se deberá asignar una o dso personas para su realización, dependiendo de la complejidad de dicho cambio, en este caso se le asignará al propio jefe de proyecto, Manuel Cañizares Juan. 
+Una vez descrita y detallada los requisitos de la solicitud, el coordinador del subgrupo de votaciones deberá crear una issue en el table del subgrupo de censo en el que se detallará el cambio requerido de manera generalizada, sin entrar en muchos detalles ya que será el coordinador del grupo de censo, Manuel Cañizares Juan, en el que en una reunión posterior con el resto el subgrupo de censo deberá entrar en detalles de cómo ha de realizarse dicho cambio. Una vez explicado y aclaradas las dudas que puedan surgir al equipo se procederá a aceptar o rechazar la propuesta de cambio. En este caso de acepta la propuesta. Una vez decidido que se acepta se deberá asignar una o dos personas para su realización, dependiendo de la complejidad de dicho cambio, en este caso se le asignará al propio jefe de proyecto, Manuel Cañizares Juan. 
 
-Después de haber definido esto se creará una rama correspondiente al cambio siguiendo los protocolos de formato de ramas y commits especificados anteriormente y una vez se empiece la tarea se para la issue del tableo a in progress, para llevar un control real del nivel de acabado de esta. Una vez terminada la tarea se comunicará con el resto del equipo la resolución de esta y una vez confirmada la conclusión de la issue se informará al equipo de votaciones de que el cambio se ha resuelto correctamente y se dará por finalizada la tarea. 
+Después de haber definido esto se creará una rama correspondiente al cambio siguiendo los protocolos de formato de ramas y commits especificados anteriormente y una vez se empiece la tarea se para la issue del tablero a In progress, para llevar un control real del nivel de acabado de esta. Una vez terminada la tarea se comunicará con el resto del equipo la resolución de esta y una vez confirmada la conclusión de la issue se informará al equipo de votaciones de que el cambio se ha resuelto correctamente y se dará por finalizada la tarea. 
 
 ## Entorno de desarrollo ##
 
@@ -246,83 +275,83 @@ Para la exportación del censo a csv, json o xls, se ha usado una partición de 
 
 Para desplegar el proyecto es necesario utilizar un sistema operativo Linux, y seguir los pasos que se enumeran a continuación:
 
-1. Clonar o descargar el repositorio del proyecto alojado en https://github.com/EGCETSII/decide.git. 
+1. Clonar o descargar el repositorio del proyecto alojado en [https://github.com/EGCETSII/decide.git](https://github.com/EGCETSII/decide.git):
    > git clone https://github.com/EGCETSII/decide.git
 
-2. Acceder a la carpeta decide, crear un entorno virtual y activarlo
+2. Acceder a la carpeta decide, crear un entorno virtual y activarlo:
    > cd decide
 
    > python3 -m venv [nombre del entorno, p.e. “egc”]
 
    > source [nombre del entorno, p.e. “egc”]/bin/activate
 
-3. Acceder a la edición del archivo requirements.txt.
+3. Acceder a la edición del archivo `requirements.txt`:
    > nano requirements.txt
 
 4. Comprobar que el archivo requirements.txt contiene lo siguiente:
 
-`
-   Django==2.0
-   pycryptodome==3.6.6
-   djangorestframework==3.7.7
-   django-cors-headers==2.1.0
-   requests==2.18.4
-   django-filter==1.1.0
-   psycopg2-binary==2.8.4
-   django-rest-swagger==2.2.0
-   coverage==4.5.2
-   django-nose==1.4.6
-   jsonnet==0.1
-   django-import-export==2.5.0
-   ldap3==2.8.12.1
-`
+~~~
+Django==2.0
+pycryptodome==3.6.6
+djangorestframework==3.7.7
+django-cors-headers==2.1.0
+requests==2.18.4
+django-filter==1.1.0
+psycopg2-binary==2.8.4
+django-rest-swagger==2.2.0
+coverage==4.5.2
+django-nose==1.4.6
+jsonnet==0.1
+django-import-export==2.5.0
+ldap3==2.8.12.1
+~~~
 
-5. Instalar los requisitos recogidos en el archivo requirements.txt.
+5. Instalar los requisitos recogidos en el archivo `requirements.txt`:
    > pip install -r requirements.txt
 
-6. Instalar PostgreSQL.
+6. Instalar PostgreSQL:
    > sudo apt install postgresql
 
-7. Acceder a la gestión de las bases de datos usando PostgreSQL.
+7. Acceder a la gestión de las bases de datos usando PostgreSQL:
    > sudo su - postgres
 
-8. Crear un nuevo usuario y una nueva base de datos.
+8. Crear un nuevo usuario y una nueva base de datos:
    > psql -c “create user [nombre del usuario] with password ‘[contraseña]’”
 
    > psql -c “create database [nombre de la BD] owner [nombre del usuario]”
 
    > exit
 
-9. Acceder a la carpeta decide y copiar el archivo local_settings.example.py en un nuevo archivo llamado local_setings.py
+9. Acceder a la carpeta decide y copiar el archivo `local_settings.example.py` en un nuevo archivo llamado `local_setings.py`:
    > cp local_settings.example.py local_settings.py
 
-10. Acceder al archivo creado local_settings.py
+10. Acceder al archivo creado `local_settings.py`:
    > nano local_settings.py
 
-11. Comprobar que las URLs que aparecen en los campos BASEURL y API son ‘http://localhost:8000’
+11. Comprobar que las URLs que aparecen en los campos BASEURL y API son `http://localhost:8000`.
 
 12. Rellenar el contenido del campo DATABASES con la información sobre la BD y el usuario creados anteriormente. Deberá añadir el subcampo ‘PASSWORD’ si ha establecido una contraseña para el usuario creado.
 
-13. Migrar la BD y crear un super usuario
+13. Migrar la BD y crear un super usuario:
    > ./manage.py migrate
 
    > ./manage.py createsuperuser
 
-14. Desplegar el servidor local
+14. Desplegar el servidor local:
    > ./manage.py runserver 0.0.0.0:8000
 
-Si todo va bien, tendremos desplegado el servidor local y podremos entrar al administrador de Django accediendo a la dirección “http://localhost:8000/admin”. Se recomienda crear usuarios y votaciones, y censar a los usuarios creados en las distintas votaciones para poder visualizar los resultados de las funcionalidades implementadas. 
+Si todo va bien, tendremos desplegado el servidor local y podremos entrar al administrador de Django accediendo a la dirección `http://localhost:8000/admin`. Se recomienda crear usuarios y votaciones, y censar a los usuarios creados en las distintas votaciones para poder visualizar los resultados de las funcionalidades implementadas. 
 
 Para poder acceder a la importación de censos con LDAP, necesitarás visitar diferentes direcciones en función de qué tipo de votación pertenece el censo:
 
-* Tipo “votación”: “http://localhost:8000/census/addLDAPcensusVotacion”
-* Tipo “binaria”: “http://localhost:8000/census/addLDAPcensusBinaria”
-* Tipo “preferencia”: “http://localhost:8000/census/addLDAPcensusPreferencia”
-* Tipo “múltiple”: “http://localhost:8000/census/addLDAPcensusMultiple”
+* Tipo “votación”: `http://localhost:8000/census/addLDAPcensusVotacion`
+* Tipo “binaria”: `http://localhost:8000/census/addLDAPcensusBinaria`
+* Tipo “preferencia”: `http://localhost:8000/census/addLDAPcensusPreferencia`
+* Tipo “múltiple”: `http://localhost:8000/census/addLDAPcensusMultiple`
 
-Para poder acceder a la importación de censos por excel, necesitarás acceder a la URL ”http://localhost:8000/census/template/import.html”
+Para poder acceder a la importación de censos por excel, necesitarás acceder a la URL `http://localhost:8000/census/template/import.html`
 
-Para poder acceder a la exportación del censo tenemos dos opciones. Si accedemos a la dirección ”http://localhost:8000/census/export” podremos descargar un archivo csv (por defecto) con todos los censos. Por otro lado, si accedemos a la URL ”http://localhost:8000/census/export/<tipo>/<id>”, podremos descargar el censo de una votación en concreto, donde el <id> representa el número identificador de la votación y el tipo deberá ser:
+Para poder acceder a la exportación del censo tenemos dos opciones. Si accedemos a la dirección `http://localhost:8000/census/export` podremos descargar un archivo csv (por defecto) con todos los censos. Por otro lado, si accedemos a la URL `http://localhost:8000/census/export/<tipo>/<id>`, podremos descargar el censo de una votación en concreto, donde el <id> representa el número identificador de la votación y el tipo deberá ser:
 
 * VB para una votación de tipo “votación binaria”
 * V para una votación de tipo “votación”
@@ -332,27 +361,26 @@ Para poder acceder a la exportación del censo tenemos dos opciones. Si accedemo
 
 Para poder visualizar la interfaz de administración y gestionar el censo de las votaciones deberemos realizar unos pasos más. 
 
-1. Acceder al directorio decide>booth>decide-react
+1. Acceder al directorio decide>booth>decide-react:
    > cd decide (si no estamos ya en ese directorio)
 
    > cd booth
 
    > cd decide-react
 
-2. Instalar NodeJS (https://nodejs.org/es/)
-3. Instalar las dependencias necesarias. 
+2. Instalar NodeJS (https://nodejs.org/es/).
+3. Instalar las dependencias necesarias:
    > npm install
 
-4. Instalar expo
+4. Instalar expo:
    > npm install --global expo-cli
 
-5. Montar el front-end sobre el servidor local desplegado.
+5. Montar el front-end sobre el servidor local desplegado:
    > expo build:web
 
-6. Acceder a la web donde podemos visualizar la interfaz mediante “http://localhost:8000/booth”
+6. Acceder a la web donde podemos visualizar la interfaz mediante `http://localhost:8000/booth`.
 7. Iniciar sesión con algún usuario de los existentes en la BD que tenga permisos de administración.
 8. ¡Listo! Navega por la web para obtener información sobre los usuarios y votaciones almacenadas en el backend y añadir nuevos usuarios al censo de una votación.
-
 
 ## Gestión de incidencias ##
 
@@ -387,7 +415,7 @@ En cada tablero, las incidencias se representan por tarjetas las cuales tienen c
    * En caso de ser un incremento será una descripción breve.
    * En caso de ser pruebas se referirá a pruebas del incremento en cuestión.
 
-Un ejemplo de incidencia podría ser “CE-017: Exportación de censo” ([enlace a la incidencia])(https://github.com/EGC-Hueznar/decide/issues/5).
+Un ejemplo de incidencia podría ser “CE-017: Exportación de censo” ([enlace a la incidencia](https://github.com/EGC-Hueznar/decide/issues/5)).
 
 Existen dos tipos de incidencias:
 
@@ -483,7 +511,8 @@ Explicaremos en esta sección como se ha utilizado la herramienta de control de 
 Al inicio del proceso de desarrollo se creó un proyecto base a partir del proporcionado por la asignatura, de manera que se realizó un “fork” sobre dicho repositorio sobre el cual los equipos empezaron a trabajar. Para que cada equipo pudiese trabajar en sus funcionalidades a implementar, se realizó una rama “`XX/develop`” (siendo “`XX`” la etiqueta de cada equipo, en nuestro caso al ser censo la llamamos “CE”) para cada uno de los equipos, de esta manera la implementación iba siendo secuencial y por partes.
 
 Siguiendo esta política, cada vez que un integrante de un equipo va a realizar una nueva implementación, se crea una rama (del tipo “`feature/CE-XX`” correspondiéndose con la "issue" que había sido creada anteriormente en GitHub) a partir de la de su equipo, crea dicho incremento y finalmente sube su rama, gestionando los posibles conflictos que pudiera haber en ella.
-Hecho esto se notifica al coordinador del equipo para que autorice dicho cambio y autorice el “merge” en la rama “develop” del equipo, comprobando previamente que realmente no existen errores ni conflictos de los cambios subidos con respecto a la implementación que ya existía en la rama principal.  
+Hecho esto se notifica al coordinador del equipo para que autorice dicho cambio y autorice el “merge” en la rama “develop” del equipo, comprobando previamente que realmente no existen errores ni conflictos de los cambios subidos con respecto a la implementación que ya existía en la rama principal. 
+ 
 En esta herramienta podemos ver los distintos cambios que ha ido sufriendo la aplicación para tener un control de versiones de la aplicación y ver el historial en el tiempo de cada una de las implementaciones y las adaptaciones de estas.
 
 **Travis**
