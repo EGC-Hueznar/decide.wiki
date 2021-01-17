@@ -302,6 +302,8 @@ En el caso de que se utilice el IDE PyCharm, hacer un commit de los cambios ser�
 
 El siguiente paso será realizar un push de los cambios haciendo click en el icono de la flecha verde del extremo derecho de la imagen.
 
+![image](https://hdvirtual.us.es/discovirt/index.php/s/w6NBWdT86Woe5Ts/preview)
+
 Antes de dar la tarea por finalizada, habrá que comprobar en la herramienta de integración continua Travis que no se produce ningún error cuando se hace push de los cambios. Si se reportases errores, deberán solucionarse. 
 Posteriormente, deberá comprobarse en la herramienta Codacy la calidad del código fuente. Las líneas de código que se han generado durante la tarea deberán cumplir una serie de requisitos en cuanto a complejidad, duplicidad del código o cobertura. De nuevo, en el caso de que no se cumplan estos criterios, se realizarán los cambios necesarios para que tanto Travis como Codacy arrojen los resultados que se esperan. En nuestro caso Travis no ha ejecutado correctamente la builds, por lo que es un aspecto que intentaremos mejorar aunque no ha sido un factor decisivo para realizar los merge.
 
