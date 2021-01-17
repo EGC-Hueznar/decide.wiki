@@ -312,7 +312,7 @@ Para la correcta diferenciación de los entregables, se crearán ramas "releaseX
 El proceso de propuesta de cambio para nuestro proyecto daría comienzo con una reunión de los integrantes de nuestro grupo. En esta reunión se definiría la funcionalidad correspondiente al cambio pedido. Tras esto, se crearía una issue en GitHub siguiendo el formato establecido en la gestión de incidencias, que para nuestro equipo sería VI-XXX, siendo XXX el número de la última issue más 1. Esta issue se le asignaría a la persona o personas encargadas de dicha implementación de cambio, asignándole posteriormente el proyecto al que se refiere, en nuestro caso, Visualización. 
 
 Esta issue se crearía en la lista de "To do" de nuestro proyecto.
-[Creación de issue en Github](https://hdvirtual.us.es/discovirt/index.php/s/rpegBbiZzaLqess)
+![Creación de issue en GitHub](https://hdvirtual.us.es/discovirt/index.php/s/rpegBbiZzaLqess)
 
 
 
