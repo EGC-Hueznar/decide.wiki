@@ -344,8 +344,10 @@ Por otra parte, para ejecutar el bot de Discord es necesario lanzar <code>npm in
 Para ejecutar las pruebas debemos tener definida otra variable de entorno aparte de BOT_TEST_TOKEN de la forma <code>CORDE_TEST_TOKEN</code> para poder configurar de forma correcta el archivo corde.json.
 
 ## Gestión de incidencias ##
-Conforme a la gestión de incidencias que se ha llevado a cabo a lo largo del desarrollo del proyecto, se ha dividido en dos partes: 
+Conforme a la gestión de incidencias que se ha llevado a cabo a lo largo del desarrollo del proyecto, se ha dividido en dos partes:
+ 
 •	Las incidencias internas. Estas incidencias, están relacionadas con el propio trabajo de Cabina. Incrementos, añadidos, resolución de problemas, etc…
+
 •	Las incidencias externas. Al contrario de las anteriores, estas están relacionadas con el trabajo de otros módulos con los que se coopera.
 A continuación, se explicará el proceso de las incidencias internas, su creación, gestión y resolución. 
 
