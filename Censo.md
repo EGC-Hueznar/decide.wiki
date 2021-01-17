@@ -611,8 +611,6 @@ Cuando se finaliza la tarea será necesario subir esos cambios al repositorio re
 
 En el caso de que se utilice el IDE PyCharm, hacer un commit de los cambios será tan sencillo como seleccionar los archivos que queramos subir, en el caso de la imagen se encuentran marcados urls.py y views.py, y añadir un comentario siguiendo el estándar acordado, que en nuestro caso es “Código de la tarea: descripción breve de los cambios y la tarea”.
 
-![image](https://hdvirtual.us.es/discovirt/index.php/s/tKgsnTD7Lsr3oSK/preview)
-
 El siguiente paso será realizar un push de los cambios haciendo click en el icono de la flecha verde del extremo derecho de la imagen.
 
 ![image](https://hdvirtual.us.es/discovirt/index.php/s/w6NBWdT86Woe5Ts/preview)
