@@ -302,4 +302,19 @@ En el caso de que se utilice el IDE PyCharm, hacer un commit de los cambios ser�
 
 El siguiente paso será realizar un push de los cambios haciendo click en el icono de la flecha verde del extremo derecho de la imagen.
 
+Antes de dar la tarea por finalizada, habrá que comprobar en la herramienta de integración continua Travis que no se produce ningún error cuando se hace push de los cambios. Si se reportases errores, deberán solucionarse. 
+Posteriormente, deberá comprobarse en la herramienta Codacy la calidad del código fuente. Las líneas de código que se han generado durante la tarea deberán cumplir una serie de requisitos en cuanto a complejidad, duplicidad del código o cobertura. De nuevo, en el caso de que no se cumplan estos criterios, se realizarán los cambios necesarios para que tanto Travis como Codacy arrojen los resultados que se esperan. En nuestro caso Travis no ha ejecutado correctamente la builds, por lo que es un aspecto que intentaremos mejorar aunque no ha sido un factor decisivo para realizar los merge.
+
+Para realizar el pull request e integrar los cambios en la rama ce/develop, es necesario entrar en nuestro proyecto y en la rama en la que hemos trabajado en GitHub.
+
+![image]()
+
+Acceder al apartado “Pull request” haciendo click.
+
+![image]()
+
+Y una vez dentro se indicará la rama con la que se desean integrar los cambios, así como un título que resuma los cambios. Se crea haciendo click en “Create pull request” y se avisará al resto del grupo para que la persona responsable revise los cambios y acepte el pull request si lo cree conveniente.
+Después de realizar el merge con la rama ce/develop, Travis ejecutará otra build. Si ésta falla, será necesario crear una rama hotfix, siguiendo el convenio GitFlow, para solucionarlo.
+Por último, los aspectos relativos al despliegue pueden consultarse en el apartado “Gestión de liberaciones, despliegue y entregas” de este mismo documento.
+
 ## Conclusiones y trabajo futuro ##
