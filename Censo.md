@@ -219,18 +219,18 @@ Se han realizado los siguientes incrementos de funcionalidades:
 - Importación de censo desde Excel: ya que la creación del censo de la votación se hacía uno a uno, se ha creado un sistema de importación de censos a través de Excel, de forma que se puedan incluir varios censos de forma simultanea que hayan sido antes escritos en un documento de cuadrícula como Excel. El formato admitido es "xlsx". De esta parte se ha encargado el compañero Francisco Gómez, quien ha desarrollado tanto la propia funcionalidad como pruebas unitarias para la misma.
 - Importación de censo mediante LDAP: para tener varias formas de importar el censo, también se ha implementado un sistema de importación de este mediante el protocolo LDAP. Una de las características de este sistema de importación es que es más seguro. Las pruebas y el desarrollo de la funcionalidad han sido llevadas a cabo por la compañera Andrea Meca y el compañero Ezequiel Pérez.
 - Mejora visual del sistema: Nuestras compañeras Lourdes Prieto y Manuela González se han encargado de dar un lavado de cara completo al sistema, utilizando para ello el framework de react.js. Las pruebas han sido también a cargo de ellas.
-- Exportación del censo en Excel: se ha desarrollado una nueva funcionalidad que permite realizar exportaciones de censos ya creados. Esto nos permite tener una información mas clara en un documento de Excel para poder consultar ahí la información de los censos existentes. Manuel Cañizares ha sido el compañero encargado de los desarrollos y las pruebas.
+- Exportación del censo: se ha desarrollado una nueva funcionalidad que permite realizar exportaciones completas o parciales divididas por votaciones de censos ya creados. Esto nos permite tener una información mas clara en un documento de distintos formatos (csv, xls y json) para poder consultar ahí la información de los censos existentes. Manuel Cañizares ha sido el compañero encargado del desarrollos y las pruebas.
 
 ## Indicadores del proyecto ##
 | Miembros del equipo | Horas | Commits | LoC | Tests | Issues | Incremento |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
 | [Cañizares Juan, Manuel](https://github.com/mancanjua) | 63h  | 6 | 413 | 13 | 12 | Exportación de censo | 
-| [Gómez Aguilera, Francisco](https://github.com/fr4231gm) | 47h | 6 | 66 | 1 | 6 | Importación de censo mediante xlsx | 
+| [Gómez Aguilera, Francisco](https://github.com/fr4231gm) | 47h | 6 | 66 | 1 | 8 | Importación de censo mediante xlsx | 
 | [González Trujillo, Manuela](https://github.com/manuelagt) | 50h | 21 | 639 | 4 | 6 | Frontend del módulo censo | 
 | [Meca Sánchez, Andrea](https://github.com/AndreaMeca) | 52h | 5 | 329 | 6 | 6 | Importación de censo mediante LDAP | 
 | [Pérez Sosa, Ezequiel](https://github.com/EzequielP98) | 52h | 9 | 415 | 6 | 6 | Importación de censo mediante LDAP | 
 | [Prieto Cordero, Lourdes](https://github.com/Lourdespc) | 46h | 11 | 580 | 3 | 7 | Frontend del módulo censo | 
-| **TOTAL** | 312h | 58 | 2442 | 33 | 43 | - |
+| **TOTAL** | **310h** | **58** | **2442** | **33** | **29** | - |
 
 ## Integración con otros equipos ##
 
@@ -244,14 +244,23 @@ Con estos equipos se podrá interactuar para solicitar cambios pertinentes a sus
 Para la coordinación de peticiones de cambio entre los distintos equipos, se creará una columna llamada "Pediente de aceptación" para estas. El equipo que necesite el cambio creará la issue en el proyecto del equipo que gestione dicho módulo, el cual tendrá que aceptar o denegar ese cambio. En caso de denegarlo, tendrá que justificar el porqué en un comentario en la issue.
 
 En nuestro caso, nos han realizado una única petición de cambio:
-* El equipo [Decide-Full-Huéznar-Cabina](https://github.com/EGC-Hueznar/decide/wiki/Cabina) nos solicitó, siguiendo el procedimiento establecido, añadir una pequeña funcionalidad para su incremento la cual consiste en añadir un nuevo endpoint a la API del módulo de censo que devolviera las votaciones donde un determinado votante, según su id, estaba censado. Esta petición de cambio se aprobó.
+* El equipo [Decide-Full-Huéznar-Cabina](https://github.com/EGC-Hueznar/decide/wiki/Cabina) nos solicitó, siguiendo el procedimiento establecido, añadir una pequeña funcionalidad para su incremento la cual consiste en añadir un nuevo endpoint a la API del módulo de censo que devolviera las votaciones donde un determinado votante, según su id, estaba censado. Esta petición de cambio se aprobó. La solicitud se puede encontrar [aquí](https://github.com/EGC-Hueznar/decide/issues/134).
+
+* El equipo [Decide-Full-Huéznar-Votaciones](https://github.com/EGC-Hueznar/decide/wiki/Votaciones) nos solicitó, siguiendo el procedimiento establecido, actualizar el modelo de censo para hacerlo acorde a las nuevas votaciones que habían implementado. Para ello se añade una propiedad al modelo de censo que sea `type`, la cual puede ser:
+  * `VB` para el censo del modelo de votación binaria
+  * `V` para el censo del modelo de votación
+  * `VP` para el censo del modelo de votación preferente
+  * `VM` para el censo del modelo de votación múltiple
+  * `Vo` para el censo del modelo inicial de voting
+
+Esta petición de cambio se aprobó y se puede encontrar [aquí](https://github.com/EGC-Hueznar/decide/issues/216). A raíz de esta petición se tuvo que crear una [nueva incidencia](https://github.com/EGC-Hueznar/decide/issues/259) para actualizar las funcionalidades base del proyecto y la [incidencia solicitada por el otro grupo](https://github.com/EGC-Hueznar/decide/issues/134) para que se adaptasen al nuevo modelo.
 
 Por otra parte, en uno de nuestros incrementos, decidimos mejorar el front-end de nuestro módulo, pero al saber que el equipo [Decide-Full-Huéznar-Cabina](https://github.com/EGC-Hueznar/decide/wiki/Cabina) iba a integrar el framework React para el front-end de la aplicación en general, decidimos ponernos en contacto con ellos para utilizar su misma configuración, homogeneizando el aspecto final del sistema y evitando así problemas con la integración de nuestros módulos.
 
 ## Descripción del sistema ##
 En el sistema de Decide dado se ha realizado varios incrementos funcionales que describiremos a continuación: 
 
-**Importacion de Censo Mediante LDAP**
+### Importacion de Censo Mediante LDAP ###
 
 El primero a describir será la importación de censo mediante LDAP, para el cual se han creado dos métodos en una clase llamada ldapMethods.py. 
 
@@ -265,7 +274,7 @@ En la clase de views.py crearemos los métodos de validación del formulario. Pr
 
 Si todo esto se ha realizado correctamente nos redirigirá a la página de admin/census para que verifiquemos que el censo se ha creado correctamente. 
 
-**Implementación de interfaz Front-End**
+### Implementación de interfaz Front-End ###
 
 Lo segundo será la implementación de una interfaz front-end para la gestión de censo con React Native, para ellos nos pusimos de acuerdo con el equipo de cabina para usar el proyecto de native que tenían implementado y lo implementamos en el mismo directorio de booth dentro de decide-react/src y sobre ese proyecto base se crea un portal de administración que permita a los administradores de Decide la gestión de los censos de las votaciones. 
 
@@ -283,20 +292,41 @@ Dentro del detalle de una votación en el archivo AdminVotingsDetails.js podemos
 
 A nivel de arquitectura hemos creado dos tipos de componentes, componentes de enrutado y componentes de vista. Los de enrutado se encargan de gestionar que componentes de vista deben ser renderizados en función a unas variables contenidas en el estado cuyo valor se va modificando conforme le usuario va navegando por la web. Lo componentes de vista son los encargados de mostrar en la interfaz los datos obtenidos del backend y además permiten al usuario modificar este.  
 
-**Importación de Censo con Excel**
+### Importación de Censo con Excel ###
 
 El tercero la importación del censo con Excel, el cual nos permitirá importar un censo desde un archivo Excel que deberá contener los parámetros de voting_id, voter_id y type que corresponderán al id de la votación a la que vayamos añadir el censo, el id del votante asociado y el tipo de votación respectivamente, ese tipo de votación es un nuevo incremento del equipo de votación como hemos comentado anteriormente el método comprueba primero que se trate de una petición post y en tal caso se crearan dos objetos que serán un censusResource y un data set, a continuación de la petición que ha enviado el usuario se obtendrá el archivo que se ha enviado y dicho archivo se cargara en el data set declarado anteriormente, se comprobará si al importar dichos datos en censusResource, sin importarse aun realmente en la base de datos, tiene errores y en el caso de no tenerlos se importará, ahora sí, en la base de datos todo este proceso está realizado en la clase views.py. Luego en la clase de urls.py llamaremos al método del views.py y le asignaremos la url a la que llamaremos desde el navegador, así como la plantilla de html, que se encontrará en la carpeta templates centro de censo con el nombre de importar.html, que nos servirá de vista para usuario. 
 
-**Exportación de Censo en Varios Formatos**
+### Exportación de censo en varios formatos ###
 
-El último incremento que realizamos es la exportación de censo. Para la realización de este incremento se han implementado dos métodos, uno para la exportación de todos los censos, que llamaremos exportación completa, y otro para una exportación de censos concretos, que llamaremos exportación parcial. 
+El último incremento que realizamos es la exportación de censo. Para la realización de este incremento se han implementado dos métodos, uno para la exportación de todos los censos, que llamaremos exportación completa, y otro para una exportación de censos concretos, que llamaremos exportación parcial. Para realizar esta funcionalidad se ha utilizado la librería para Django `django-import-export`.
 
-Para el método de la exportación completa implementamos en la clase views.py un método donde definiremos un censusResource y un dataset que llamará a la exportación del censusResource. Este método solo procesará peticiones GET donde se especificará el formato de exportación que deseamos, pudiendo ser csv, xls o json. En caso de especificar un formato que no exista devolverá una excepción. 
+En primer lugar, se ha creado un ModelResource de censo llamado CensusResource, una clase requerida por la librería para poder realizar cualquier operación ya sea de importación o exportación. En esta clase se especifican los campos que serán exportados. En este caso, estos campos son:
+* `id`: identificador del censo en cuestión en la base de datos
+* `voting_id`: propiedad de censo, identificador de la votación referida
+* `voter_id`: propiedad de censo, identificador del votante referido
+* `type`: propiedad de censo, tipo de votación a la que se refiere `voting_id`
 
-Para el método de exportación parcial la funcionalidad es la misma que para el primero con la excepción de que el dataset filtrará por el id de la votación y el tipo de votación que queramos exportar. 
+Para el método de la exportación completa implementamos en la clase views.py un método donde definiremos un censusResource y un dataset (conjunto de datos a exportar) que llamará a la exportación del censusResource. Este método solo procesará peticiones GET donde, opcionalmente, se podrá especificar el formato de exportación que deseamos, siendo este csv por defecto, xls o json (estos dos últimos mediante el uso del parámetro `format` en la url). En caso de especificar un formato que no exista devolverá una respuesta con el estado 400 y un mensaje de formato inválido. El endpoint para esta exportación es `/census/export` sin especificar el formato devuelto, y especificando `/census/export?format=<formato>`, donde `<formato>` podrá ser:
+* `csv` para la exportación de un fichero con extensión csv
+* `xls` para la exportación de un fichero con extensión xls
+* `json` para la exportación de un fichero con extensión json
 
-Estos métodos serán llamados en el urls.py especificando la url desde la que llamaremos al método en el navegador, en este caso no tendremos asociada ninguna plantilla html ya que la url devuelve directamente la exportación que se especifique y la descarga en nuestro dispositivo. 
+Para el método de exportación parcial la funcionalidad es la misma que para el primero con la excepción de que el dataset filtrará por el id de la votación y el tipo de votación que queramos exportar. El endpoint para esta exportación es `/census/export/<type>/<id>`, donde:
+* `<type>` se refiere al tipo de la votación:
+  * `VB` para el censo del modelo de votación binaria
+  * `V` para el censo del modelo de votación
+  * `VP` para el censo del modelo de votación preferente
+  * `VM` para el censo del modelo de votación múltiple
+  * `Vo` para el censo del modelo inicial de voting
+* `<id>` se refiere a la id de la votación (`voting_id`)
 
+De la misma forma, el formato por defecto será csv y se podrá añadir el parámetro `format` a la url para cambiarlo.
+
+Estos métodos serán llamados en el urls.py especificando la url desde la que llamaremos al método en el navegador, utilizando una expresión regular para la url de la exportación parcial para poder forzar los tipos de censos correctos. En este caso no tendremos asociada ninguna plantilla html ya que la url devuelve directamente la exportación que se especifique y la descarga en nuestro dispositivo. 
+
+### Funcionalidades no planificadas ###
+Debido a solicitudes por parte de otros grupos, se han tenido que añadir funcionalidades no planteadas en el acta de constitución. Estas son descritas en 
+[Integración con otros equipos](https://github.com/EGC-Hueznar/decide/wiki/Censo#integraci%C3%B3n-con-otros-equipos).
 ## Visión global del proceso de desarrollo ##
 
 Para el proceso de desarrollo de este proyecto se ha tenido que coordinar nuestro equipo como el conjunto de censo de manera interna como con el resto de los subgrupos del proyecto a lo que nos referiremos como organización externa. Como canal principal de comunicación interna y eterna se ha usado la aplicación **Discord**. 
@@ -359,21 +389,21 @@ Para desplegar el proyecto es necesario utilizar un sistema operativo Linux, y s
 
 4. Comprobar que el archivo requirements.txt contiene lo siguiente:
 
-~~~
-Django==2.0
-pycryptodome==3.6.6
-djangorestframework==3.7.7
-django-cors-headers==2.1.0
-requests==2.18.4
-django-filter==1.1.0
-psycopg2-binary==2.8.4
-django-rest-swagger==2.2.0
-coverage==4.5.2
-django-nose==1.4.6
-jsonnet==0.1
-django-import-export==2.5.0
-ldap3==2.8.12.1
-~~~
+   ~~~
+   Django==2.0
+   pycryptodome==3.6.6
+   djangorestframework==3.7.7
+   django-cors-headers==2.1.0
+   requests==2.18.4
+   django-filter==1.1.0
+   psycopg2-binary==2.8.4
+   django-rest-swagger==2.2.0
+   coverage==4.5.2
+   django-nose==1.4.6
+   jsonnet==0.1
+   django-import-export==2.5.0
+   ldap3==2.8.12.1
+   ~~~
 
 5. Instalar los requisitos recogidos en el archivo `requirements.txt`:
    > pip install -r requirements.txt
@@ -395,19 +425,19 @@ ldap3==2.8.12.1
    > cp local_settings.example.py local_settings.py
 
 10. Acceder al archivo creado `local_settings.py`:
-   > nano local_settings.py
+      > nano local_settings.py
 
 11. Comprobar que las URLs que aparecen en los campos BASEURL y API son `http://localhost:8000`.
 
 12. Rellenar el contenido del campo DATABASES con la información sobre la BD y el usuario creados anteriormente. Deberá añadir el subcampo ‘PASSWORD’ si ha establecido una contraseña para el usuario creado.
 
 13. Migrar la BD y crear un super usuario:
-   > ./manage.py migrate
+      > ./manage.py migrate
 
-   > ./manage.py createsuperuser
+      > ./manage.py createsuperuser
 
 14. Desplegar el servidor local:
-   > ./manage.py runserver 0.0.0.0:8000
+      > ./manage.py runserver 0.0.0.0:8000
 
 Si todo va bien, tendremos desplegado el servidor local y podremos entrar al administrador de Django accediendo a la dirección `http://localhost:8000/admin`. Se recomienda crear usuarios y votaciones, y censar a los usuarios creados en las distintas votaciones para poder visualizar los resultados de las funcionalidades implementadas. 
 
@@ -450,6 +480,56 @@ Para poder visualizar la interfaz de administración y gestionar el censo de las
 6. Acceder a la web donde podemos visualizar la interfaz mediante `http://localhost:8000/booth`.
 7. Iniciar sesión con algún usuario de los existentes en la BD que tenga permisos de administración.
 8. ¡Listo! Navega por la web para obtener información sobre los usuarios y votaciones almacenadas en el backend y añadir nuevos usuarios al censo de una votación.
+
+Para el despliegue en Heroku, deben seguirse los siguientes pasos:
+
+1. Instalar el CLI de Heroku:
+   > curl https://cli-assets.heroku.com/install.sh | sh
+
+2. Iniciar sesión con la cuenta de Heroku:
+   > heroku login
+
+3. Crear la aplicación en heroku:
+   > heroku create [nombre de la aplicación]
+
+4. Desactivar _collectstatic_:
+   > heroku config:set DISABLE_COLLECTSTATIC=1
+
+5. Crear el archivo `Procfile` y añadir lo siguiente:
+   > nano Procfile
+
+   ~~~
+   release: sh -c 'cd decide && python manage.py makemigrations && python manage.py migrate'
+   web: sh -c 'cd decide && gunicorn decide.wsgi --log-file -'
+   ~~~
+
+6. Copiar el archivo `package.json` que se encuentra en `decide/booth/decide-react` en la raíz del proyecto
+
+7. Añadir lo siguiente en al archivo `package.json` en la parte de los scripts:
+
+   ~~~
+   "heroku-postbuild": "cd decide/booth/decide-react && npm install && npm install --global expo-cli && expo build:web && cd .. && cd discord-bot && npm install" 
+   ~~~
+
+8. Añadir lo siguiente en el archivo `settings.py`:
+
+   ~~~
+   BASEURL = '[url de la aplicación de Heroku]'
+   APIS = {}
+   import django_heroku
+   django_heroku.settings(locals())
+   ~~~
+
+9. Añadir las siguientes dependencias de Heroku al archivo `requirements.txt`:
+   ~~~
+   django_heroku
+   gunicorn
+   ~~~
+
+10. Realizar el commit de los cambios realizados.
+11. Añadir los builpacks `heroku/python` y `heroku/nodejs` en el panel de configuración de la aplicación de Heroku.
+12. Hacer el push de la rama hacia Heroku:
+      > git push heroku releaseM3:master
 
 ## Gestión de incidencias ##
 
@@ -570,10 +650,11 @@ Durante toda la realización del proyecto, se podrán crear ramas de hotfix para
 Un ejemplo de esta rama podría ser `hotfix/CE-029` ([enlace a la rama](https://github.com/EGC-Hueznar/decide/tree/hotfix/CE-029)).
 
 ## Gestión de la construcción e integración continua ##
+
 En este apartado describiremos las herramientas que se han utilizado en el proceso de construcción e integración, las cuales son _Codacy, Github, Heroku y Travis._ 
 A continuación, se explicarán las herramientas en el orden que se han ido utilizando durante el desarrollo.
 
-**GitHub**
+### GitHub ###
 
 Explicaremos en esta sección como se ha utilizado la herramienta de control de versiones y repositorio de código fuente GitHub.
 
@@ -584,7 +665,7 @@ Hecho esto se notifica al coordinador del equipo para que autorice dicho cambio 
  
 En esta herramienta podemos ver los distintos cambios que ha ido sufriendo la aplicación para tener un control de versiones de la aplicación y ver el historial en el tiempo de cada una de las implementaciones y las adaptaciones de estas.
 
-**Travis**
+### Travis ###
 
 Explicaremos en esta sección como se ha utilizado la herramienta de pruebas Travis.
 
@@ -597,7 +678,7 @@ El modo de funcionamiento era el siguiente:
 2. En caso de que se produzca algún tipo de error se debe corregir.
 3. Una vez hecho el “push” de este último “commit”, Travis volverá a realizar las pruebas pertinentes y notificará el resultado. En caso de que el resultado sea de nuevo erróneo, se repetirán los pasos anteriores hasta que finalmente la build de Travis sea correcta y sin errores.
 
-**Codacy**
+### Codacy ###
 
 Explicaremos en esta sección como se ha utilizado la herramienta de calidad de código fuente Codacy.
 
@@ -620,7 +701,7 @@ Visto los parámetros anteriores se establecieron unos criterios a cumplir en ca
 -	Issues (Problemas de código) Se estableció que debe ser inferior al 50% aunque lo ideal es aproximadamente un 20% o menor que este.
 
 
-**Heroku**
+### Heroku ###
 
 Explicaremos en esta última sección como se ha utilizado la herramienta de despliegue, Heroku.
 
@@ -634,10 +715,9 @@ Dicho despliegue será usado también para realizar pruebas manuales ya una vez 
 Una vez que la aplicación esta desplegada cada equipo realiza pruebas manuales dentro de la web, realizando las operaciones que se han implementado durante el proceso de desarrollo, con el fin de comprobar que la integración ha sido correcta y que no hay errores.
 En caso de que en un futuro se hiciesen nuevas funcionalidades para la aplicación web, se volvería a desplegar la aplicación con los cambios siguiendo los pasos de configuración vistos. Además, las implementaciones deben ser aprobadas y comprobadas con su funcionamiento en conjunto.
 
+### Docker ###
 
-**Docker**
-
-Explicaremos en esta última sección como se ha utilizado la herramienta de despliegue, Docker.
+Explicaremos en esta última sección como se ha utilizado la herramienta de despliegue Docker.
 
 Se decidió que el despliegue para probar cada implementación se haría en local.
 
